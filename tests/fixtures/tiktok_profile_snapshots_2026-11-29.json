@@ -22,5 +22,1349 @@
     "verified": true,
     "follower_count": 572200,
     "error": null
+  },
+  "nike": {
+    "handle": "nike",
+    "unique_id": "nike",
+    "nickname": "Nike",
+    "verified": true,
+    "follower_count": 9500000,
+    "error": null
+  },
+  "adidas": {
+    "handle": "adidas",
+    "unique_id": "adidas",
+    "nickname": "adidas",
+    "verified": true,
+    "follower_count": 12400000,
+    "error": null
+  },
+  "lululemon": {
+    "handle": "lululemon",
+    "unique_id": "lululemon",
+    "nickname": "lululemon",
+    "verified": true,
+    "follower_count": 1500000,
+    "error": null
+  },
+  "bobbibrowncosmetics": {
+    "handle": "bobbibrowncosmetics",
+    "unique_id": "bobbibrowncosmetics",
+    "nickname": "Bobbi Brown",
+    "verified": true,
+    "follower_count": 174100,
+    "error": null
+  },
+  "glossier": {
+    "handle": "glossier",
+    "unique_id": "glossier",
+    "nickname": "Glossier",
+    "verified": true,
+    "follower_count": 1100000,
+    "error": null
+  },
+  "olaplex": {
+    "handle": "olaplex",
+    "unique_id": "olaplex",
+    "nickname": "Olaplex",
+    "verified": true,
+    "follower_count": 492100,
+    "error": null
+  },
+  "skii.usa": {
+    "handle": "skii.usa",
+    "unique_id": "skii.usa",
+    "nickname": "SK-II",
+    "verified": true,
+    "follower_count": 53800,
+    "error": null
+  },
+  "mauijim": {
+    "handle": "mauijim",
+    "unique_id": "mauijim",
+    "nickname": "Maui Jim",
+    "verified": true,
+    "follower_count": 24800,
+    "error": null
+  },
+  "tatcha": {
+    "handle": "tatcha",
+    "unique_id": "tatcha",
+    "nickname": "Tatcha",
+    "verified": true,
+    "follower_count": 223000,
+    "error": null
+  },
+  "drunkelephant": {
+    "handle": "drunkelephant",
+    "unique_id": "drunkelephant",
+    "nickname": "Drunk Elephant",
+    "verified": true,
+    "follower_count": 1300000,
+    "error": null
+  },
+  "glowrecipe": {
+    "handle": "glowrecipe",
+    "unique_id": "glowrecipe",
+    "nickname": "Glow Recipe",
+    "verified": true,
+    "follower_count": 1900000,
+    "error": null
+  },
+  "soldejaneiro": {
+    "handle": "soldejaneiro",
+    "unique_id": "soldejaneiro",
+    "nickname": "Sol de Janeiro",
+    "verified": true,
+    "follower_count": 3500000,
+    "error": null
+  },
+  "rhode": {
+    "handle": "rhode",
+    "unique_id": "rhode",
+    "nickname": "rhode skin",
+    "verified": true,
+    "follower_count": 2500000,
+    "error": null
+  },
+  "saiebeauty": {
+    "handle": "saiebeauty",
+    "unique_id": "saiebeauty",
+    "nickname": "Saie",
+    "verified": true,
+    "follower_count": 1000000,
+    "error": null
+  },
+  "iliabeauty": {
+    "handle": "iliabeauty",
+    "unique_id": "iliabeauty",
+    "nickname": "ILIA Beauty",
+    "verified": true,
+    "follower_count": 251400,
+    "error": null
+  },
+  "merit": {
+    "handle": "merit",
+    "unique_id": "merit",
+    "nickname": "MERIT Beauty",
+    "verified": true,
+    "follower_count": 350700,
+    "error": null
+  },
+  "kosas": {
+    "handle": "kosas",
+    "unique_id": "kosas",
+    "nickname": "Kosas",
+    "verified": true,
+    "follower_count": 447000,
+    "error": null
+  },
+  "tower28beauty": {
+    "handle": "tower28beauty",
+    "unique_id": "tower28beauty",
+    "nickname": "Tower 28 Beauty",
+    "verified": true,
+    "follower_count": 429800,
+    "error": null
+  },
+  "supergoop": {
+    "handle": "supergoop",
+    "unique_id": "supergoop",
+    "nickname": "Supergoop",
+    "verified": true,
+    "follower_count": 201600,
+    "error": null
+  },
+  "coola": {
+    "handle": "coola",
+    "unique_id": "coola",
+    "nickname": "COOLA",
+    "verified": true,
+    "follower_count": 61500,
+    "error": null
+  },
+  "theinkeylist": {
+    "handle": "theinkeylist",
+    "unique_id": "theinkeylist",
+    "nickname": "The INKEY List",
+    "verified": true,
+    "follower_count": 656200,
+    "error": null
+  },
+  "goodmolecules": {
+    "handle": "goodmolecules",
+    "unique_id": "goodmolecules",
+    "nickname": "Good Molecules",
+    "verified": true,
+    "follower_count": 352600,
+    "error": null
+  },
+  "cetaphil": {
+    "handle": "cetaphil",
+    "unique_id": "cetaphil",
+    "nickname": "Cetaphil US",
+    "verified": true,
+    "follower_count": 267100,
+    "error": null
+  },
+  "aveeno_us": {
+    "handle": "aveeno_us",
+    "unique_id": "aveeno_us",
+    "nickname": "Aveeno",
+    "verified": true,
+    "follower_count": 73800,
+    "error": null
+  },
+  "olay": {
+    "handle": "olay",
+    "unique_id": "olay",
+    "nickname": "Olay Skin Care",
+    "verified": true,
+    "follower_count": 197400,
+    "error": null
+  },
+  "aveneusa": {
+    "handle": "aveneusa",
+    "unique_id": "aveneusa",
+    "nickname": "AveneUSA",
+    "verified": true,
+    "follower_count": 38400,
+    "error": null
+  },
+  "vichylaboratoires": {
+    "handle": "vichylaboratoires",
+    "unique_id": "vichylaboratoires",
+    "nickname": "Vichy Laboratoires",
+    "verified": true,
+    "follower_count": 263100,
+    "error": null
+  },
+  "kiehls": {
+    "handle": "kiehls",
+    "unique_id": "kiehls",
+    "nickname": "Kiehl's Since 1851",
+    "verified": true,
+    "follower_count": 285400,
+    "error": null
+  },
+  "esteelauder": {
+    "handle": "esteelauder",
+    "unique_id": "esteelauder",
+    "nickname": "Estée Lauder",
+    "verified": true,
+    "follower_count": 392800,
+    "error": null
+  },
+  "maccosmetics": {
+    "handle": "maccosmetics",
+    "unique_id": "maccosmetics",
+    "nickname": "M·A·C Cosmetics",
+    "verified": true,
+    "follower_count": 1300000,
+    "error": null
+  },
+  "maybelline": {
+    "handle": "maybelline",
+    "unique_id": "maybelline",
+    "nickname": "Maybelline NY",
+    "verified": true,
+    "follower_count": 1300000,
+    "error": null
+  },
+  "lorealparis": {
+    "handle": "lorealparis",
+    "unique_id": "lorealparis",
+    "nickname": "L’Oréal Paris",
+    "verified": true,
+    "follower_count": 2000000,
+    "error": null
+  },
+  "nyxcosmetics": {
+    "handle": "nyxcosmetics",
+    "unique_id": "nyxcosmetics",
+    "nickname": "NYX Professional Makeup",
+    "verified": true,
+    "follower_count": 1500000,
+    "error": null
+  },
+  "toofaced": {
+    "handle": "toofaced",
+    "unique_id": "toofaced",
+    "nickname": "Too Faced",
+    "verified": true,
+    "follower_count": 1600000,
+    "error": null
+  },
+  "urbandecaycosmetics": {
+    "handle": "urbandecaycosmetics",
+    "unique_id": "urbandecaycosmetics",
+    "nickname": "urban decay",
+    "verified": true,
+    "follower_count": 498800,
+    "error": null
+  },
+  "itcosmetics": {
+    "handle": "itcosmetics",
+    "unique_id": "itcosmetics",
+    "nickname": "IT Cosmetics",
+    "verified": true,
+    "follower_count": 149100,
+    "error": null
+  },
+  "smashboxcosmetics": {
+    "handle": "smashboxcosmetics",
+    "unique_id": "smashboxcosmetics",
+    "nickname": "smashbox",
+    "verified": true,
+    "follower_count": 185100,
+    "error": null
+  },
+  "tomford": {
+    "handle": "tomford",
+    "unique_id": "tomford",
+    "nickname": "TOM FORD",
+    "verified": true,
+    "follower_count": 3758,
+    "error": null
+  },
+  "dior": {
+    "handle": "dior",
+    "unique_id": "dior",
+    "nickname": "Dior",
+    "verified": true,
+    "follower_count": 9200000,
+    "error": null
+  },
+  "ysl": {
+    "handle": "ysl",
+    "unique_id": "ysl",
+    "nickname": "SAINT LAURENT",
+    "verified": true,
+    "follower_count": 829200,
+    "error": null
+  },
+  "gucci": {
+    "handle": "gucci",
+    "unique_id": "gucci",
+    "nickname": "Gucci",
+    "verified": true,
+    "follower_count": 6600000,
+    "error": null
+  },
+  "versace": {
+    "handle": "versace",
+    "unique_id": "versace",
+    "nickname": "VERSACE",
+    "verified": true,
+    "follower_count": 1700000,
+    "error": null
+  },
+  "burberry": {
+    "handle": "burberry",
+    "unique_id": "burberry",
+    "nickname": "Burberry",
+    "verified": true,
+    "follower_count": 5200000,
+    "error": null
+  },
+  "jomalonelondon": {
+    "handle": "jomalonelondon",
+    "unique_id": "jomalonelondon",
+    "nickname": "Jo Malone London",
+    "verified": true,
+    "follower_count": 277900,
+    "error": null
+  },
+  "lelabofragrances": {
+    "handle": "lelabofragrances",
+    "unique_id": "lelabofragrances",
+    "nickname": "LE LABO Fragrances",
+    "verified": true,
+    "follower_count": 24500,
+    "error": null
+  },
+  "byredo": {
+    "handle": "byredo",
+    "unique_id": "byredo",
+    "nickname": "BYREDO",
+    "verified": true,
+    "follower_count": 46500,
+    "error": null
+  },
+  "diptyque": {
+    "handle": "diptyque",
+    "unique_id": "diptyque",
+    "nickname": "Diptyque",
+    "verified": true,
+    "follower_count": 39700,
+    "error": null
+  },
+  "aesop": {
+    "handle": "aesop",
+    "unique_id": "aesop",
+    "nickname": "Aesop",
+    "verified": true,
+    "follower_count": 14500,
+    "error": null
+  },
+  "sundayriley": {
+    "handle": "sundayriley",
+    "unique_id": "sundayriley",
+    "nickname": "Sunday Riley",
+    "verified": true,
+    "follower_count": 46700,
+    "error": null
+  },
+  "firstaidbeauty": {
+    "handle": "firstaidbeauty",
+    "unique_id": "firstaidbeauty",
+    "nickname": "First Aid Beauty",
+    "verified": true,
+    "follower_count": 179500,
+    "error": null
+  },
+  "youthtothepeople": {
+    "handle": "youthtothepeople",
+    "unique_id": "youthtothepeople",
+    "nickname": "Youth to the People",
+    "verified": true,
+    "follower_count": 234100,
+    "error": null
+  },
+  "caudalie": {
+    "handle": "caudalie",
+    "unique_id": "caudalie",
+    "nickname": "Caudalie",
+    "verified": true,
+    "follower_count": 849200,
+    "error": null
+  },
+  "freshbeauty": {
+    "handle": "freshbeauty",
+    "unique_id": "freshbeauty",
+    "nickname": "Fresh Beauty",
+    "verified": true,
+    "follower_count": 59800,
+    "error": null
+  },
+  "shiseido": {
+    "handle": "shiseido",
+    "unique_id": "shiseido",
+    "nickname": "SHISEIDO",
+    "verified": true,
+    "follower_count": 150900,
+    "error": null
+  },
+  "elemis": {
+    "handle": "elemis",
+    "unique_id": "elemis",
+    "nickname": "ELEMIS",
+    "verified": true,
+    "follower_count": 599100,
+    "error": null
+  },
+  "muradskincare": {
+    "handle": "muradskincare",
+    "unique_id": "muradskincare",
+    "nickname": "Murad Skincare",
+    "verified": true,
+    "follower_count": 84000,
+    "error": null
+  },
+  "dermalogica": {
+    "handle": "dermalogica",
+    "unique_id": "dermalogica",
+    "nickname": "dermalogica",
+    "verified": true,
+    "follower_count": 171800,
+    "error": null
+  },
+  "thebodyshop": {
+    "handle": "thebodyshop",
+    "unique_id": "thebodyshop",
+    "nickname": "The Body Shop",
+    "verified": true,
+    "follower_count": 3887,
+    "error": null
+  },
+  "bathandbodyworks": {
+    "handle": "bathandbodyworks",
+    "unique_id": "bathandbodyworks",
+    "nickname": "Bath & Body Works",
+    "verified": true,
+    "follower_count": 1300000,
+    "error": null
+  },
+  "touchland": {
+    "handle": "touchland",
+    "unique_id": "touchland",
+    "nickname": "touchland",
+    "verified": true,
+    "follower_count": 750700,
+    "error": null
+  },
+  "gisou": {
+    "handle": "gisou",
+    "unique_id": "gisou",
+    "nickname": "Gisou",
+    "verified": true,
+    "follower_count": 1600000,
+    "error": null
+  },
+  "briogeo": {
+    "handle": "briogeo",
+    "unique_id": "briogeo",
+    "nickname": "Briogeo",
+    "verified": true,
+    "follower_count": 61000,
+    "error": null
+  },
+  "patternbeauty": {
+    "handle": "patternbeauty",
+    "unique_id": "patternbeauty",
+    "nickname": "Pattern",
+    "verified": true,
+    "follower_count": 154400,
+    "error": null
+  },
+  "verbproducts": {
+    "handle": "verbproducts",
+    "unique_id": "verbproducts",
+    "nickname": "Verb Products",
+    "verified": true,
+    "follower_count": 44600,
+    "error": null
+  },
+  "moroccanoil": {
+    "handle": "moroccanoil",
+    "unique_id": "moroccanoil",
+    "nickname": "Moroccanoil",
+    "verified": true,
+    "follower_count": 154000,
+    "error": null
+  },
+  "redken": {
+    "handle": "redken",
+    "unique_id": "redken",
+    "nickname": "Redken",
+    "verified": true,
+    "follower_count": 243500,
+    "error": null
+  },
+  "t3micro": {
+    "handle": "t3micro",
+    "unique_id": "t3micro",
+    "nickname": "T3 Micro",
+    "verified": true,
+    "follower_count": 134600,
+    "error": null
+  },
+  "thedrybar": {
+    "handle": "thedrybar",
+    "unique_id": "thedrybar",
+    "nickname": "The Drybar",
+    "verified": true,
+    "follower_count": 36500,
+    "error": null
+  },
+  "sharkbeauty": {
+    "handle": "sharkbeauty",
+    "unique_id": "sharkbeauty",
+    "nickname": "Shark Beauty",
+    "verified": true,
+    "follower_count": 296800,
+    "error": null
+  },
+  "revlon": {
+    "handle": "revlon",
+    "unique_id": "revlon",
+    "nickname": "REVLON",
+    "verified": true,
+    "follower_count": 324900,
+    "error": null
+  },
+  "covergirl": {
+    "handle": "covergirl",
+    "unique_id": "covergirl",
+    "nickname": "COVERGIRL",
+    "verified": true,
+    "follower_count": 196900,
+    "error": null
+  },
+  "milanicosmetics": {
+    "handle": "milanicosmetics",
+    "unique_id": "milanicosmetics",
+    "nickname": "Milani Cosmetics",
+    "verified": true,
+    "follower_count": 0,
+    "error": null
+  },
+  "refybeauty": {
+    "handle": "refybeauty",
+    "unique_id": "refybeauty",
+    "nickname": "REFY",
+    "verified": true,
+    "follower_count": 411600,
+    "error": null
+  },
+  "patricktabeauty": {
+    "handle": "patricktabeauty",
+    "unique_id": "patricktabeauty",
+    "nickname": "Patrick Ta Beauty",
+    "verified": true,
+    "follower_count": 667000,
+    "error": null
+  },
+  "hourglasscosmetics": {
+    "handle": "hourglasscosmetics",
+    "unique_id": "hourglasscosmetics",
+    "nickname": "Hourglass Cosmetics",
+    "verified": true,
+    "follower_count": 320800,
+    "error": null
+  },
+  "lauramercier": {
+    "handle": "lauramercier",
+    "unique_id": "lauramercier",
+    "nickname": "Laura Mercier",
+    "verified": true,
+    "follower_count": 192600,
+    "error": null
+  },
+  "hudabeauty": {
+    "handle": "hudabeauty",
+    "unique_id": "hudabeauty",
+    "nickname": "Huda Beauty",
+    "verified": true,
+    "follower_count": 12500000,
+    "error": null
+  },
+  "anastasiabeverlyhills": {
+    "handle": "anastasiabeverlyhills",
+    "unique_id": "anastasiabeverlyhills",
+    "nickname": "Anastasia Beverly Hills",
+    "verified": true,
+    "follower_count": 1300000,
+    "error": null
+  },
+  "onesize": {
+    "handle": "onesize",
+    "unique_id": "onesize",
+    "nickname": "ONE SIZE BEAUTY",
+    "verified": true,
+    "follower_count": 934800,
+    "error": null
+  },
+  "augustinusbader": {
+    "handle": "augustinusbader",
+    "unique_id": "augustinusbader",
+    "nickname": "Augustinus Bader",
+    "verified": true,
+    "follower_count": 161100,
+    "error": null
+  },
+  "maisonmargiela": {
+    "handle": "maisonmargiela",
+    "unique_id": "maisonmargiela",
+    "nickname": "Maison Margiela",
+    "verified": true,
+    "follower_count": 252400,
+    "error": null
+  },
+  "puma": {
+    "handle": "puma",
+    "unique_id": "puma",
+    "nickname": "PUMA",
+    "verified": true,
+    "follower_count": 6200000,
+    "error": null
+  },
+  "underarmour": {
+    "handle": "underarmour",
+    "unique_id": "underarmour",
+    "nickname": "Under Armour",
+    "verified": true,
+    "follower_count": 1000000,
+    "error": null
+  },
+  "asics": {
+    "handle": "asics",
+    "unique_id": "asics",
+    "nickname": "ASICS",
+    "verified": true,
+    "follower_count": 638400,
+    "error": null
+  },
+  "brooksrunning": {
+    "handle": "brooksrunning",
+    "unique_id": "brooksrunning",
+    "nickname": "Brooks Running",
+    "verified": true,
+    "follower_count": 242600,
+    "error": null
+  },
+  "hoka": {
+    "handle": "hoka",
+    "unique_id": "hoka",
+    "nickname": "HOKA",
+    "verified": true,
+    "follower_count": 274100,
+    "error": null
+  },
+  "saucony": {
+    "handle": "saucony",
+    "unique_id": "saucony",
+    "nickname": "Saucony",
+    "verified": true,
+    "follower_count": 37800,
+    "error": null
+  },
+  "thenorthface": {
+    "handle": "thenorthface",
+    "unique_id": "thenorthface",
+    "nickname": "thenorthface",
+    "verified": true,
+    "follower_count": 1200000,
+    "error": null
+  },
+  "arcteryx": {
+    "handle": "arcteryx",
+    "unique_id": "arcteryx",
+    "nickname": "Arc’teryx",
+    "verified": true,
+    "follower_count": 586800,
+    "error": null
+  },
+  "columbia1938": {
+    "handle": "columbia1938",
+    "unique_id": "columbia1938",
+    "nickname": "Columbia1938",
+    "verified": true,
+    "follower_count": 293200,
+    "error": null
+  },
+  "moncler": {
+    "handle": "moncler",
+    "unique_id": "moncler",
+    "nickname": "MONCLER",
+    "verified": true,
+    "follower_count": 1400000,
+    "error": null
+  },
+  "canadagoose": {
+    "handle": "canadagoose",
+    "unique_id": "canadagoose",
+    "nickname": "Canada Goose",
+    "verified": true,
+    "follower_count": 395800,
+    "error": null
+  },
+  "merrell": {
+    "handle": "merrell",
+    "unique_id": "merrell",
+    "nickname": "merrell",
+    "verified": true,
+    "follower_count": 26200,
+    "error": null
+  },
+  "teva": {
+    "handle": "teva",
+    "unique_id": "teva",
+    "nickname": "Teva",
+    "verified": true,
+    "follower_count": 28700,
+    "error": null
+  },
+  "birkenstock": {
+    "handle": "birkenstock",
+    "unique_id": "birkenstock",
+    "nickname": "BIRKENSTOCK",
+    "verified": true,
+    "follower_count": 63600,
+    "error": null
+  },
+  "ugg": {
+    "handle": "ugg",
+    "unique_id": "ugg",
+    "nickname": "UGG®",
+    "verified": true,
+    "follower_count": 774500,
+    "error": null
+  },
+  "crocs": {
+    "handle": "crocs",
+    "unique_id": "crocs",
+    "nickname": "Crocs",
+    "verified": true,
+    "follower_count": 3300000,
+    "error": null
+  },
+  "timberland": {
+    "handle": "timberland",
+    "unique_id": "timberland",
+    "nickname": "Timberland",
+    "verified": true,
+    "follower_count": 867000,
+    "error": null
+  },
+  "vans": {
+    "handle": "vans",
+    "unique_id": "vans",
+    "nickname": "vans",
+    "verified": true,
+    "follower_count": 1500000,
+    "error": null
+  },
+  "converse": {
+    "handle": "converse",
+    "unique_id": "converse",
+    "nickname": "Converse",
+    "verified": true,
+    "follower_count": 1200000,
+    "error": null
+  },
+  "levis": {
+    "handle": "levis",
+    "unique_id": "levis",
+    "nickname": "LEVI'S",
+    "verified": true,
+    "follower_count": 1900000,
+    "error": null
+  },
+  "carhartt": {
+    "handle": "carhartt",
+    "unique_id": "carhartt",
+    "nickname": "carhartt",
+    "verified": true,
+    "follower_count": 395600,
+    "error": null
+  },
+  "zara": {
+    "handle": "zara",
+    "unique_id": "zara",
+    "nickname": "ZARA",
+    "verified": true,
+    "follower_count": 15100000,
+    "error": null
+  },
+  "hm": {
+    "handle": "hm",
+    "unique_id": "hm",
+    "nickname": "H&M",
+    "verified": true,
+    "follower_count": 1700000,
+    "error": null
+  },
+  "aritzia": {
+    "handle": "aritzia",
+    "unique_id": "aritzia",
+    "nickname": "Aritzia",
+    "verified": true,
+    "follower_count": 393200,
+    "error": null
+  },
+  "reformation": {
+    "handle": "reformation",
+    "unique_id": "reformation",
+    "nickname": "reformation",
+    "verified": true,
+    "follower_count": 279100,
+    "error": null
+  },
+  "everlane": {
+    "handle": "everlane",
+    "unique_id": "everlane",
+    "nickname": "Everlane",
+    "verified": true,
+    "follower_count": 44600,
+    "error": null
+  },
+  "madewell": {
+    "handle": "madewell",
+    "unique_id": "madewell",
+    "nickname": "madewell",
+    "verified": true,
+    "follower_count": 77300,
+    "error": null
+  },
+  "jcrew": {
+    "handle": "jcrew",
+    "unique_id": "jcrew",
+    "nickname": "J.Crew",
+    "verified": true,
+    "follower_count": 86500,
+    "error": null
+  },
+  "oldnavy": {
+    "handle": "oldnavy",
+    "unique_id": "oldnavy",
+    "nickname": "Old Navy",
+    "verified": true,
+    "follower_count": 417900,
+    "error": null
+  },
+  "skims": {
+    "handle": "skims",
+    "unique_id": "skims",
+    "nickname": "SKIMS",
+    "verified": true,
+    "follower_count": 3100000,
+    "error": null
+  },
+  "athleta": {
+    "handle": "athleta",
+    "unique_id": "athleta",
+    "nickname": "ATHLETA",
+    "verified": true,
+    "follower_count": 516700,
+    "error": null
+  },
+  "salomon": {
+    "handle": "salomon",
+    "unique_id": "salomon",
+    "nickname": "Salomon",
+    "verified": true,
+    "follower_count": 389800,
+    "error": null
+  },
+  "hydroflask": {
+    "handle": "hydroflask",
+    "unique_id": "hydroflask",
+    "nickname": "hydroflask",
+    "verified": true,
+    "follower_count": 198500,
+    "error": null
+  },
+  "stanley1913": {
+    "handle": "stanley1913",
+    "unique_id": "stanley1913",
+    "nickname": "Stanley 1913",
+    "verified": true,
+    "follower_count": 1700000,
+    "error": null
+  },
+  "camelbak": {
+    "handle": "camelbak",
+    "unique_id": "camelbak",
+    "nickname": "CamelBak",
+    "verified": true,
+    "follower_count": 56000,
+    "error": null
+  },
+  "liquiddeath": {
+    "handle": "liquiddeath",
+    "unique_id": "liquiddeath",
+    "nickname": "Liquid Death",
+    "verified": true,
+    "follower_count": 7300000,
+    "error": null
+  },
+  "drinkolipop": {
+    "handle": "drinkolipop",
+    "unique_id": "drinkolipop",
+    "nickname": "OLIPOP",
+    "verified": true,
+    "follower_count": 590600,
+    "error": null
+  },
+  "drinkpoppi": {
+    "handle": "drinkpoppi",
+    "unique_id": "drinkpoppi",
+    "nickname": "POPPI",
+    "verified": true,
+    "follower_count": 913900,
+    "error": null
+  },
+  "lacroixwater": {
+    "handle": "lacroixwater",
+    "unique_id": "lacroixwater",
+    "nickname": "LaCroix Sparkling Water",
+    "verified": true,
+    "follower_count": 135900,
+    "error": null
+  },
+  "athleticbrewing": {
+    "handle": "athleticbrewing",
+    "unique_id": "athleticbrewing",
+    "nickname": "AthleticBrewing",
+    "verified": true,
+    "follower_count": 22500,
+    "error": null
+  },
+  "topochico": {
+    "handle": "topochico",
+    "unique_id": "topochico",
+    "nickname": "Topo Chico",
+    "verified": true,
+    "follower_count": 55400,
+    "error": null
+  },
+  "fijiwater": {
+    "handle": "fijiwater",
+    "unique_id": "fijiwater",
+    "nickname": "fijiwater",
+    "verified": true,
+    "follower_count": 22500,
+    "error": null
+  },
+  "drinkhint": {
+    "handle": "drinkhint",
+    "unique_id": "drinkhint",
+    "nickname": "hint water",
+    "verified": true,
+    "follower_count": 168600,
+    "error": null
+  },
+  "celsiusofficial": {
+    "handle": "celsiusofficial",
+    "unique_id": "celsiusofficial",
+    "nickname": "CelsiusOfficial",
+    "verified": true,
+    "follower_count": 7000000,
+    "error": null
+  },
+  "liquidiv": {
+    "handle": "liquidiv",
+    "unique_id": "liquidiv",
+    "nickname": "Liquid I.V.",
+    "verified": true,
+    "follower_count": 211000,
+    "error": null
+  },
+  "drinklmnt": {
+    "handle": "drinklmnt",
+    "unique_id": "drinklmnt",
+    "nickname": "Drink LMNT",
+    "verified": true,
+    "follower_count": 43500,
+    "error": null
+  },
+  "kindsnacks": {
+    "handle": "kindsnacks",
+    "unique_id": "kindsnacks",
+    "nickname": "KIND Snacks",
+    "verified": true,
+    "follower_count": 61200,
+    "error": null
+  },
+  "rxbar": {
+    "handle": "rxbar",
+    "unique_id": "rxbar",
+    "nickname": "RXBAR",
+    "verified": true,
+    "follower_count": 41300,
+    "error": null
+  },
+  "questnutrition": {
+    "handle": "questnutrition",
+    "unique_id": "questnutrition",
+    "nickname": "Quest Nutrition",
+    "verified": true,
+    "follower_count": 513500,
+    "error": null
+  },
+  "chickfila": {
+    "handle": "chickfila",
+    "unique_id": "chickfila",
+    "nickname": "Chick-fil-A",
+    "verified": true,
+    "follower_count": 1100000,
+    "error": null
+  },
+  "chipotle": {
+    "handle": "chipotle",
+    "unique_id": "chipotle",
+    "nickname": "Chipotle",
+    "verified": true,
+    "follower_count": 3000000,
+    "error": null
+  },
+  "shakeshack": {
+    "handle": "shakeshack",
+    "unique_id": "shakeshack",
+    "nickname": "SHAKE SHACK",
+    "verified": true,
+    "follower_count": 245300,
+    "error": null
+  },
+  "sweetgreen": {
+    "handle": "sweetgreen",
+    "unique_id": "sweetgreen",
+    "nickname": "sweetgreen",
+    "verified": true,
+    "follower_count": 249000,
+    "error": null
+  },
+  "dunkin": {
+    "handle": "dunkin",
+    "unique_id": "dunkin",
+    "nickname": "Dunkin'",
+    "verified": true,
+    "follower_count": 3700000,
+    "error": null
+  },
+  "peetscoffee": {
+    "handle": "peetscoffee",
+    "unique_id": "peetscoffee",
+    "nickname": "Peet’s Coffee",
+    "verified": true,
+    "follower_count": 36400,
+    "error": null
+  },
+  "bluebottle": {
+    "handle": "bluebottle",
+    "unique_id": "bluebottle",
+    "nickname": "Blue Bottle Coffee",
+    "verified": true,
+    "follower_count": 19100,
+    "error": null
+  },
+  "popeyes": {
+    "handle": "popeyes",
+    "unique_id": "popeyes",
+    "nickname": "Popeyes",
+    "verified": true,
+    "follower_count": 781600,
+    "error": null
+  },
+  "krispykreme": {
+    "handle": "krispykreme",
+    "unique_id": "krispykreme",
+    "nickname": "Krispy Kreme",
+    "verified": true,
+    "follower_count": 236100,
+    "error": null
+  },
+  "benandjerrys": {
+    "handle": "benandjerrys",
+    "unique_id": "benandjerrys",
+    "nickname": "benandjerrys",
+    "verified": true,
+    "follower_count": 4200000,
+    "error": null
+  },
+  "tillamook": {
+    "handle": "tillamook",
+    "unique_id": "tillamook",
+    "nickname": "Tillamook",
+    "verified": true,
+    "follower_count": 63700,
+    "error": null
+  },
+  "cocacola": {
+    "handle": "cocacola",
+    "unique_id": "cocacola",
+    "nickname": "Coca-Cola",
+    "verified": true,
+    "follower_count": 5700000,
+    "error": null
+  },
+  "pepsi": {
+    "handle": "pepsi",
+    "unique_id": "pepsi",
+    "nickname": "Pepsi",
+    "verified": true,
+    "follower_count": 3300000,
+    "error": null
+  },
+  "lecreuset": {
+    "handle": "lecreuset",
+    "unique_id": "lecreuset",
+    "nickname": "Le Creuset",
+    "verified": true,
+    "follower_count": 492500,
+    "error": null
+  },
+  "webergrills": {
+    "handle": "webergrills",
+    "unique_id": "webergrills",
+    "nickname": "Weber Grills",
+    "verified": true,
+    "follower_count": 179700,
+    "error": null
+  },
+  "traegergrills": {
+    "handle": "traegergrills",
+    "unique_id": "traegergrills",
+    "nickname": "Traeger Grills",
+    "verified": true,
+    "follower_count": 374700,
+    "error": null
+  },
+  "sharkhome": {
+    "handle": "sharkhome",
+    "unique_id": "sharkhome",
+    "nickname": "Shark Home",
+    "verified": true,
+    "follower_count": 547200,
+    "error": null
+  },
+  "irobot": {
+    "handle": "irobot",
+    "unique_id": "irobot",
+    "nickname": "iRobot",
+    "verified": true,
+    "follower_count": 75400,
+    "error": null
+  },
+  "nespresso": {
+    "handle": "nespresso",
+    "unique_id": "nespresso",
+    "nickname": "Nespresso",
+    "verified": true,
+    "follower_count": 483200,
+    "error": null
+  },
+  "keurig": {
+    "handle": "keurig",
+    "unique_id": "keurig",
+    "nickname": "Keurig",
+    "verified": true,
+    "follower_count": 49500,
+    "error": null
+  },
+  "samsung": {
+    "handle": "samsung",
+    "unique_id": "samsung",
+    "nickname": "Samsung",
+    "verified": true,
+    "follower_count": 6500000,
+    "error": null
+  },
+  "sony": {
+    "handle": "sony",
+    "unique_id": "sony",
+    "nickname": "Sony",
+    "verified": true,
+    "follower_count": 3800000,
+    "error": null
+  },
+  "bose": {
+    "handle": "bose",
+    "unique_id": "bose",
+    "nickname": "Bose",
+    "verified": true,
+    "follower_count": 519400,
+    "error": null
+  },
+  "sennheiser": {
+    "handle": "sennheiser",
+    "unique_id": "sennheiser",
+    "nickname": "Sennheiser",
+    "verified": true,
+    "follower_count": 0,
+    "error": null
+  },
+  "jblaudio": {
+    "handle": "jblaudio",
+    "unique_id": "jblaudio",
+    "nickname": "JBL",
+    "verified": true,
+    "follower_count": 510300,
+    "error": null
+  },
+  "beatsbydre": {
+    "handle": "beatsbydre",
+    "unique_id": "beatsbydre",
+    "nickname": "Beats by Dre",
+    "verified": true,
+    "follower_count": 849400,
+    "error": null
+  },
+  "logitech": {
+    "handle": "logitech",
+    "unique_id": "logitech",
+    "nickname": "Logitech",
+    "verified": true,
+    "follower_count": 164800,
+    "error": null
+  },
+  "gopro": {
+    "handle": "gopro",
+    "unique_id": "gopro",
+    "nickname": "GoPro",
+    "verified": true,
+    "follower_count": 3500000,
+    "error": null
+  },
+  "fitbit": {
+    "handle": "fitbit",
+    "unique_id": "fitbit",
+    "nickname": "Fitbit",
+    "verified": true,
+    "follower_count": 5724,
+    "error": null
+  },
+  "whoop": {
+    "handle": "whoop",
+    "unique_id": "whoop",
+    "nickname": "WHOOP",
+    "verified": true,
+    "follower_count": 426100,
+    "error": null
+  },
+  "ouraring": {
+    "handle": "ouraring",
+    "unique_id": "ouraring",
+    "nickname": "ouraring",
+    "verified": true,
+    "follower_count": 170400,
+    "error": null
+  },
+  "nintendoamerica": {
+    "handle": "nintendoamerica",
+    "unique_id": "nintendoamerica",
+    "nickname": "Nintendo of America",
+    "verified": true,
+    "follower_count": 161300,
+    "error": null
+  },
+  "playstation": {
+    "handle": "playstation",
+    "unique_id": "playstation",
+    "nickname": "PlayStation",
+    "verified": true,
+    "follower_count": 6600000,
+    "error": null
+  },
+  "xbox": {
+    "handle": "xbox",
+    "unique_id": "xbox",
+    "nickname": "XBOX",
+    "verified": true,
+    "follower_count": 9900000,
+    "error": null
+  },
+  "tiffanyandco": {
+    "handle": "tiffanyandco",
+    "unique_id": "tiffanyandco",
+    "nickname": "Tiffany&Co.",
+    "verified": true,
+    "follower_count": 663600,
+    "error": null
+  },
+  "vancleefarpels": {
+    "handle": "vancleefarpels",
+    "unique_id": "vancleefarpels",
+    "nickname": "Van Cleef & Arpels",
+    "verified": true,
+    "follower_count": 464400,
+    "error": null
+  },
+  "eucerin": {
+    "handle": "eucerin",
+    "unique_id": "eucerin",
+    "nickname": "Eucerin",
+    "verified": true,
+    "follower_count": 179500,
+    "error": null
+  },
+  "sttropeztan": {
+    "handle": "sttropeztan",
+    "unique_id": "sttropeztan",
+    "nickname": "sttropeztan",
+    "verified": false,
+    "follower_count": 64800,
+    "error": null
   }
 }

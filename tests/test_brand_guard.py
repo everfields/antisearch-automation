@@ -41,9 +41,10 @@ def test_non_brand_verdicts_are_never_flagged():
 def test_brand_verdicts_are_flagged_even_off_the_lexicon():
     for v in UNTAGGED_BRANDS:
         assert brand_reason(v, BRANDS, ALLOW), v
-    # heuristics alone (no lexicon, no allowlist): model tokens and product nouns
-    assert brand_reason("acme ultra glow 2x serum") and brand_reason("glowco spf50+")
-    assert brand_reason("marca crema hidratante intensa")
+    # Unknown product-shaped verdicts are not skipped; only a recognized brand is.
+    assert brand_reason("acme ultra glow 2x serum") is None
+    assert brand_reason("glowco spf50+") is None
+    assert brand_reason("marca crema hidratante intensa") is None
     assert brand_reason("severance") is None and brand_reason("deep focus") is None
 
 
@@ -77,19 +78,19 @@ def test_live_run_brand_with_handle_still_posts_and_breaker_turns_guard_off(tmp_
     assert out[0].status == "published" and creates[0]["text"] == "mascara → medik8 intelligent retinol 10tr"
 
 
-def test_shaping_stick_and_contour_are_product_nouns():
-    """2026-11-11: cream contour → makeup by mario softsculpt shaping stick went out untagged
-    because 'stick'/'contour' were not product nouns and the brand was not allowlisted."""
+def test_unknown_product_shape_is_not_skipped_a_named_brand_is_tagged():
+    """2026-11-29: detection is by brand name/alias, not product nouns.
+    'nike metcon 10' tags Nike; an unknown 'acme cream contour stick' is not skipped."""
     from datetime import date
-    assert brand_reason("makeup by mario softsculpt shaping stick")
-    assert brand_reason("acme cream contour stick")
+    assert brand_reason("makeup by mario softsculpt shaping stick", BRANDS, ALLOW)
+    assert brand_reason("acme cream contour stick") is None
     tag = allowlisted("makeup by mario softsculpt shaping stick", "tiktok", ALLOW, date(2026, 11, 12))
     assert tag.handle == "@makeupbymario", tag.reason
 
 
-def test_2026_11_29_refill_tags_and_nike_no_longer_slips_untagged():
-    """2026-11-29: allowlist checks had gone stale (30 days), so brand verdicts were skipped;
-    gym shoes women → nike metcon 10 also posted untagged (nike not in brands.txt, no product noun)."""
+def test_2026_11_29_refill_tags_and_nike_is_tagged_by_name():
+    """A verdict that names an allowlisted brand is tagged, even with no product noun.
+    A recognized brand with no confirmed handle is still skipped."""
     from datetime import date
     day = date(2026, 11, 29)
     for verdict, handle in [
@@ -103,8 +104,12 @@ def test_2026_11_29_refill_tags_and_nike_no_longer_slips_untagged():
         ("ninja air fryer pro xl af181", "@ninjakitchen"),
         ("jeni’s brown butter almond brittle", "@jenisicecreams"),
         ("vitamix ascent x5", "@vitamix"),
+        ("nike metcon 10", "@nike"),
+        ("adidas stan smith", "@adidas"),
+        ("lululemon align high-rise pant", "@lululemon"),
+        ("bobbi brown vitamin enriched face base", "@bobbibrowncosmetics"),
     ]:
         tag = allowlisted(verdict, "tiktok", ALLOW, day)
         assert tag.handle == handle, (verdict, tag.reason)
-    assert brand_reason("nike metcon 10", BRANDS, ALLOW)
-    assert allowlisted("nike metcon 10", "tiktok", ALLOW, day).handle == ""
+    assert brand_reason("anker maggo 3-in-1 wireless charging station", BRANDS, ALLOW)
+    assert allowlisted("anker maggo 3-in-1 wireless charging station", "tiktok", ALLOW, day).handle == ""
