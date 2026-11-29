@@ -1146,6 +1146,2396 @@
       "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId lancome.official, nickname 'Lancôme', verified true, 572.2K followers; Lancôme US press releases name @lancome.official as the official TikTok"
     }
   },
+  "nike": {
+    "kind": "brand",
+    "aliases": [
+      "nike metcon 10",
+      "nike metcon"
+    ],
+    "tiktok": {
+      "handle": "@nike",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "9.5M",
+      "official_evidence": "https://www.tiktok.com/@nike (Nike official profile: Just Do It.)",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId nike, nickname 'Nike', verified true, 9.5M followers"
+    }
+  },
+  "adidas": {
+    "kind": "brand",
+    "aliases": [
+      "adidas adizero evo sl",
+      "adidas stan smith",
+      "adidas adizero"
+    ],
+    "tiktok": {
+      "handle": "@adidas",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "12.4M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId adidas, nickname 'adidas', verified true, 12.4M followers; tiktok.com/@adidas"
+    }
+  },
+  "lululemon": {
+    "kind": "brand",
+    "aliases": [
+      "lululemon align high-rise pant",
+      "lululemon align"
+    ],
+    "tiktok": {
+      "handle": "@lululemon",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "1.5M",
+      "official_evidence": "https://www.tiktok.com/@lululemon",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId lululemon, nickname 'lululemon', verified true, 1.5M followers"
+    }
+  },
+  "bobbi brown": {
+    "kind": "brand",
+    "aliases": [
+      "bobbi brown vitamin enriched face base"
+    ],
+    "tiktok": {
+      "handle": "@bobbibrowncosmetics",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "174.1K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId bobbibrowncosmetics, nickname 'Bobbi Brown', verified true, 174.1K followers; tiktok.com/@bobbibrowncosmetics"
+    }
+  },
+  "glossier": {
+    "kind": "brand",
+    "aliases": [
+      "glossier cloud paint",
+      "glossier boy brow"
+    ],
+    "tiktok": {
+      "handle": "@glossier",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "1.1M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId glossier, nickname 'Glossier', verified true, 1.1M followers; tiktok.com/@glossier"
+    }
+  },
+  "olaplex": {
+    "kind": "brand",
+    "aliases": [
+      "olaplex no. 3",
+      "olaplex nº 4"
+    ],
+    "tiktok": {
+      "handle": "@olaplex",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "492.1K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId olaplex, nickname 'Olaplex', verified true, 492.1K followers; tiktok.com/@olaplex"
+    }
+  },
+  "sk-ii": {
+    "kind": "brand",
+    "aliases": [
+      "sk-ii facial treatment mask",
+      "skii"
+    ],
+    "tiktok": {
+      "handle": "@skii.usa",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "53.8K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId skii.usa, nickname 'SK-II', verified true, 53.8K followers; tiktok.com/@skii.usa"
+    }
+  },
+  "maui jim": {
+    "kind": "brand",
+    "aliases": [],
+    "tiktok": {
+      "handle": "@mauijim",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "24.8K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId mauijim, nickname 'Maui Jim', verified true, 24.8K followers"
+    }
+  },
+  "tatcha": {
+    "kind": "brand",
+    "aliases": [
+      "tatcha the dewey skin cream"
+    ],
+    "tiktok": {
+      "handle": "@tatcha",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "223K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId tatcha, nickname 'Tatcha', verified true, 223K followers"
+    }
+  },
+  "drunk elephant": {
+    "kind": "brand",
+    "aliases": [
+      "drunk elephant protini"
+    ],
+    "tiktok": {
+      "handle": "@drunkelephant",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "1.3M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId drunkelephant, nickname 'Drunk Elephant', verified true, 1.3M followers"
+    }
+  },
+  "glow recipe": {
+    "kind": "brand",
+    "aliases": [
+      "glow recipe watermelon glow"
+    ],
+    "tiktok": {
+      "handle": "@glowrecipe",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "1.9M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId glowrecipe, nickname 'Glow Recipe', verified true, 1.9M followers"
+    }
+  },
+  "sol de janeiro": {
+    "kind": "brand",
+    "aliases": [
+      "sol de janeiro brazilian bum bum cream"
+    ],
+    "tiktok": {
+      "handle": "@soldejaneiro",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "3.5M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId soldejaneiro, nickname 'Sol de Janeiro', verified true, 3.5M followers"
+    }
+  },
+  "rhode": {
+    "kind": "brand",
+    "aliases": [
+      "rhode peptide lip tint"
+    ],
+    "tiktok": {
+      "handle": "@rhode",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "2.5M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId rhode, nickname 'rhode skin', verified true, 2.5M followers"
+    }
+  },
+  "saie": {
+    "kind": "brand",
+    "aliases": [],
+    "tiktok": {
+      "handle": "@saiebeauty",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "1M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId saiebeauty, nickname 'Saie', verified true, 1M followers"
+    }
+  },
+  "ilia": {
+    "kind": "brand",
+    "aliases": [
+      "ilia super serum skin tint"
+    ],
+    "tiktok": {
+      "handle": "@iliabeauty",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "251.4K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId iliabeauty, nickname 'ILIA Beauty', verified true, 251.4K followers"
+    }
+  },
+  "merit beauty": {
+    "kind": "brand",
+    "aliases": [],
+    "tiktok": {
+      "handle": "@merit",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "350.7K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId merit, nickname 'MERIT Beauty', verified true, 350.7K followers"
+    }
+  },
+  "kosas": {
+    "kind": "brand",
+    "aliases": [
+      "kosas revealed skin enhancer"
+    ],
+    "tiktok": {
+      "handle": "@kosas",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "447K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId kosas, nickname 'Kosas', verified true, 447K followers"
+    }
+  },
+  "tower 28": {
+    "kind": "brand",
+    "aliases": [
+      "tower 28 sos spray"
+    ],
+    "tiktok": {
+      "handle": "@tower28beauty",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "429.8K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId tower28beauty, nickname 'Tower 28 Beauty', verified true, 429.8K followers"
+    }
+  },
+  "supergoop": {
+    "kind": "brand",
+    "aliases": [
+      "supergoop unseen sunscreen"
+    ],
+    "tiktok": {
+      "handle": "@supergoop",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "201.6K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId supergoop, nickname 'Supergoop', verified true, 201.6K followers"
+    }
+  },
+  "coola": {
+    "kind": "brand",
+    "aliases": [
+      "coola classic body sunscreen"
+    ],
+    "tiktok": {
+      "handle": "@coola",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "61.5K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId coola, nickname 'COOLA', verified true, 61.5K followers"
+    }
+  },
+  "the inkey list": {
+    "kind": "brand",
+    "aliases": [
+      "the inkey list hyaluronic acid"
+    ],
+    "tiktok": {
+      "handle": "@theinkeylist",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "656.2K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId theinkeylist, nickname 'The INKEY List', verified true, 656.2K followers"
+    }
+  },
+  "good molecules": {
+    "kind": "brand",
+    "aliases": [
+      "good molecules niacinamide"
+    ],
+    "tiktok": {
+      "handle": "@goodmolecules",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "352.6K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId goodmolecules, nickname 'Good Molecules', verified true, 352.6K followers"
+    }
+  },
+  "cetaphil": {
+    "kind": "brand",
+    "aliases": [
+      "cetaphil gentle skin cleanser"
+    ],
+    "tiktok": {
+      "handle": "@cetaphil",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "267.1K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId cetaphil, nickname 'Cetaphil US', verified true, 267.1K followers"
+    }
+  },
+  "aveeno": {
+    "kind": "brand",
+    "aliases": [],
+    "tiktok": {
+      "handle": "@aveeno_us",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "73.8K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId aveeno_us, nickname 'Aveeno', verified true, 73.8K followers"
+    }
+  },
+  "olay": {
+    "kind": "brand",
+    "aliases": [
+      "olay regenerist"
+    ],
+    "tiktok": {
+      "handle": "@olay",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "197.4K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId olay, nickname 'Olay Skin Care', verified true, 197.4K followers"
+    }
+  },
+  "avène": {
+    "kind": "brand",
+    "aliases": [
+      "avène thermal spring water",
+      "avene"
+    ],
+    "tiktok": {
+      "handle": "@aveneusa",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "38.4K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId aveneusa, nickname 'AveneUSA', verified true, 38.4K followers"
+    }
+  },
+  "vichy": {
+    "kind": "brand",
+    "aliases": [
+      "vichy mineral 89"
+    ],
+    "tiktok": {
+      "handle": "@vichylaboratoires",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "263.1K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId vichylaboratoires, nickname 'Vichy Laboratoires', verified true, 263.1K followers"
+    }
+  },
+  "kiehl's": {
+    "kind": "brand",
+    "aliases": [
+      "kiehl's ultra facial cream",
+      "kiehls"
+    ],
+    "tiktok": {
+      "handle": "@kiehls",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "285.4K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId kiehls, nickname \"Kiehl's Since 1851\", verified true, 285.4K followers"
+    }
+  },
+  "estée lauder": {
+    "kind": "brand",
+    "aliases": [
+      "estee lauder advanced night repair",
+      "estée lauder advanced night repair"
+    ],
+    "tiktok": {
+      "handle": "@esteelauder",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "392.8K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId esteelauder, nickname 'Estée Lauder', verified true, 392.8K followers"
+    }
+  },
+  "mac cosmetics": {
+    "kind": "brand",
+    "aliases": [
+      "mac studio fix"
+    ],
+    "tiktok": {
+      "handle": "@maccosmetics",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "1.3M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId maccosmetics, nickname 'M·A·C Cosmetics', verified true, 1.3M followers"
+    }
+  },
+  "maybelline": {
+    "kind": "brand",
+    "aliases": [
+      "maybelline lash sensational",
+      "maybelline fit me"
+    ],
+    "tiktok": {
+      "handle": "@maybelline",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "1.3M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId maybelline, nickname 'Maybelline NY', verified true, 1.3M followers"
+    }
+  },
+  "l'oréal paris": {
+    "kind": "brand",
+    "aliases": [
+      "l'oreal paris",
+      "loreal paris",
+      "l’oréal paris"
+    ],
+    "tiktok": {
+      "handle": "@lorealparis",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "2M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId lorealparis, nickname 'L’Oréal Paris', verified true, 2M followers"
+    }
+  },
+  "nyx professional makeup": {
+    "kind": "brand",
+    "aliases": [
+      "nyx butter gloss"
+    ],
+    "tiktok": {
+      "handle": "@nyxcosmetics",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "1.5M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId nyxcosmetics, nickname 'NYX Professional Makeup', verified true, 1.5M followers"
+    }
+  },
+  "too faced": {
+    "kind": "brand",
+    "aliases": [
+      "too faced better than sex"
+    ],
+    "tiktok": {
+      "handle": "@toofaced",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "1.6M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId toofaced, nickname 'Too Faced', verified true, 1.6M followers"
+    }
+  },
+  "urban decay": {
+    "kind": "brand",
+    "aliases": [],
+    "tiktok": {
+      "handle": "@urbandecaycosmetics",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "498.8K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId urbandecaycosmetics, nickname 'urban decay', verified true, 498.8K followers"
+    }
+  },
+  "it cosmetics": {
+    "kind": "brand",
+    "aliases": [
+      "it cosmetics cc+",
+      "it cosmetics bye bye under eye"
+    ],
+    "tiktok": {
+      "handle": "@itcosmetics",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "149.1K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId itcosmetics, nickname 'IT Cosmetics', verified true, 149.1K followers"
+    }
+  },
+  "smashbox": {
+    "kind": "brand",
+    "aliases": [],
+    "tiktok": {
+      "handle": "@smashboxcosmetics",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "185.1K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId smashboxcosmetics, nickname 'smashbox', verified true, 185.1K followers"
+    }
+  },
+  "tom ford": {
+    "kind": "brand",
+    "aliases": [
+      "tom ford oud wood",
+      "tom ford lost cherry"
+    ],
+    "tiktok": {
+      "handle": "@tomford",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "3.8K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId tomford, nickname 'TOM FORD', verified true, 3.8K followers"
+    }
+  },
+  "dior": {
+    "kind": "brand",
+    "aliases": [
+      "dior sauvage",
+      "dior backstage"
+    ],
+    "tiktok": {
+      "handle": "@dior",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "9.2M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId dior, nickname 'Dior', verified true, 9.2M followers"
+    }
+  },
+  "ysl beauty": {
+    "kind": "brand",
+    "aliases": [
+      "ysl libre",
+      "yves saint laurent beauty"
+    ],
+    "tiktok": {
+      "handle": "@ysl",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "829.2K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId ysl, nickname 'SAINT LAURENT', verified true, 829.2K followers"
+    }
+  },
+  "gucci": {
+    "kind": "brand",
+    "aliases": [
+      "gucci flora",
+      "gucci bloom"
+    ],
+    "tiktok": {
+      "handle": "@gucci",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "6.6M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId gucci, nickname 'Gucci', verified true, 6.6M followers"
+    }
+  },
+  "versace": {
+    "kind": "brand",
+    "aliases": [
+      "versace eros",
+      "versace bright crystal"
+    ],
+    "tiktok": {
+      "handle": "@versace",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "1.7M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId versace, nickname 'VERSACE', verified true, 1.7M followers"
+    }
+  },
+  "burberry": {
+    "kind": "brand",
+    "aliases": [
+      "burberry kensington heritage trench coat",
+      "burberry her"
+    ],
+    "tiktok": {
+      "handle": "@burberry",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "5.2M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId burberry, nickname 'Burberry', verified true, 5.2M followers"
+    }
+  },
+  "jo malone london": {
+    "kind": "brand",
+    "aliases": [
+      "jo malone english pear",
+      "jo malone"
+    ],
+    "tiktok": {
+      "handle": "@jomalonelondon",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "277.9K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId jomalonelondon, nickname 'Jo Malone London', verified true, 277.9K followers"
+    }
+  },
+  "le labo": {
+    "kind": "brand",
+    "aliases": [
+      "le labo santal 33",
+      "le labo another 13"
+    ],
+    "tiktok": {
+      "handle": "@lelabofragrances",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "24.5K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId lelabofragrances, nickname 'LE LABO Fragrances', verified true, 24.5K followers"
+    }
+  },
+  "byredo": {
+    "kind": "brand",
+    "aliases": [
+      "byredo gypsy water",
+      "byredo blanche"
+    ],
+    "tiktok": {
+      "handle": "@byredo",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "46.5K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId byredo, nickname 'BYREDO', verified true, 46.5K followers"
+    }
+  },
+  "diptyque": {
+    "kind": "brand",
+    "aliases": [
+      "diptyque baies",
+      "diptyque philosykos"
+    ],
+    "tiktok": {
+      "handle": "@diptyque",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "39.7K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId diptyque, nickname 'Diptyque', verified true, 39.7K followers"
+    }
+  },
+  "aesop": {
+    "kind": "brand",
+    "aliases": [],
+    "tiktok": {
+      "handle": "@aesop",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "14.5K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId aesop, nickname 'Aesop', verified true, 14.5K followers"
+    }
+  },
+  "sunday riley": {
+    "kind": "brand",
+    "aliases": [
+      "sunday riley good genes"
+    ],
+    "tiktok": {
+      "handle": "@sundayriley",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "46.7K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId sundayriley, nickname 'Sunday Riley', verified true, 46.7K followers"
+    }
+  },
+  "first aid beauty": {
+    "kind": "brand",
+    "aliases": [
+      "first aid beauty ultra repair cream"
+    ],
+    "tiktok": {
+      "handle": "@firstaidbeauty",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "179.5K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId firstaidbeauty, nickname 'First Aid Beauty', verified true, 179.5K followers"
+    }
+  },
+  "youth to the people": {
+    "kind": "brand",
+    "aliases": [
+      "youth to the people superfood cleanser"
+    ],
+    "tiktok": {
+      "handle": "@youthtothepeople",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "234.1K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId youthtothepeople, nickname 'Youth to the People', verified true, 234.1K followers"
+    }
+  },
+  "caudalie": {
+    "kind": "brand",
+    "aliases": [
+      "caudalie vinoperfect"
+    ],
+    "tiktok": {
+      "handle": "@caudalie",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "849.2K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId caudalie, nickname 'Caudalie', verified true, 849.2K followers"
+    }
+  },
+  "fresh beauty": {
+    "kind": "brand",
+    "aliases": [
+      "fresh soy face cleanser"
+    ],
+    "tiktok": {
+      "handle": "@freshbeauty",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "59.8K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId freshbeauty, nickname 'Fresh Beauty', verified true, 59.8K followers"
+    }
+  },
+  "shiseido": {
+    "kind": "brand",
+    "aliases": [
+      "shiseido ultimune"
+    ],
+    "tiktok": {
+      "handle": "@shiseido",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "150.9K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId shiseido, nickname 'SHISEIDO', verified true, 150.9K followers"
+    }
+  },
+  "elemis": {
+    "kind": "brand",
+    "aliases": [
+      "elemis pro-collagen"
+    ],
+    "tiktok": {
+      "handle": "@elemis",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "599.1K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId elemis, nickname 'ELEMIS', verified true, 599.1K followers"
+    }
+  },
+  "murad": {
+    "kind": "brand",
+    "aliases": [
+      "murad retinoid youth renewal"
+    ],
+    "tiktok": {
+      "handle": "@muradskincare",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "84K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId muradskincare, nickname 'Murad Skincare', verified true, 84K followers"
+    }
+  },
+  "dermalogica": {
+    "kind": "brand",
+    "aliases": [
+      "dermalogica daily microfoliant"
+    ],
+    "tiktok": {
+      "handle": "@dermalogica",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "171.8K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId dermalogica, nickname 'dermalogica', verified true, 171.8K followers"
+    }
+  },
+  "the body shop": {
+    "kind": "brand",
+    "aliases": [
+      "the body shop tea tree"
+    ],
+    "tiktok": {
+      "handle": "@thebodyshop",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "3.9K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId thebodyshop, nickname 'The Body Shop', verified true, 3.9K followers"
+    }
+  },
+  "bath & body works": {
+    "kind": "brand",
+    "aliases": [
+      "bath and body works"
+    ],
+    "tiktok": {
+      "handle": "@bathandbodyworks",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "1.3M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId bathandbodyworks, nickname 'Bath & Body Works', verified true, 1.3M followers"
+    }
+  },
+  "touchland": {
+    "kind": "brand",
+    "aliases": [
+      "touchland power mist"
+    ],
+    "tiktok": {
+      "handle": "@touchland",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "750.7K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId touchland, nickname 'touchland', verified true, 750.7K followers"
+    }
+  },
+  "gisou": {
+    "kind": "brand",
+    "aliases": [
+      "gisou honey infused hair oil"
+    ],
+    "tiktok": {
+      "handle": "@gisou",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "1.6M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId gisou, nickname 'Gisou', verified true, 1.6M followers"
+    }
+  },
+  "briogeo": {
+    "kind": "brand",
+    "aliases": [
+      "briogeo don't despair, repair"
+    ],
+    "tiktok": {
+      "handle": "@briogeo",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "61K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId briogeo, nickname 'Briogeo', verified true, 61K followers"
+    }
+  },
+  "pattern beauty": {
+    "kind": "brand",
+    "aliases": [
+      "pattern leave-in conditioner"
+    ],
+    "tiktok": {
+      "handle": "@patternbeauty",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "154.4K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId patternbeauty, nickname 'Pattern', verified true, 154.4K followers"
+    }
+  },
+  "verb products": {
+    "kind": "brand",
+    "aliases": [
+      "verb ghost oil"
+    ],
+    "tiktok": {
+      "handle": "@verbproducts",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "44.6K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId verbproducts, nickname 'Verb Products', verified true, 44.6K followers"
+    }
+  },
+  "moroccanoil": {
+    "kind": "brand",
+    "aliases": [
+      "moroccanoil treatment"
+    ],
+    "tiktok": {
+      "handle": "@moroccanoil",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "154K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId moroccanoil, nickname 'Moroccanoil', verified true, 154K followers"
+    }
+  },
+  "redken": {
+    "kind": "brand",
+    "aliases": [
+      "redken acidic bonding concentrate"
+    ],
+    "tiktok": {
+      "handle": "@redken",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "243.5K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId redken, nickname 'Redken', verified true, 243.5K followers"
+    }
+  },
+  "t3": {
+    "kind": "brand",
+    "aliases": [
+      "t3 cura",
+      "t3 featherweight"
+    ],
+    "tiktok": {
+      "handle": "@t3micro",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "134.6K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId t3micro, nickname 'T3 Micro', verified true, 134.6K followers"
+    }
+  },
+  "drybar": {
+    "kind": "brand",
+    "aliases": [
+      "drybar high roller"
+    ],
+    "tiktok": {
+      "handle": "@thedrybar",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "36.5K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId thedrybar, nickname 'The Drybar', verified true, 36.5K followers"
+    }
+  },
+  "shark beauty": {
+    "kind": "brand",
+    "aliases": [
+      "shark flexstyle"
+    ],
+    "tiktok": {
+      "handle": "@sharkbeauty",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "296.8K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId sharkbeauty, nickname 'Shark Beauty', verified true, 296.8K followers"
+    }
+  },
+  "revlon": {
+    "kind": "brand",
+    "aliases": [
+      "revlon colorstay"
+    ],
+    "tiktok": {
+      "handle": "@revlon",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "324.9K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId revlon, nickname 'REVLON', verified true, 324.9K followers"
+    }
+  },
+  "covergirl": {
+    "kind": "brand",
+    "aliases": [
+      "covergirl lash blast"
+    ],
+    "tiktok": {
+      "handle": "@covergirl",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "196.9K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId covergirl, nickname 'COVERGIRL', verified true, 196.9K followers"
+    }
+  },
+  "milani": {
+    "kind": "brand",
+    "aliases": [
+      "milani make it last"
+    ],
+    "tiktok": {
+      "handle": "@milanicosmetics",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId milanicosmetics, nickname 'Milani Cosmetics', verified true, ? followers"
+    }
+  },
+  "refy": {
+    "kind": "brand",
+    "aliases": [
+      "refy brow sculpt"
+    ],
+    "tiktok": {
+      "handle": "@refybeauty",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "411.6K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId refybeauty, nickname 'REFY', verified true, 411.6K followers"
+    }
+  },
+  "patrick ta": {
+    "kind": "brand",
+    "aliases": [
+      "patrick ta major dimension"
+    ],
+    "tiktok": {
+      "handle": "@patricktabeauty",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "667K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId patricktabeauty, nickname 'Patrick Ta Beauty', verified true, 667K followers"
+    }
+  },
+  "hourglass": {
+    "kind": "brand",
+    "aliases": [
+      "hourglass ambient lighting"
+    ],
+    "tiktok": {
+      "handle": "@hourglasscosmetics",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "320.8K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId hourglasscosmetics, nickname 'Hourglass Cosmetics', verified true, 320.8K followers"
+    }
+  },
+  "laura mercier": {
+    "kind": "brand",
+    "aliases": [
+      "laura mercier translucent loose setting powder"
+    ],
+    "tiktok": {
+      "handle": "@lauramercier",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "192.6K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId lauramercier, nickname 'Laura Mercier', verified true, 192.6K followers"
+    }
+  },
+  "huda beauty": {
+    "kind": "brand",
+    "aliases": [
+      "huda beauty easy bake"
+    ],
+    "tiktok": {
+      "handle": "@hudabeauty",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "12.5M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId hudabeauty, nickname 'Huda Beauty', verified true, 12.5M followers"
+    }
+  },
+  "anastasia beverly hills": {
+    "kind": "brand",
+    "aliases": [
+      "anastasia beverly hills dipbrow"
+    ],
+    "tiktok": {
+      "handle": "@anastasiabeverlyhills",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "1.3M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId anastasiabeverlyhills, nickname 'Anastasia Beverly Hills', verified true, 1.3M followers"
+    }
+  },
+  "one size beauty": {
+    "kind": "brand",
+    "aliases": [
+      "one size on 'til dawn"
+    ],
+    "tiktok": {
+      "handle": "@onesize",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "934.8K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId onesize, nickname 'ONE SIZE BEAUTY', verified true, 934.8K followers"
+    }
+  },
+  "augustinus bader": {
+    "kind": "brand",
+    "aliases": [
+      "augustinus bader the rich cream"
+    ],
+    "tiktok": {
+      "handle": "@augustinusbader",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "161.1K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId augustinusbader, nickname 'Augustinus Bader', verified true, 161.1K followers"
+    }
+  },
+  "maison margiela": {
+    "kind": "brand",
+    "aliases": [
+      "maison margiela replica",
+      "replica jazz club"
+    ],
+    "tiktok": {
+      "handle": "@maisonmargiela",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "252.4K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId maisonmargiela, nickname 'Maison Margiela', verified true, 252.4K followers"
+    }
+  },
+  "puma": {
+    "kind": "brand",
+    "aliases": [
+      "puma speedcat"
+    ],
+    "tiktok": {
+      "handle": "@puma",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "6.2M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId puma, nickname 'PUMA', verified true, 6.2M followers"
+    }
+  },
+  "under armour": {
+    "kind": "brand",
+    "aliases": [
+      "under armour hovr",
+      "under armor"
+    ],
+    "tiktok": {
+      "handle": "@underarmour",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "1M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId underarmour, nickname 'Under Armour', verified true, 1M followers"
+    }
+  },
+  "asics": {
+    "kind": "brand",
+    "aliases": [
+      "asics gel-kayano",
+      "asics superblast"
+    ],
+    "tiktok": {
+      "handle": "@asics",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "638.4K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId asics, nickname 'ASICS', verified true, 638.4K followers"
+    }
+  },
+  "brooks running": {
+    "kind": "brand",
+    "aliases": [
+      "brooks ghost",
+      "brooks glycerin"
+    ],
+    "tiktok": {
+      "handle": "@brooksrunning",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "242.6K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId brooksrunning, nickname 'Brooks Running', verified true, 242.6K followers"
+    }
+  },
+  "hoka": {
+    "kind": "brand",
+    "aliases": [
+      "hoka bondi",
+      "hoka clifton"
+    ],
+    "tiktok": {
+      "handle": "@hoka",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "274.1K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId hoka, nickname 'HOKA', verified true, 274.1K followers"
+    }
+  },
+  "saucony": {
+    "kind": "brand",
+    "aliases": [
+      "saucony endorphin"
+    ],
+    "tiktok": {
+      "handle": "@saucony",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "37.8K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId saucony, nickname 'Saucony', verified true, 37.8K followers"
+    }
+  },
+  "the north face": {
+    "kind": "brand",
+    "aliases": [
+      "the north face nuptse"
+    ],
+    "tiktok": {
+      "handle": "@thenorthface",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "1.2M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId thenorthface, nickname 'thenorthface', verified true, 1.2M followers"
+    }
+  },
+  "arc'teryx": {
+    "kind": "brand",
+    "aliases": [
+      "arc'teryx beta",
+      "arcteryx"
+    ],
+    "tiktok": {
+      "handle": "@arcteryx",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "586.8K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId arcteryx, nickname 'Arc’teryx', verified true, 586.8K followers"
+    }
+  },
+  "columbia sportswear": {
+    "kind": "brand",
+    "aliases": [
+      "columbia sportswear"
+    ],
+    "tiktok": {
+      "handle": "@columbia1938",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "293.2K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId columbia1938, nickname 'Columbia1938', verified true, 293.2K followers"
+    }
+  },
+  "moncler": {
+    "kind": "brand",
+    "aliases": [
+      "moncler maya"
+    ],
+    "tiktok": {
+      "handle": "@moncler",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "1.4M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId moncler, nickname 'MONCLER', verified true, 1.4M followers"
+    }
+  },
+  "canada goose": {
+    "kind": "brand",
+    "aliases": [
+      "canada goose expedition"
+    ],
+    "tiktok": {
+      "handle": "@canadagoose",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "395.8K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId canadagoose, nickname 'Canada Goose', verified true, 395.8K followers"
+    }
+  },
+  "merrell": {
+    "kind": "brand",
+    "aliases": [
+      "merrell moab"
+    ],
+    "tiktok": {
+      "handle": "@merrell",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "26.2K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId merrell, nickname 'merrell', verified true, 26.2K followers"
+    }
+  },
+  "teva": {
+    "kind": "brand",
+    "aliases": [
+      "teva hurricane"
+    ],
+    "tiktok": {
+      "handle": "@teva",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "28.7K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId teva, nickname 'Teva', verified true, 28.7K followers"
+    }
+  },
+  "birkenstock": {
+    "kind": "brand",
+    "aliases": [
+      "birkenstock arizona"
+    ],
+    "tiktok": {
+      "handle": "@birkenstock",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "63.6K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId birkenstock, nickname 'BIRKENSTOCK', verified true, 63.6K followers"
+    }
+  },
+  "ugg": {
+    "kind": "brand",
+    "aliases": [
+      "ugg tasman",
+      "ugg classic short"
+    ],
+    "tiktok": {
+      "handle": "@ugg",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "774.5K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId ugg, nickname 'UGG®', verified true, 774.5K followers"
+    }
+  },
+  "crocs": {
+    "kind": "brand",
+    "aliases": [
+      "crocs classic clog"
+    ],
+    "tiktok": {
+      "handle": "@crocs",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "3.3M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId crocs, nickname 'Crocs', verified true, 3.3M followers"
+    }
+  },
+  "timberland": {
+    "kind": "brand",
+    "aliases": [
+      "timberland 6-inch boot"
+    ],
+    "tiktok": {
+      "handle": "@timberland",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "867K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId timberland, nickname 'Timberland', verified true, 867K followers"
+    }
+  },
+  "vans": {
+    "kind": "brand",
+    "aliases": [
+      "vans old skool",
+      "vans authentics"
+    ],
+    "tiktok": {
+      "handle": "@vans",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "1.5M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId vans, nickname 'vans', verified true, 1.5M followers"
+    }
+  },
+  "converse": {
+    "kind": "brand",
+    "aliases": [
+      "converse chuck taylor",
+      "converse chuck 70"
+    ],
+    "tiktok": {
+      "handle": "@converse",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "1.2M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId converse, nickname 'Converse', verified true, 1.2M followers"
+    }
+  },
+  "levi's": {
+    "kind": "brand",
+    "aliases": [
+      "levi's 501",
+      "levis 501"
+    ],
+    "tiktok": {
+      "handle": "@levis",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "1.9M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId levis, nickname \"LEVI'S\", verified true, 1.9M followers"
+    }
+  },
+  "carhartt": {
+    "kind": "brand",
+    "aliases": [
+      "carhartt detroit jacket",
+      "carhartt workwear"
+    ],
+    "tiktok": {
+      "handle": "@carhartt",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "395.6K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId carhartt, nickname 'carhartt', verified true, 395.6K followers"
+    }
+  },
+  "zara": {
+    "kind": "brand",
+    "aliases": [
+      "zara origins"
+    ],
+    "tiktok": {
+      "handle": "@zara",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "15.1M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId zara, nickname 'ZARA', verified true, 15.1M followers"
+    }
+  },
+  "h&m": {
+    "kind": "brand",
+    "aliases": [
+      "h&m",
+      "h & m"
+    ],
+    "tiktok": {
+      "handle": "@hm",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "1.7M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId hm, nickname 'H&M', verified true, 1.7M followers"
+    }
+  },
+  "aritzia": {
+    "kind": "brand",
+    "aliases": [
+      "aritzia effortless pant"
+    ],
+    "tiktok": {
+      "handle": "@aritzia",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "393.2K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId aritzia, nickname 'Aritzia', verified true, 393.2K followers"
+    }
+  },
+  "reformation": {
+    "kind": "brand",
+    "aliases": [
+      "reformation nate"
+    ],
+    "tiktok": {
+      "handle": "@reformation",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "279.1K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId reformation, nickname 'reformation', verified true, 279.1K followers"
+    }
+  },
+  "everlane": {
+    "kind": "brand",
+    "aliases": [
+      "everlane day glove"
+    ],
+    "tiktok": {
+      "handle": "@everlane",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "44.6K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId everlane, nickname 'Everlane', verified true, 44.6K followers"
+    }
+  },
+  "madewell": {
+    "kind": "brand",
+    "aliases": [
+      "madewell perfect vintage jean"
+    ],
+    "tiktok": {
+      "handle": "@madewell",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "77.3K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId madewell, nickname 'madewell', verified true, 77.3K followers"
+    }
+  },
+  "j.crew": {
+    "kind": "brand",
+    "aliases": [
+      "j.crew",
+      "j crew"
+    ],
+    "tiktok": {
+      "handle": "@jcrew",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "86.5K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId jcrew, nickname 'J.Crew', verified true, 86.5K followers"
+    }
+  },
+  "old navy": {
+    "kind": "brand",
+    "aliases": [
+      "old navy"
+    ],
+    "tiktok": {
+      "handle": "@oldnavy",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "417.9K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId oldnavy, nickname 'Old Navy', verified true, 417.9K followers"
+    }
+  },
+  "skims": {
+    "kind": "brand",
+    "aliases": [
+      "skims fits everybody"
+    ],
+    "tiktok": {
+      "handle": "@skims",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "3.1M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId skims, nickname 'SKIMS', verified true, 3.1M followers"
+    }
+  },
+  "athleta": {
+    "kind": "brand",
+    "aliases": [
+      "athleta salutation"
+    ],
+    "tiktok": {
+      "handle": "@athleta",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "516.7K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId athleta, nickname 'ATHLETA', verified true, 516.7K followers"
+    }
+  },
+  "salomon": {
+    "kind": "brand",
+    "aliases": [
+      "salomon xt-6"
+    ],
+    "tiktok": {
+      "handle": "@salomon",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "389.8K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId salomon, nickname 'Salomon', verified true, 389.8K followers"
+    }
+  },
+  "hydro flask": {
+    "kind": "brand",
+    "aliases": [
+      "hydro flask wide mouth"
+    ],
+    "tiktok": {
+      "handle": "@hydroflask",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "198.5K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId hydroflask, nickname 'hydroflask', verified true, 198.5K followers"
+    }
+  },
+  "stanley 1913": {
+    "kind": "brand",
+    "aliases": [
+      "stanley quencher"
+    ],
+    "tiktok": {
+      "handle": "@stanley1913",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "1.7M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId stanley1913, nickname 'Stanley 1913', verified true, 1.7M followers"
+    }
+  },
+  "camelbak": {
+    "kind": "brand",
+    "aliases": [
+      "camelbak chute"
+    ],
+    "tiktok": {
+      "handle": "@camelbak",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "56K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId camelbak, nickname 'CamelBak', verified true, 56K followers"
+    }
+  },
+  "liquid death": {
+    "kind": "brand",
+    "aliases": [
+      "liquid death mountain water"
+    ],
+    "tiktok": {
+      "handle": "@liquiddeath",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "7.3M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId liquiddeath, nickname 'Liquid Death', verified true, 7.3M followers"
+    }
+  },
+  "olipop": {
+    "kind": "brand",
+    "aliases": [
+      "olipop classic root beer"
+    ],
+    "tiktok": {
+      "handle": "@drinkolipop",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "590.6K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId drinkolipop, nickname 'OLIPOP', verified true, 590.6K followers"
+    }
+  },
+  "poppi": {
+    "kind": "brand",
+    "aliases": [
+      "poppi strawberry lemon"
+    ],
+    "tiktok": {
+      "handle": "@drinkpoppi",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "913.9K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId drinkpoppi, nickname 'POPPI', verified true, 913.9K followers"
+    }
+  },
+  "la croix": {
+    "kind": "brand",
+    "aliases": [
+      "la croix pamplemousse",
+      "lacroix"
+    ],
+    "tiktok": {
+      "handle": "@lacroixwater",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "135.9K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId lacroixwater, nickname 'LaCroix Sparkling Water', verified true, 135.9K followers"
+    }
+  },
+  "athletic brewing": {
+    "kind": "brand",
+    "aliases": [
+      "athletic brewing run wild"
+    ],
+    "tiktok": {
+      "handle": "@athleticbrewing",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "22.5K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId athleticbrewing, nickname 'AthleticBrewing', verified true, 22.5K followers"
+    }
+  },
+  "topo chico": {
+    "kind": "brand",
+    "aliases": [
+      "topo chico mineral water"
+    ],
+    "tiktok": {
+      "handle": "@topochico",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "55.4K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId topochico, nickname 'Topo Chico', verified true, 55.4K followers"
+    }
+  },
+  "fiji water": {
+    "kind": "brand",
+    "aliases": [
+      "fiji water"
+    ],
+    "tiktok": {
+      "handle": "@fijiwater",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "22.5K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId fijiwater, nickname 'fijiwater', verified true, 22.5K followers"
+    }
+  },
+  "hint water": {
+    "kind": "brand",
+    "aliases": [
+      "hint water"
+    ],
+    "tiktok": {
+      "handle": "@drinkhint",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "168.6K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId drinkhint, nickname 'hint water', verified true, 168.6K followers"
+    }
+  },
+  "celsius": {
+    "kind": "brand",
+    "aliases": [
+      "celsius live fit"
+    ],
+    "tiktok": {
+      "handle": "@celsiusofficial",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "7M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId celsiusofficial, nickname 'CelsiusOfficial', verified true, 7M followers"
+    }
+  },
+  "liquid i.v.": {
+    "kind": "brand",
+    "aliases": [
+      "liquid i.v.",
+      "liquid iv"
+    ],
+    "tiktok": {
+      "handle": "@liquidiv",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "211K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId liquidiv, nickname 'Liquid I.V.', verified true, 211K followers"
+    }
+  },
+  "lmnt": {
+    "kind": "brand",
+    "aliases": [
+      "lmnt recharge"
+    ],
+    "tiktok": {
+      "handle": "@drinklmnt",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "43.5K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId drinklmnt, nickname 'Drink LMNT', verified true, 43.5K followers"
+    }
+  },
+  "kind snacks": {
+    "kind": "brand",
+    "aliases": [
+      "kind bars",
+      "kind dark chocolate nuts & sea salt"
+    ],
+    "tiktok": {
+      "handle": "@kindsnacks",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "61.2K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId kindsnacks, nickname 'KIND Snacks', verified true, 61.2K followers"
+    }
+  },
+  "rxbar": {
+    "kind": "brand",
+    "aliases": [
+      "rxbar chocolate sea salt"
+    ],
+    "tiktok": {
+      "handle": "@rxbar",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "41.3K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId rxbar, nickname 'RXBAR', verified true, 41.3K followers"
+    }
+  },
+  "quest nutrition": {
+    "kind": "brand",
+    "aliases": [
+      "quest protein bar"
+    ],
+    "tiktok": {
+      "handle": "@questnutrition",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "513.5K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId questnutrition, nickname 'Quest Nutrition', verified true, 513.5K followers"
+    }
+  },
+  "chick-fil-a": {
+    "kind": "brand",
+    "aliases": [
+      "chick-fil-a nuggets",
+      "chick fil a"
+    ],
+    "tiktok": {
+      "handle": "@chickfila",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "1.1M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId chickfila, nickname 'Chick-fil-A', verified true, 1.1M followers"
+    }
+  },
+  "chipotle": {
+    "kind": "brand",
+    "aliases": [
+      "chipotle chicken burrito"
+    ],
+    "tiktok": {
+      "handle": "@chipotle",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "3M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId chipotle, nickname 'Chipotle', verified true, 3M followers"
+    }
+  },
+  "shake shack": {
+    "kind": "brand",
+    "aliases": [
+      "shake shack shackburger"
+    ],
+    "tiktok": {
+      "handle": "@shakeshack",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "245.3K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId shakeshack, nickname 'SHAKE SHACK', verified true, 245.3K followers"
+    }
+  },
+  "sweetgreen": {
+    "kind": "brand",
+    "aliases": [
+      "sweetgreen"
+    ],
+    "tiktok": {
+      "handle": "@sweetgreen",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "249K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId sweetgreen, nickname 'sweetgreen', verified true, 249K followers"
+    }
+  },
+  "dunkin'": {
+    "kind": "brand",
+    "aliases": [
+      "dunkin'",
+      "dunkin donuts"
+    ],
+    "tiktok": {
+      "handle": "@dunkin",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "3.7M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId dunkin, nickname \"Dunkin'\", verified true, 3.7M followers"
+    }
+  },
+  "peet's coffee": {
+    "kind": "brand",
+    "aliases": [
+      "peet's coffee",
+      "peets coffee"
+    ],
+    "tiktok": {
+      "handle": "@peetscoffee",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "36.4K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId peetscoffee, nickname 'Peet’s Coffee', verified true, 36.4K followers"
+    }
+  },
+  "blue bottle coffee": {
+    "kind": "brand",
+    "aliases": [
+      "blue bottle coffee"
+    ],
+    "tiktok": {
+      "handle": "@bluebottle",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "19.1K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId bluebottle, nickname 'Blue Bottle Coffee', verified true, 19.1K followers"
+    }
+  },
+  "popeyes": {
+    "kind": "brand",
+    "aliases": [
+      "popeyes chicken sandwich"
+    ],
+    "tiktok": {
+      "handle": "@popeyes",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "781.6K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId popeyes, nickname 'Popeyes', verified true, 781.6K followers"
+    }
+  },
+  "krispy kreme": {
+    "kind": "brand",
+    "aliases": [
+      "krispy kreme original glazed"
+    ],
+    "tiktok": {
+      "handle": "@krispykreme",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "236.1K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId krispykreme, nickname 'Krispy Kreme', verified true, 236.1K followers"
+    }
+  },
+  "ben & jerry's": {
+    "kind": "brand",
+    "aliases": [
+      "ben and jerry's",
+      "ben & jerry's half baked"
+    ],
+    "tiktok": {
+      "handle": "@benandjerrys",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "4.2M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId benandjerrys, nickname 'benandjerrys', verified true, 4.2M followers"
+    }
+  },
+  "tillamook": {
+    "kind": "brand",
+    "aliases": [
+      "tillamook extra sharp cheddar"
+    ],
+    "tiktok": {
+      "handle": "@tillamook",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "63.7K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId tillamook, nickname 'Tillamook', verified true, 63.7K followers"
+    }
+  },
+  "coca-cola": {
+    "kind": "brand",
+    "aliases": [
+      "coca-cola",
+      "coca cola",
+      "coke"
+    ],
+    "tiktok": {
+      "handle": "@cocacola",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "5.7M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId cocacola, nickname 'Coca-Cola', verified true, 5.7M followers"
+    }
+  },
+  "pepsi": {
+    "kind": "brand",
+    "aliases": [
+      "pepsi"
+    ],
+    "tiktok": {
+      "handle": "@pepsi",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "3.3M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId pepsi, nickname 'Pepsi', verified true, 3.3M followers"
+    }
+  },
+  "le creuset": {
+    "kind": "brand",
+    "aliases": [
+      "le creuset dutch oven"
+    ],
+    "tiktok": {
+      "handle": "@lecreuset",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "492.5K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId lecreuset, nickname 'Le Creuset', verified true, 492.5K followers"
+    }
+  },
+  "weber grills": {
+    "kind": "brand",
+    "aliases": [
+      "weber genesis",
+      "weber kettle"
+    ],
+    "tiktok": {
+      "handle": "@webergrills",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "179.7K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId webergrills, nickname 'Weber Grills', verified true, 179.7K followers"
+    }
+  },
+  "traeger": {
+    "kind": "brand",
+    "aliases": [
+      "traeger ironwood"
+    ],
+    "tiktok": {
+      "handle": "@traegergrills",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "374.7K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId traegergrills, nickname 'Traeger Grills', verified true, 374.7K followers"
+    }
+  },
+  "shark home": {
+    "kind": "brand",
+    "aliases": [
+      "shark navigator",
+      "shark vacuum"
+    ],
+    "tiktok": {
+      "handle": "@sharkhome",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "547.2K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId sharkhome, nickname 'Shark Home', verified true, 547.2K followers"
+    }
+  },
+  "iRobot": {
+    "kind": "brand",
+    "aliases": [
+      "irobot roomba",
+      "roomba"
+    ],
+    "tiktok": {
+      "handle": "@irobot",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "75.4K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId irobot, nickname 'iRobot', verified true, 75.4K followers"
+    }
+  },
+  "nespresso": {
+    "kind": "brand",
+    "aliases": [
+      "nespresso vertuo"
+    ],
+    "tiktok": {
+      "handle": "@nespresso",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "483.2K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId nespresso, nickname 'Nespresso', verified true, 483.2K followers"
+    }
+  },
+  "keurig": {
+    "kind": "brand",
+    "aliases": [
+      "keurig k-supreme"
+    ],
+    "tiktok": {
+      "handle": "@keurig",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "49.5K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId keurig, nickname 'Keurig', verified true, 49.5K followers"
+    }
+  },
+  "samsung": {
+    "kind": "brand",
+    "aliases": [
+      "samsung galaxy"
+    ],
+    "tiktok": {
+      "handle": "@samsung",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "6.5M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId samsung, nickname 'Samsung', verified true, 6.5M followers"
+    }
+  },
+  "sony": {
+    "kind": "brand",
+    "aliases": [
+      "sony wh-1000xm5"
+    ],
+    "tiktok": {
+      "handle": "@sony",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "3.8M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId sony, nickname 'Sony', verified true, 3.8M followers"
+    }
+  },
+  "bose": {
+    "kind": "brand",
+    "aliases": [
+      "bose quietcomfort"
+    ],
+    "tiktok": {
+      "handle": "@bose",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "519.4K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId bose, nickname 'Bose', verified true, 519.4K followers"
+    }
+  },
+  "sennheiser": {
+    "kind": "brand",
+    "aliases": [
+      "sennheiser momentum"
+    ],
+    "tiktok": {
+      "handle": "@sennheiser",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId sennheiser, nickname 'Sennheiser', verified true, ? followers"
+    }
+  },
+  "jbl": {
+    "kind": "brand",
+    "aliases": [
+      "jbl flip",
+      "jbl charge"
+    ],
+    "tiktok": {
+      "handle": "@jblaudio",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "510.3K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId jblaudio, nickname 'JBL', verified true, 510.3K followers"
+    }
+  },
+  "beats": {
+    "kind": "brand",
+    "aliases": [
+      "beats studio buds",
+      "beats solo"
+    ],
+    "tiktok": {
+      "handle": "@beatsbydre",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "849.4K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId beatsbydre, nickname 'Beats by Dre', verified true, 849.4K followers"
+    }
+  },
+  "logitech": {
+    "kind": "brand",
+    "aliases": [
+      "logitech mx master"
+    ],
+    "tiktok": {
+      "handle": "@logitech",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "164.8K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId logitech, nickname 'Logitech', verified true, 164.8K followers"
+    }
+  },
+  "gopro": {
+    "kind": "brand",
+    "aliases": [
+      "gopro hero"
+    ],
+    "tiktok": {
+      "handle": "@gopro",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "3.5M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId gopro, nickname 'GoPro', verified true, 3.5M followers"
+    }
+  },
+  "fitbit": {
+    "kind": "brand",
+    "aliases": [
+      "fitbit charge"
+    ],
+    "tiktok": {
+      "handle": "@fitbit",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "5.7K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId fitbit, nickname 'Fitbit', verified true, 5.7K followers"
+    }
+  },
+  "whoop": {
+    "kind": "brand",
+    "aliases": [
+      "whoop 4.0"
+    ],
+    "tiktok": {
+      "handle": "@whoop",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "426.1K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId whoop, nickname 'WHOOP', verified true, 426.1K followers"
+    }
+  },
+  "oura": {
+    "kind": "brand",
+    "aliases": [
+      "oura ring"
+    ],
+    "tiktok": {
+      "handle": "@ouraring",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "170.4K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId ouraring, nickname 'ouraring', verified true, 170.4K followers"
+    }
+  },
+  "nintendo": {
+    "kind": "brand",
+    "aliases": [],
+    "tiktok": {
+      "handle": "@nintendoamerica",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "161.3K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId nintendoamerica, nickname 'Nintendo of America', verified true, 161.3K followers"
+    }
+  },
+  "playstation": {
+    "kind": "brand",
+    "aliases": [
+      "playstation 5",
+      "sony playstation"
+    ],
+    "tiktok": {
+      "handle": "@playstation",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "6.6M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId playstation, nickname 'PlayStation', verified true, 6.6M followers"
+    }
+  },
+  "xbox": {
+    "kind": "brand",
+    "aliases": [
+      "xbox series x"
+    ],
+    "tiktok": {
+      "handle": "@xbox",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "9.9M",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId xbox, nickname 'XBOX', verified true, 9.9M followers"
+    }
+  },
+  "tiffany & co.": {
+    "kind": "brand",
+    "aliases": [
+      "tiffany setting",
+      "tiffany & co"
+    ],
+    "tiktok": {
+      "handle": "@tiffanyandco",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "663.6K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId tiffanyandco, nickname 'Tiffany&Co.', verified true, 663.6K followers"
+    }
+  },
+  "van cleef & arpels": {
+    "kind": "brand",
+    "aliases": [
+      "van cleef & arpels vintage alhambra"
+    ],
+    "tiktok": {
+      "handle": "@vancleefarpels",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "464.4K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId vancleefarpels, nickname 'Van Cleef & Arpels', verified true, 464.4K followers"
+    }
+  },
+  "eucerin": {
+    "kind": "brand",
+    "aliases": [],
+    "tiktok": {
+      "handle": "@eucerin",
+      "verified": true,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "179.5K",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId eucerin, nickname 'Eucerin', verified true, 179.5K followers"
+    }
+  },
+  "st. tropez": {
+    "kind": "brand",
+    "aliases": [
+      "st. tropez self tan express bronzing mousse",
+      "st tropez"
+    ],
+    "tiktok": {
+      "handle": "@sttropeztan",
+      "verified": false,
+      "checked": "2026-11-29",
+      "by": "grok bot",
+      "followers": "64.8K",
+      "official_evidence": "https://www.sttropeztan.com/us/ (@sttropeztan on Instagram & TikTok)",
+      "evidence": "fetched 2026-11-29 (scripts/tiktok_profile.py): uniqueId sttropeztan, nickname 'sttropeztan', verified false, 64.8K followers"
+    }
+  },
   "beyoncé": {
     "kind": "person",
     "public_figure": true,

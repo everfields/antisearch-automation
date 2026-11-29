@@ -1,31 +1,19 @@
 """TikTok brand guard (founder rule, 2026-10-23; guard added 2026-10-26).
 
-Every TikTok post whose verdict is a brand carries the brand's @handle. A brand that is
-missing from `queue/tags/allowlist.json` used to post untagged (2026-10-25, Spanish slot:
-`protector solar` -> `la roche-posay anthelios uvmune 400 spf50+`, no @). The guard makes
-that impossible: when a TikTok verdict has no allowlisted handle but *looks like a brand or
-product*, the input is skipped (`skipped_brand_untagged`) and the run moves on to the next
-input in the pool. The skipped verdict is frozen, so the input simply waits until someone
-adds the brand's verified handle to the allowlist; then it posts tagged.
+Every TikTok post whose verdict is a brand carries the brand's @handle. Detection is by
+brand name or alias in the verdict (founder, 2026-11-29): "nike metcon 10" is Nike, a
+product line maps to its parent brand. There is no product-noun requirement.
 
-Heuristic (`brand_reason`), conservative so concepts, places and foods still post:
+If the matched brand has a confirmed official TikTok handle on the allowlist
+(`queue/tags/allowlist.json`), the post is tagged `<input> → @handle`. If the brand is
+recognized but has no usable handle (a stale or unverified allowlist entry, or a name
+only in `queue/tags/brands.txt`), the input is skipped (`skipped_brand_untagged`) and
+waits until a verified official handle is added. Unknown verdicts that name no
+recognized brand post untagged; they are not skipped on product-noun or model-token
+shape alone.
 
-0. **Allowlisted brand**: the verdict names an allowlist entry that has a TikTok block but
-   no usable handle (unverified with no official evidence, or a stale check), or no network
-   block at all (`oral-b`, `tweezerman`, `janji`: recorded brands without a TikTok handle).
-1. **Known brand**: a whole-word, accent-insensitive match against `queue/tags/brands.txt`,
-   the list of brands seen as verdicts that have no allowlisted TikTok handle yet.
-2. **Model token**: a token mixing letters and digits (`spf50+`, `990v6`, `al13`, `10tr`,
-   `n95`) or digits followed by `+`/`%` (`9210+`, `2%`). Decades and ordinals (`1990s`,
-   `25th`) and bare numbers (`25`, `vol. 52`) never count.
-3. **Product noun**: the verdict has at least 3 words and contains a personal-care or
-   gadget product noun (`cleanser`, `serum`, `shampoo`, `toner`, `crema`, `champú`, ...),
-   the shape of every brand verdict the product pools have returned ("<brand> <line> <noun>").
-
-Checked against every TikTok verdict published up to 2026-10-25 (tests/test_brand_guard.py):
-no concept, place, food, song, film or person verdict is flagged, and every product verdict
-from a brand missing on the allowlist is. Applies only while TikTok tagging is on
-(`PUBLISHER_TAG_NETWORKS` includes tiktok); `PUBLISHER_TIKTOK_BRAND_GUARD=off` is the breaker.
+Applies only while TikTok tagging is on (`PUBLISHER_TAG_NETWORKS` includes tiktok);
+`PUBLISHER_TIKTOK_BRAND_GUARD=off` is the breaker.
 """
 
 from __future__ import annotations
@@ -36,26 +24,6 @@ from pathlib import Path
 from typing import Mapping
 
 DEFAULT_BRANDS = "queue/tags/brands.txt"
-
-PRODUCT_NOUNS = {
-    # English
-    "serum", "cream", "creme", "cleanser", "moisturizer", "moisturiser", "lotion", "toner", "shampoo",
-    "conditioner", "mask", "spf", "sunscreen", "balm", "mascara", "eyeliner", "concealer", "foundation",
-    "bronzer", "blush", "gloss", "lipstick", "primer", "polish", "deodorant", "toothpaste", "toothbrush",
-    "razor", "trimmer", "dryer", "straightener", "styler", "brush", "hairbrush", "mousse", "foam",
-    "fluid", "exfoliant", "exfoliator", "retinol", "tinted", "palette", "charger", "dock", "earbuds",
-    "headphones", "blender", "maker", "fryer", "kettle", "parfum", "eau", "cologne", "fragrance",
-    "spray", "gel", "pomade", "oil", "liquid", "powder", "treatment", "repair",
-    # Spanish
-    "crema", "champu", "mascarilla", "protector", "solar", "tonico", "limpiador", "hidratante",
-    "colorete", "corrector", "iluminador", "perfume", "plancha", "secador", "cepillo", "aceite",
-    "labial", "pestanas", "maquillaje",
-    "stick", "contour",
-    # 2026-11-29: gym shoes women → nike metcon 10 went out untagged (no noun, nike not in brands.txt)
-    "shoe", "shoes", "sneaker", "sneakers", "hoodie", "hoody", "jacket", "boot", "boots",
-    "tweezer", "tweezers",
-}
-_DECADE_OR_ORDINAL = re.compile(r"^\d+(s|st|nd|rd|th|am|pm|h)$")
 
 
 def _fold(text: str) -> str:
@@ -75,15 +43,6 @@ def load_brands(path: str | Path = DEFAULT_BRANDS) -> list[str]:
     return out
 
 
-def _model_token(tok: str) -> bool:
-    core = tok.strip(".,;:()[]\"'")
-    if not core or _DECADE_OR_ORDINAL.match(core):
-        return False
-    if re.search(r"\d[+%]$", core):
-        return True
-    return bool(re.search(r"[a-z]", core) and re.search(r"\d", core))
-
-
 def allowlist_brands(allowlist: Mapping[str, dict] | None) -> list[str]:
     """Names and aliases of allowlist brands that have a TikTok block (usable or not) or no network
     block at all; a celebrity (`person`/`group`) counts like a brand. Entries with only an Instagram/X block (japan, bali, kagi...) are left out."""
@@ -98,24 +57,18 @@ def allowlist_brands(allowlist: Mapping[str, dict] | None) -> list[str]:
 
 def brand_reason(verdict: str, brands: list[str] | None = None,
                  allowlist: Mapping[str, dict] | None = None) -> str | None:
-    """Why this verdict looks like a brand or product, or None when it does not."""
+    """Why this verdict names a recognized brand with no usable TikTok handle, or None."""
     v = _fold(verdict)
     if not v:
         return None
-    for b in allowlist_brands(allowlist):
+    # Longest match first so "giorgio armani" wins over a shorter alias clash.
+    known = sorted(set(allowlist_brands(allowlist)), key=len, reverse=True)
+    for b in known:
         if re.search(rf"(?<![a-z0-9]){re.escape(b)}(?![a-z0-9])", v):
             return f"allowlisted brand {b!r} without a usable TikTok handle"
-    for b in brands or []:
+    for b in sorted((brands or []), key=len, reverse=True):
         if b and re.search(rf"(?<![a-z0-9]){re.escape(b)}(?![a-z0-9])", v):
             return f"known brand {b!r} (queue/tags/brands.txt)"
-    toks = v.split()
-    for t in toks:
-        if _model_token(t):
-            return f"model token {t!r}"
-    words = [re.sub(r"[^a-z0-9'-]", "", t) for t in toks]
-    nouns = [w for w in words if w in PRODUCT_NOUNS]
-    if len([w for w in words if w]) >= 3 and nouns:
-        return f"product noun {nouns[0]!r} in a {len(words)}-word verdict"
     return None
 
 
