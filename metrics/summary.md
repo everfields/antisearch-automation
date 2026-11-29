@@ -1,4 +1,4 @@
-# Social metrics — 2026-11-28 23:47 UTC
+# Social metrics — 2026-11-29 07:43 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
@@ -7,23 +7,21 @@ Latest snapshot per post. `–` = not available from any source (never a silent 
 - followers: **9** (24h +0, 7d +1)
 - account likes: 257, posts: 290
 
-### last 24h (4 post(s))
+### last 24h (3 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `childhood` → wonder | 216 | 0 | 0 | 0 | 0 | 0.0% |
-| `gym shoes women` → nike metcon 10 | 196 | 0 | 0 | 0 | 0 | 0.0% |
+| `gym shoes women` → nike metcon 10 | 197 | 0 | 0 | 0 | 0 | 0.0% |
+| `canción de despecho` → rata de dos patas — paquita la del barrio | 176 | 2 | 0 | 0 | 0 | 1.1% |
 | `podcast español` → nadie sabe nada | 174 | 0 | 0 | 0 | 1 | 0.6% |
-| `canción de despecho` → rata de dos patas — paquita la del barrio | 174 | 2 | 0 | 0 | 0 | 1.1% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `canción de despecho` → rata de dos patas — paquita la del barrio | 1.1% | 174 |
+| `canción de despecho` → rata de dos patas — paquita la del barrio | 1.1% | 176 |
 | `podcast español` → nadie sabe nada | 0.6% | 174 |
-| `childhood` → wonder | 0.0% | 216 |
-| `gym shoes women` → nike metcon 10 | 0.0% | 196 |
+| `gym shoes women` → nike metcon 10 | 0.0% | 197 |
 
-### last 7d (58 post(s))
+### last 7d (56 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
