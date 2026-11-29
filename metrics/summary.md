@@ -1,27 +1,27 @@
-# Social metrics — 2026-11-29 07:43 UTC
+# Social metrics — 2026-11-29 17:59 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
 ## tiktok
 
 - followers: **9** (24h +0, 7d +1)
-- account likes: 257, posts: 290
+- account likes: 258, posts: 292
 
 ### last 24h (3 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gym shoes women` → nike metcon 10 | 197 | 0 | 0 | 0 | 0 | 0.0% |
-| `canción de despecho` → rata de dos patas — paquita la del barrio | 176 | 2 | 0 | 0 | 0 | 1.1% |
-| `podcast español` → nadie sabe nada | 174 | 0 | 0 | 0 | 1 | 0.6% |
+| `plancha de pelo` → ghd chronos | 182 | 1 | 0 | 0 | 0 | 0.5% |
+| `canción de despecho` → rata de dos patas — paquita la del barrio | 177 | 2 | 0 | 0 | 0 | 1.1% |
+| `tweezers for brows` → tweezerman slant tweezer | 165 | 0 | 0 | 0 | 0 | 0.0% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `canción de despecho` → rata de dos patas — paquita la del barrio | 1.1% | 176 |
-| `podcast español` → nadie sabe nada | 0.6% | 174 |
-| `gym shoes women` → nike metcon 10 | 0.0% | 197 |
+| `canción de despecho` → rata de dos patas — paquita la del barrio | 1.1% | 177 |
+| `plancha de pelo` → ghd chronos | 0.5% | 182 |
+| `tweezers for brows` → tweezerman slant tweezer | 0.0% | 165 |
 
-### last 7d (56 post(s))
+### last 7d (54 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -33,11 +33,11 @@ Latest snapshot per post. `–` = not available from any source (never a silent 
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `soup` → tom yum goong | 1.2% | 254 |
-| `soup` → tom yum goong | 1.2% | 254 |
 | `breakfast food` → eggs benedict | 1.2% | 255 |
 | `breakfast food` → eggs benedict | 1.2% | 255 |
 | `noodle dish` → tonkotsu ramen | 1.2% | 258 |
+| `noodle dish` → tonkotsu ramen | 1.2% | 258 |
+| `canción de despecho` → rata de dos patas — paquita la del barrio | 1.1% | 177 |
 
 ## instagram
 
