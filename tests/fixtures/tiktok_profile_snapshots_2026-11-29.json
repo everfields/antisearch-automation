@@ -1,0 +1,26 @@
+{
+  "tweezerman_na": {
+    "handle": "tweezerman_na",
+    "unique_id": "tweezerman_na",
+    "nickname": "Tweezerman",
+    "verified": true,
+    "follower_count": 68200,
+    "error": null
+  },
+  "ghdofficial": {
+    "handle": "ghdofficial",
+    "unique_id": "ghdofficial",
+    "nickname": "ghdOfficial",
+    "verified": true,
+    "follower_count": 404000,
+    "error": null
+  },
+  "lancome.official": {
+    "handle": "lancome.official",
+    "unique_id": "lancome.official",
+    "nickname": "Lancôme",
+    "verified": true,
+    "follower_count": 572200,
+    "error": null
+  }
+}
