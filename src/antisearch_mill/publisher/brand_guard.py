@@ -51,6 +51,9 @@ PRODUCT_NOUNS = {
     "colorete", "corrector", "iluminador", "perfume", "plancha", "secador", "cepillo", "aceite",
     "labial", "pestanas", "maquillaje",
     "stick", "contour",
+    # 2026-11-29: gym shoes women → nike metcon 10 went out untagged (no noun, nike not in brands.txt)
+    "shoe", "shoes", "sneaker", "sneakers", "hoodie", "hoody", "jacket", "boot", "boots",
+    "tweezer", "tweezers",
 }
 _DECADE_OR_ORDINAL = re.compile(r"^\d+(s|st|nd|rd|th|am|pm|h)$")
 

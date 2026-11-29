@@ -45,7 +45,8 @@ def test_seed_allowlist_is_japan_on_instagram_then_k18_on_tiktok():
     assert allowlisted("japan", "instagram", allow, DAY).handle == "@visitjapan.us"
     assert allowlisted("k18 airwash dry shampoo", "tiktok", allow, DAY).handle == "@k18hair"
     assert allowlisted("k18", "instagram", allow, DAY).handle == ""
-    assert allowlisted("k18", "tiktok", allow, date(2026, 10, 25) + timedelta(days=RECHECK_DAYS + 1)).handle == ""
+    k18_checked = date.fromisoformat(allow["k18"]["tiktok"]["checked"])
+    assert allowlisted("k18", "tiktok", allow, k18_checked + timedelta(days=RECHECK_DAYS + 1)).handle == ""
 
 
 def test_only_verified_recent_brands_products_and_companies():
@@ -246,7 +247,6 @@ EN_POOL_NO_TIKTOK = frozenset({
     "anker maggo 3-in-1 wireless charging station",
     "oral-b io series 10",
     "skinbetter science alpharet overnight cream",
-    "tweezerman slant tweezer",
     "roberta’s famous original",
     "crystal hot sauce",
     "janji 5\" afo middle short",
@@ -267,7 +267,7 @@ def test_tiktok_en_pool_verdicts_have_allowlisted_tiktok_handles():
         else:
             assert tag.handle, (row["verdict"], tag.reason)
             tagged += 1
-    assert tagged == 53
+    assert tagged == 54
 
 
 def test_allowlist_tiktok_handles_match_recorded_profile_snapshots():
@@ -276,7 +276,7 @@ def test_allowlist_tiktok_handles_match_recorded_profile_snapshots():
 
     allow = load_allowlist(ROOT / "queue" / "tags" / "allowlist.json")
     snaps = {}
-    for day in ("2026-10-20", "2026-10-26", "2026-10-31", "2026-11-12"):  # 10-26: celebrity lane; 10-31: brand lane; 11-12: makeup by mario + living proof + acqua di parma + native
+    for day in ("2026-10-20", "2026-10-26", "2026-10-31", "2026-11-12", "2026-11-29"):  # 10-26: celebrity; 10-31: brand lane; 11-12: makeup by mario + living proof + acqua di parma + native; 11-29: tweezerman + ghd + lancôme
         snaps.update(json.loads(
             (ROOT / "tests" / "fixtures" / f"tiktok_profile_snapshots_{day}.json").read_text(encoding="utf-8")))
     handles = sorted(

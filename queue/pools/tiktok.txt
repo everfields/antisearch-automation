@@ -1,5 +1,14 @@
 # TikTok EN = bare US consumer categories; live-oracle verdict = US-headquartered brand (no brand names in inputs).
 # ~2 in 3 English pool posts (concept ~1 in 3 from tiktok_concept.txt). Oracle-checked 2026-10-19.
+# Front-queued 2026-11-29: verified cool-brand inputs (~1 tagged post/day, interleaved by unowned/debate/ES).
+tweezers for brows
+fleece hoodie
+charcoal face mask
+flavored sparkling water
+energy bar
+air fryer
+pint ice cream
+blender smoothies
 insulated tumbler
 joggers women
 hydrating face mask
@@ -32,7 +41,6 @@ clarifying shampoo
 pimple patches
 hyaluronic acid serum
 salicylic acid cleanser
-tweezers for brows
 primer
 cream contour
 dip powder nail kit
@@ -43,23 +51,16 @@ natural deodorant
 scalp serum hair growth
 body wash sensitive skin
 gym shoes women
-fleece hoodie
 protein powder
 electrolyte powder
 peanut butter
 frozen pizza
-energy bar
-air fryer
 kitchen stand mixer
-blender smoothies
 lightweight jacket women
 concealer for dark circles
 cream concealer full coverage
-charcoal face mask
-flavored sparkling water
 seltzer water lime
 louisiana style hot sauce
-pint ice cream
 toaster oven
 running shorts
 bbq sauce

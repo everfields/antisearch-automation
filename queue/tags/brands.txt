@@ -24,3 +24,12 @@ clarins
 mountain valley spring water
 unsplash
 roberta's
+
+# Seen 2026-11-29 as live TikTok verdicts with no allowlisted handle (skip, never post untagged).
+nike
+adidas
+lululemon
+anker
+polar
+moccamaster
+technivorm
