@@ -1,31 +1,31 @@
-# Social metrics — 2026-11-30 14:02 UTC
+# Social metrics — 2026-12-01 05:55 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
 ## tiktok
 
 - followers: **9** (24h +0, 7d +0)
-- account likes: 259, posts: 296
+- account likes: 264, posts: 300
 
 ### last 24h (5 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `fleece hoodie` → patagonia r1 air full-zip hoody | 224 | 0 | 0 | 0 | 0 | 0.0% |
-| `charcoal face mask` → origins clear improvement active charcoal mask | 212 | 0 | 0 | 0 | 0 | 0.0% |
-| `libro para antes de dormir` → el principito | 205 | 0 | 0 | 0 | 0 | 0.0% |
-| `tweezers for brows` → tweezerman slant tweezer | 191 | 0 | 0 | 0 | 0 | 0.0% |
-| `rutina de skincare` → limpieza suave, hidratante y protector solar spf 50 | 75 | 1 | 0 | 0 | 0 | 1.3% |
+| `máscara de pestañas` → lancôme lash idôle | 218 | 0 | 0 | 0 | 0 | 0.0% |
+| `flavored sparkling water` → spindrift raspberry lime | 200 | 1 | 0 | 0 | 0 | 0.5% |
+| `rutina de skincare` → limpieza suave, hidratante y protector solar spf 50 | 158 | 3 | 0 | 0 | 0 | 1.9% |
+| `energy bar` → clif bar chocolate chip | 126 | 2 | 0 | 0 | 0 | 1.6% |
+| `air fryer` → ninja foodi flexdrawer af500 | 86 | 0 | 0 | 0 | 0 | 0.0% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `rutina de skincare` → limpieza suave, hidratante y protector solar spf 50 | 1.3% | 75 |
-| `tweezers for brows` → tweezerman slant tweezer | 0.0% | 191 |
-| `fleece hoodie` → patagonia r1 air full-zip hoody | 0.0% | 224 |
-| `libro para antes de dormir` → el principito | 0.0% | 205 |
-| `charcoal face mask` → origins clear improvement active charcoal mask | 0.0% | 212 |
+| `rutina de skincare` → limpieza suave, hidratante y protector solar spf 50 | 1.9% | 158 |
+| `energy bar` → clif bar chocolate chip | 1.6% | 126 |
+| `flavored sparkling water` → spindrift raspberry lime | 0.5% | 200 |
+| `air fryer` → ninja foodi flexdrawer af500 | 0.0% | 86 |
+| `máscara de pestañas` → lancôme lash idôle | 0.0% | 218 |
 
-### last 7d (54 post(s))
+### last 7d (56 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -37,10 +37,10 @@ Latest snapshot per post. `–` = not available from any source (never a silent 
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `rutina de skincare` → limpieza suave, hidratante y protector solar spf 50 | 1.3% | 75 |
+| `rutina de skincare` → limpieza suave, hidratante y protector solar spf 50 | 1.9% | 158 |
+| `energy bar` → clif bar chocolate chip | 1.6% | 126 |
 | `breakfast food` → eggs benedict | 1.2% | 255 |
 | `breakfast food` → eggs benedict | 1.2% | 255 |
-| `noodle dish` → tonkotsu ramen | 1.2% | 258 |
 | `noodle dish` → tonkotsu ramen | 1.2% | 258 |
 
 ## instagram
