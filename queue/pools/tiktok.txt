@@ -1,6 +1,7 @@
-# TikTok EN = bare US consumer categories; live-oracle verdict = US-headquartered brand (no brand names in inputs).
-# ~2 in 3 English pool posts (concept ~1 in 3 from tiktok_concept.txt). Oracle-checked 2026-10-19.
-# Front-queued 2026-11-29: verified cool-brand inputs (~1 tagged post/day, interleaved by unowned/debate/ES).
+# TikTok EN = bare US consumer product categories (no brand names in inputs).
+# Deferred 2026-12-02: the concept pool and unowned words fill first; a tagged brand
+# is at most one every 48 hours. These product rows wait for that open slot, or for
+# when the concept pool is dry. Oracle-checked 2026-10-19.
 tweezers for brows
 fleece hoodie
 charcoal face mask

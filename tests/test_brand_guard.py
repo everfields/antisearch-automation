@@ -1,10 +1,11 @@
 """TikTok brand guard (2026-10-26): a brand verdict with no allowlisted handle is skipped, never posted untagged."""
 
-from datetime import datetime
+from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
 from antisearch_mill.ledger import Job
-from antisearch_mill.publisher.brand_guard import brand_reason, load_brands
+from antisearch_mill.publisher.brand_guard import brand_reason, brand_tag_blocked, is_tiktok_brand_caption, load_brands
+from antisearch_mill.publisher.guard import PostRow
 from antisearch_mill.publisher.tags import allowlisted, load_allowlist
 from conftest import ROOT
 from test_tags import BUFFER_ENV, ON, _live
@@ -113,3 +114,48 @@ def test_2026_11_29_refill_tags_and_nike_is_tagged_by_name():
         assert tag.handle == handle, (verdict, tag.reason)
     assert brand_reason("anker maggo 3-in-1 wireless charging station", BRANDS, ALLOW)
     assert allowlisted("anker maggo 3-in-1 wireless charging station", "tiktok", ALLOW, day).handle == ""
+
+
+def test_caption_arrow_handle_is_a_brand_tag():
+    assert is_tiktok_brand_caption("protein powder → @optimumnutrition_us")
+    assert not is_tiktok_brand_caption("luck → serendipity")
+    assert not is_tiktok_brand_caption("friendship → trust")
+
+
+def test_brand_tag_blocked_is_open_after_48h():
+    now = datetime(2026, 12, 4, 20, 30, tzinfo=ET)
+    rows = [{"network": "tiktok", "status": "published", "at": "2026-12-02T19:18:00+01:00",
+             "caption": "protein powder → @optimumnutrition_us"}]
+    assert brand_tag_blocked(rows, now) is None
+    assert brand_tag_blocked(rows, datetime(2026, 12, 2, 20, 30, tzinfo=ET))
+
+
+def test_live_run_skips_tagged_brand_within_48h_and_posts_the_next_input(tmp_path):
+    """Founder, 2026-12-02: at most one tagged brand every 48 hours; the input is not consumed."""
+    now = datetime(2026, 9, 28, 13, 10, tzinfo=ET)
+    (tmp_path / "state").mkdir()
+    from antisearch_mill.publisher.guard import PostLog
+    PostLog(tmp_path / "state" / "posts.csv").append(PostRow(
+        "p-prior", "tiktok", "published", at=(now - timedelta(hours=1)).isoformat(timespec="seconds"),
+        category="dry shampoo", caption="dry shampoo → @k18hair",
+    ))
+    jobs = [Job("p-mask", "hair mask", ("tiktok",), notes="pool:vertical"),
+            Job("p-invention", "invention", ("tiktok",), notes="pool:concept")]
+    out, creates, _log = _live(tmp_path, jobs, {**BUFFER_ENV, **ON}, now,
+                               {"p-mask": "k18", "p-invention": "the wheel"})
+    assert [(o.job_id, o.status) for o in out] == [("p-mask", "skipped_brand_gap"), ("p-invention", "published")]
+    assert [c["text"] for c in creates] == ["invention → the wheel"]
+
+
+def test_live_run_tags_a_brand_once_the_48h_gap_is_open(tmp_path):
+    now = datetime(2026, 9, 30, 13, 10, tzinfo=ET)
+    (tmp_path / "state").mkdir()
+    from antisearch_mill.publisher.guard import PostLog
+    PostLog(tmp_path / "state" / "posts.csv").append(PostRow(
+        "p-prior", "tiktok", "published", at=(now - timedelta(hours=49)).isoformat(timespec="seconds"),
+        category="dry shampoo", caption="dry shampoo → @k18hair",
+    ))
+    jobs = [Job("p-mask", "hair mask", ("tiktok",), notes="pool:vertical")]
+    out, creates, _log = _live(tmp_path, jobs, {**BUFFER_ENV, **ON}, now, {"p-mask": "k18"})
+    assert out[0].status == "published"
+    assert creates[0]["text"] == "hair mask → @k18hair"

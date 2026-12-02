@@ -170,4 +170,29 @@ def test_clustered_instagram_puts_peers_side_by_side_and_unowned_words_in_whole_
                    "hotel in tokyo", "hotel in paris", "hotel in bali", "museum in paris", "museum in rome"]
     (d / "tiktok.txt").write_text("sunscreen\nmascara\n", encoding="utf-8")
     tiktok = [j.category for j in pool_jobs("tiktok", d, log, store, set(), 3, env=on)]
-    assert tiktok == ["a smell", "sunscreen", "mascara"]  # Instagram only: TikTok keeps one unowned in four
+    assert tiktok == ["a smell", "sunscreen", "a color"]  # one unowned in four, then at most one product row
+
+
+def test_tiktok_prefers_concept_and_one_vertical_when_brand_gap_is_open(tmp_path):
+    """Founder, 2026-12-02: conceptual rows fill TikTok; at most one product row while the 48h cap is open."""
+    d = tmp_path / "pools"
+    d.mkdir()
+    (d / "unowned.txt").write_text("silence\n", encoding="utf-8")
+    (d / "tiktok.txt").write_text("sunscreen\nmascara\neye cream\n", encoding="utf-8")
+    (d / "tiktok_concept.txt").write_text("invention\nidea\ncentury\n", encoding="utf-8")
+    log, store = PostLog(tmp_path / "posts.csv"), VerdictStore(tmp_path / "verdicts.csv")
+    jobs = [j for j in pool_jobs("tiktok", d, log, store, set(), 5, env={})
+            if "celeb" not in j.notes and "debate" not in j.notes]
+    # unowned opens the wall, then concepts, then at most one product vertical
+    kinds = [j.notes.split(":")[1] for j in jobs]
+    cats = [j.category for j in jobs]
+    assert cats[:4] == ["silence", "invention", "idea", "century"]
+    assert kinds[:4] == ["unowned", "concept", "concept", "concept"]
+    assert kinds.count("vertical") == 1 and cats[4] == "sunscreen"
+
+    log.append(PostRow("p-prior", "tiktok", "published", at="2026-12-02T19:18:00+00:00",
+                       category="protein powder", caption="protein powder → @optimumnutrition_us"))
+    later = [j for j in pool_jobs("tiktok", d, log, store, set(), 4, env={})
+             if "celeb" not in j.notes and "debate" not in j.notes]
+    assert "vertical" not in [j.notes.split(":")[1] for j in later]
+    assert [j.category for j in later] == ["invention", "idea", "century", "silence"]

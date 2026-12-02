@@ -44,7 +44,7 @@ from .tags import (TAG_NETWORKS, X_HANDLE, TagLog, caption_variant_of, choose_ta
                    tag_networks, tiktok_caption, tiktok_variant)
 from .celeb import is_celeb, order_celeb
 from .debate import is_debate, is_debate_turn, order_debate
-from .brand_guard import DEFAULT_BRANDS, brand_reason, guard_enabled, load_brands
+from .brand_guard import DEFAULT_BRANDS, brand_reason, brand_tag_blocked, guard_enabled, load_brands
 from .jitter import LOOKAHEAD, MIN_SPACING, scheduled_offset, slot_offsets
 
 
@@ -456,6 +456,14 @@ def run_posts(
                     out.append(Outcome(job.id, net, "skipped_brand_untagged",
                                        detail=f"verdict {clip.verdict!r} looks like a brand ({why}) with no "
                                               "allowlisted TikTok handle; add it to queue/tags/allowlist.json"))
+                    continue
+            if handle:
+                # Founder, 2026-12-02: at most one tagged brand every 48 hours. Skip and retry later;
+                # the input is not consumed, and the next non-brand job can fill this slot.
+                why = brand_tag_blocked(log.rows(), when, env)
+                if why:
+                    out.append(Outcome(job.id, net, "skipped_brand_gap",
+                                       detail=f"verdict {clip.verdict!r} would tag {handle}; {why}"))
                     continue
             if not handle and is_celeb(job.notes):
                 # Celebrity lane: the point is the tag. A verdict without an allowlisted handle waits.
