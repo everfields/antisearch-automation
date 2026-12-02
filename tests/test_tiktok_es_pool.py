@@ -12,7 +12,7 @@ from antisearch_mill.produce import produce_one
 from antisearch_mill.oracle import Verdict
 from antisearch_mill.publisher.guard import PostLog, PostRow
 from antisearch_mill.publisher.pools import (
-    TIKTOK_ES_POOL, job_language, pool_jobs, read_pool, tiktok_es_enabled, tiktok_es_every,
+    TIKTOK_ES_CONCEPT_POOL, TIKTOK_ES_POOL, job_language, pool_jobs, read_pool, tiktok_es_enabled, tiktok_es_every,
 )
 from antisearch_mill.publisher.verdicts import VerdictStore
 from antisearch_mill.render import Layout
@@ -35,7 +35,8 @@ def test_pool_jobs_list_spanish_after_english(tmp_path):
     jobs = [j for j in pool_jobs("tiktok", POOLS, log, store, set(), 2, env={}) if "celeb" not in j.notes and "debate" not in j.notes]
     langs = [job_language(j) for j in jobs]
     assert langs == ["en", "en", "es", "es"]
-    es = {c for c, _ in read_pool(POOLS / f"{TIKTOK_ES_POOL}.txt")}
+    es = ({c for c, _ in read_pool(POOLS / f"{TIKTOK_ES_POOL}.txt")}
+          | {c for c, _ in read_pool(POOLS / f"{TIKTOK_ES_CONCEPT_POOL}.txt")})
     assert all(j.category in es and j.id.startswith("es-") for j in jobs[2:])
 
 
