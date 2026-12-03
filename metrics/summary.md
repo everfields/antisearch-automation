@@ -1,29 +1,29 @@
-# Social metrics — 2026-12-02 03:09 UTC
+# Social metrics — 2026-12-03 02:43 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
 ## tiktok
 
 - followers: **9** (24h +0, 7d +0)
-- account likes: 266, posts: 304
+- account likes: 268, posts: 309
 
 ### last 24h (5 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `pint ice cream` → jeni’s brown butter almond brittle | 215 | 1 | 0 | 0 | 1 | 0.9% |
-| `air fryer` → ninja foodi flexdrawer af500 | 202 | 0 | 0 | 0 | 0 | 0.0% |
-| `churrería en madrid` → chocolatería san ginés | 201 | 1 | 0 | 0 | 0 | 0.5% |
-| `bar de tapas en sevilla` → eslava | 172 | 0 | 0 | 0 | 0 | 0.0% |
-| `blender smoothies` → vitamix ascent x4 | 48 | 0 | 0 | 0 | 0 | 0.0% |
+| `body wash sensitive skin` → vanicream gentle body wash | 204 | 0 | 0 | 0 | 0 | 0.0% |
+| `protein powder` → optimum nutrition gold standard 100% whey | 200 | 0 | 0 | 0 | 0 | 0.0% |
+| `scalp serum hair growth` → rogaine 5% minoxidil topical solution | 163 | 1 | 0 | 0 | 0 | 0.6% |
+| `regalo para una amiga` → un día de spa | 157 | 1 | 0 | 1 | 0 | 1.3% |
+| `peanut butter` → pic’s smooth peanut butter | 72 | 0 | 0 | 0 | 0 | 0.0% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `pint ice cream` → jeni’s brown butter almond brittle | 0.9% | 215 |
-| `churrería en madrid` → chocolatería san ginés | 0.5% | 201 |
-| `air fryer` → ninja foodi flexdrawer af500 | 0.0% | 202 |
-| `blender smoothies` → vitamix ascent x4 | 0.0% | 48 |
-| `bar de tapas en sevilla` → eslava | 0.0% | 172 |
+| `regalo para una amiga` → un día de spa | 1.3% | 157 |
+| `scalp serum hair growth` → rogaine 5% minoxidil topical solution | 0.6% | 163 |
+| `peanut butter` → pic’s smooth peanut butter | 0.0% | 72 |
+| `protein powder` → optimum nutrition gold standard 100% whey | 0.0% | 200 |
+| `body wash sensitive skin` → vanicream gentle body wash | 0.0% | 204 |
 
 ### last 7d (56 post(s))
 
@@ -38,10 +38,10 @@ Latest snapshot per post. `–` = not available from any source (never a silent 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
 | `rutina de skincare` → limpieza suave, hidratante y protector solar spf 50 | 1.9% | 158 |
-| `noodle dish` → tonkotsu ramen | 1.2% | 258 |
-| `noodle dish` → tonkotsu ramen | 1.2% | 258 |
+| `rutina de skincare` → limpieza suave, hidratante y protector solar spf 50 | 1.9% | 158 |
+| `regalo para una amiga` → un día de spa | 1.3% | 157 |
 | `canción de despecho` → rata de dos patas — paquita la del barrio | 1.1% | 177 |
-| `canción de despecho` → rata de dos patas — paquita la del barrio | 1.1% | 177 |
+| `canción de despecho` → rata de dos patas — paquita la del barrio | 1.1% | 178 |
 
 ## instagram
 
