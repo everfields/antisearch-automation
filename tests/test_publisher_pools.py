@@ -174,7 +174,7 @@ def test_clustered_instagram_puts_peers_side_by_side_and_unowned_words_in_whole_
 
 
 def test_tiktok_prefers_concept_and_one_vertical_when_brand_gap_is_open(tmp_path):
-    """Founder, 2026-12-02: conceptual rows fill TikTok; at most one product row while the 48h cap is open."""
+    """Founder, 2026-12-02: conceptual rows fill TikTok; at most one product row while the brand cap (72h) is open."""
     d = tmp_path / "pools"
     d.mkdir()
     (d / "unowned.txt").write_text("silence\n", encoding="utf-8")

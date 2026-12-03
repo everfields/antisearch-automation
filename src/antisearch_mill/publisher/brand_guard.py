@@ -12,7 +12,7 @@ waits until a verified official handle is added. Unknown verdicts that name no
 recognized brand post untagged; they are not skipped on product-noun or model-token
 shape alone.
 
-A tagged brand post is at most one every 48 hours (founder, 2026-12-02): if the
+A tagged brand post is at most one every 72 hours (founder, 2026-12-02 48h; 2026-12-03 72h): if the
 verdict would be tagged and a TikTok post with `→ @handle` went out (or is
 scheduled) within that window, the input is skipped (`skipped_brand_gap`) and
 retried after the window, so a conceptual or generic input can fill the slot.
@@ -83,7 +83,7 @@ def guard_enabled(env: Mapping[str, str]) -> bool:
     return (env.get("PUBLISHER_TIKTOK_BRAND_GUARD") or "on").strip().lower() not in ("off", "0", "false", "none")
 
 
-BRAND_TAG_GAP_HOURS = 48
+BRAND_TAG_GAP_HOURS = 72  # Carlos 2026-12-03: one brand every three days, phasing them out
 _COUNTED_BRAND = frozenset({"published", "scheduled", "drafted", "pending"})
 
 
