@@ -20,3 +20,12 @@ momento del día
 algo que nunca se olvida
 regalo que no cuesta dinero
 hora para llamar a tu madre
+# Bridge batch (COO, 2026-12-04) until Claude's list (issue #82) lands.
+olor de la infancia
+sonido del verano
+sabor de casa
+palabra
+invento
+las 3 de la mañana
+domingo por la mañana
+última cena
