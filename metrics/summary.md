@@ -1,4 +1,4 @@
-# Social metrics — 2026-12-04 04:36 UTC
+# Social metrics — 2026-12-04 15:07 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
@@ -11,15 +11,15 @@ Latest snapshot per post. `–` = not available from any source (never a silent 
 
 no posts in this window
 
-### last 7d (48 post(s))
+### last 7d (44 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `luck` → serendipity | 595 | 2 | 0 | 0 | 0 | 0.3% |
-| `luck` → serendipity | 595 | 2 | 0 | 0 | – | 0.3% |
 | `fleece hoodie` → patagonia r1 air full-zip hoody | 226 | 0 | 0 | 0 | – | 0.0% |
 | `fleece hoodie` → patagonia r1 air full-zip hoody | 224 | 0 | 0 | 0 | 0 | 0.0% |
 | `courage` → moral courage | 222 | 0 | 0 | 0 | 0 | 0.0% |
+| `energy bar` → clif bar chocolate chip | 222 | 2 | 0 | 0 | 0 | 0.9% |
+| `courage` → moral courage | 222 | 0 | 0 | 0 | – | 0.0% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
