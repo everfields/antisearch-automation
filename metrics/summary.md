@@ -1,17 +1,25 @@
-# Social metrics — 2026-12-04 15:07 UTC
+# Social metrics — 2026-12-04 22:38 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
 ## tiktok
 
 - followers: **9** (24h +0, 7d +0)
-- account likes: 269, posts: 310
+- account likes: 270, posts: 312
 
-### last 24h (0 post(s))
+### last 24h (2 post(s))
 
-no posts in this window
+| top by views | views | likes | comments | shares | saves | eng. rate |
+| --- | --- | --- | --- | --- | --- | --- |
+| `sound of summer` → cicadas | 161 | 1 | 0 | 0 | 0 | 0.6% |
+| `olor de la infancia` → pan recién horneado | 54 | 0 | 0 | 0 | 0 | 0.0% |
 
-### last 7d (44 post(s))
+| top by engagement rate | eng. rate | views |
+| --- | --- | --- |
+| `sound of summer` → cicadas | 0.6% | 161 |
+| `olor de la infancia` → pan recién horneado | 0.0% | 54 |
+
+### last 7d (42 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
