@@ -248,7 +248,8 @@
       "smell of rain \u2192 petrichor",
       "color of nostalgia \u2192 sepia",
       "sonido del verano \u2192 despacito \u2014 luis fonsi y daddy yankee",
-      "taste of home \u2192 comfort food"
+      "taste of home \u2192 comfort food",
+      "sabor de casa \u2192 croquetas de la abuela"
     ],
     "x": [
       "ai model\nclaude opus 5.5",
@@ -648,7 +649,8 @@
       "p-smell-of-rain-cf5eb6b3",
       "p-color-of-nostalgia-7d563a1f",
       "es-sonido-del-verano-216c2391",
-      "p-taste-of-home-6d6fe616"
+      "p-taste-of-home-6d6fe616",
+      "es-sabor-de-casa-daf3c4a6"
     ],
     "x": [
       "p-a-feeling-725bad0d",
