@@ -1,44 +1,46 @@
-# Social metrics — 2026-12-05 08:06 UTC
+# Social metrics — 2026-12-05 18:13 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
 ## tiktok
 
 - followers: **9** (24h +0, 7d +0)
-- account likes: 272, posts: 314
+- account likes: 281, posts: 316
 
-### last 24h (4 post(s))
+### last 24h (5 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `sound of summer` → cicadas | 237 | 1 | 0 | 0 | 0 | 0.4% |
-| `olor de la infancia` → pan recién horneado | 157 | 2 | 0 | 0 | 0 | 1.3% |
-| `smell of rain` → petrichor | 115 | 0 | 0 | 0 | 0 | 0.0% |
-| `color of nostalgia` → sepia | 18 | 0 | 0 | 0 | 0 | 0.0% |
+| `olor de la infancia` → pan recién horneado | 257 | 7 | 0 | 0 | 2 | 3.5% |
+| `smell of rain` → petrichor | 242 | 2 | 0 | 0 | 0 | 0.8% |
+| `color of nostalgia` → sepia | 219 | 1 | 0 | 0 | 1 | 0.9% |
+| `sonido del verano` → despacito — luis fonsi y daddy yankee | 195 | 1 | 0 | 0 | 0 | 0.5% |
+| `taste of home` → comfort food | 9 | 0 | 0 | 0 | 0 | 0.0% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `olor de la infancia` → pan recién horneado | 1.3% | 157 |
-| `sound of summer` → cicadas | 0.4% | 237 |
-| `color of nostalgia` → sepia | 0.0% | 18 |
-| `smell of rain` → petrichor | 0.0% | 115 |
+| `olor de la infancia` → pan recién horneado | 3.5% | 257 |
+| `color of nostalgia` → sepia | 0.9% | 219 |
+| `smell of rain` → petrichor | 0.8% | 242 |
+| `sonido del verano` → despacito — luis fonsi y daddy yankee | 0.5% | 195 |
+| `taste of home` → comfort food | 0.0% | 9 |
 
-### last 7d (44 post(s))
+### last 7d (42 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `sound of summer` → cicadas | 237 | 1 | 0 | 0 | 0 | 0.4% |
+| `olor de la infancia` → pan recién horneado | 257 | 7 | 0 | 0 | 2 | 3.5% |
+| `smell of rain` → petrichor | 242 | 2 | 0 | 0 | 0 | 0.8% |
+| `sound of summer` → cicadas | 239 | 1 | 0 | 0 | 0 | 0.4% |
 | `fleece hoodie` → patagonia r1 air full-zip hoody | 226 | 0 | 0 | 0 | – | 0.0% |
 | `fleece hoodie` → patagonia r1 air full-zip hoody | 224 | 0 | 0 | 0 | 0 | 0.0% |
-| `energy bar` → clif bar chocolate chip | 222 | 2 | 0 | 0 | 0 | 0.9% |
-| `energy bar` → clif bar chocolate chip | 222 | 2 | 0 | 0 | – | 0.9% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
+| `olor de la infancia` → pan recién horneado | 3.5% | 257 |
 | `rutina de skincare` → limpieza suave, hidratante y protector solar spf 50 | 1.9% | 158 |
 | `rutina de skincare` → limpieza suave, hidratante y protector solar spf 50 | 1.9% | 158 |
 | `regalo para una amiga` → un día de spa | 1.3% | 157 |
-| `olor de la infancia` → pan recién horneado | 1.3% | 157 |
 | `canción de despecho` → rata de dos patas — paquita la del barrio | 1.1% | 177 |
 
 ## instagram
