@@ -254,7 +254,8 @@
       "century \u2192 21st century",
       "palabra \u2192 amor",
       "language \u2192 english",
-      "restaurante para una cita \u2192 le jules verne, par\u00eds"
+      "restaurante para una cita \u2192 le jules verne, par\u00eds",
+      "word \u2192 serendipity"
     ],
     "x": [
       "ai model\nclaude opus 5.5",
@@ -660,7 +661,8 @@
       "p-century-53d1d5e5",
       "es-palabra-466f76f8",
       "p-language-46803486",
-      "tt-es-restaurante-para-una-cita-7b840e5a"
+      "tt-es-restaurante-para-una-cita-7b840e5a",
+      "p-word-7b44cef0"
     ],
     "x": [
       "p-a-feeling-725bad0d",
