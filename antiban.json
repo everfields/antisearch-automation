@@ -251,7 +251,8 @@
       "taste of home \u2192 comfort food",
       "sabor de casa \u2192 croquetas de la abuela",
       "texture of a memory \u2192 faded velvet",
-      "century \u2192 21st century"
+      "century \u2192 21st century",
+      "palabra \u2192 amor"
     ],
     "x": [
       "ai model\nclaude opus 5.5",
@@ -654,7 +655,8 @@
       "p-taste-of-home-6d6fe616",
       "es-sabor-de-casa-daf3c4a6",
       "p-texture-of-a-memory-e49f5249",
-      "p-century-53d1d5e5"
+      "p-century-53d1d5e5",
+      "es-palabra-466f76f8"
     ],
     "x": [
       "p-a-feeling-725bad0d",
