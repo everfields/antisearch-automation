@@ -258,7 +258,8 @@
       "word \u2192 serendipity",
       "sentence \u2192 liberty, equality, fraternity",
       "invento \u2192 imprenta",
-      "3am \u2192 deep sleep"
+      "3am \u2192 deep sleep",
+      "las 3 de la ma\u00f1ana \u2192 sue\u00f1o profundo"
     ],
     "x": [
       "ai model\nclaude opus 5.5",
@@ -668,7 +669,8 @@
       "p-word-7b44cef0",
       "p-sentence-d543a892",
       "es-invento-71b9e692",
-      "p-3am-dff6f486"
+      "p-3am-dff6f486",
+      "es-las-3-de-la-ma-ana-48588efd"
     ],
     "x": [
       "p-a-feeling-725bad0d",
