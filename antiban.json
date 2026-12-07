@@ -256,7 +256,8 @@
       "language \u2192 english",
       "restaurante para una cita \u2192 le jules verne, par\u00eds",
       "word \u2192 serendipity",
-      "sentence \u2192 liberty, equality, fraternity"
+      "sentence \u2192 liberty, equality, fraternity",
+      "invento \u2192 imprenta"
     ],
     "x": [
       "ai model\nclaude opus 5.5",
@@ -664,7 +665,8 @@
       "p-language-46803486",
       "tt-es-restaurante-para-una-cita-7b840e5a",
       "p-word-7b44cef0",
-      "p-sentence-d543a892"
+      "p-sentence-d543a892",
+      "es-invento-71b9e692"
     ],
     "x": [
       "p-a-feeling-725bad0d",
