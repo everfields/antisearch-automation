@@ -255,7 +255,8 @@
       "palabra \u2192 amor",
       "language \u2192 english",
       "restaurante para una cita \u2192 le jules verne, par\u00eds",
-      "word \u2192 serendipity"
+      "word \u2192 serendipity",
+      "sentence \u2192 liberty, equality, fraternity"
     ],
     "x": [
       "ai model\nclaude opus 5.5",
@@ -662,7 +663,8 @@
       "es-palabra-466f76f8",
       "p-language-46803486",
       "tt-es-restaurante-para-una-cita-7b840e5a",
-      "p-word-7b44cef0"
+      "p-word-7b44cef0",
+      "p-sentence-d543a892"
     ],
     "x": [
       "p-a-feeling-725bad0d",
