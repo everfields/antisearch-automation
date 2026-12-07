@@ -1,38 +1,39 @@
-# Social metrics — 2026-12-06 18:01 UTC
+# Social metrics — 2026-12-07 00:25 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
 ## tiktok
 
 - followers: **10** (24h +1, 7d +1)
-- account likes: 288, posts: 321
+- account likes: 290, posts: 323
 
 ### last 24h (5 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `century` → 21st century | 186 | 2 | 0 | 0 | 0 | 1.1% |
-| `texture of a memory` → faded velvet | 135 | 0 | 0 | 0 | 0 | 0.0% |
-| `sabor de casa` → croquetas de la abuela | 135 | 0 | 0 | 0 | 0 | 0.0% |
-| `palabra` → amor | 97 | 1 | 0 | 0 | 0 | 1.0% |
-| `language` → english | 0 | 0 | 0 | 0 | 0 | – |
+| `century` → 21st century | 257 | 2 | 0 | 0 | 0 | 0.8% |
+| `palabra` → amor | 231 | 1 | 0 | 0 | 0 | 0.4% |
+| `language` → english | 167 | 1 | 0 | 0 | 0 | 0.6% |
+| `restaurante para una cita` → le jules verne, parís | 132 | 0 | 0 | 0 | 0 | 0.0% |
+| `word` → serendipity | 11 | 0 | 0 | 0 | 0 | 0.0% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `century` → 21st century | 1.1% | 186 |
-| `palabra` → amor | 1.0% | 97 |
-| `texture of a memory` → faded velvet | 0.0% | 135 |
-| `sabor de casa` → croquetas de la abuela | 0.0% | 135 |
+| `century` → 21st century | 0.8% | 257 |
+| `language` → english | 0.6% | 167 |
+| `palabra` → amor | 0.4% | 231 |
+| `word` → serendipity | 0.0% | 11 |
+| `restaurante para una cita` → le jules verne, parís | 0.0% | 132 |
 
-### last 7d (46 post(s))
+### last 7d (44 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
 | `olor de la infancia` → pan recién horneado | 263 | 7 | 0 | 0 | 2 | 3.4% |
+| `century` → 21st century | 257 | 2 | 0 | 0 | 0 | 0.8% |
 | `smell of rain` → petrichor | 249 | 3 | 0 | 0 | 0 | 1.2% |
 | `sonido del verano` → despacito — luis fonsi y daddy yankee | 242 | 2 | 0 | 0 | 0 | 0.8% |
 | `taste of home` → comfort food | 241 | 2 | 0 | 0 | 0 | 0.8% |
-| `sound of summer` → cicadas | 239 | 1 | 0 | 0 | 0 | 0.4% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
