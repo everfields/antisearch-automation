@@ -1,47 +1,47 @@
-# Social metrics — 2026-12-08 04:29 UTC
+# Social metrics — 2026-12-08 18:50 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
 ## tiktok
 
 - followers: **10** (24h +0, 7d +1)
-- account likes: 293, posts: 328
+- account likes: 300, posts: 331
 
 ### last 24h (5 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `invento` → imprenta | 238 | 0 | 0 | 0 | 0 | 0.0% |
-| `sentence` → liberty, equality, fraternity | 232 | 0 | 0 | 0 | 0 | 0.0% |
-| `3am` → deep sleep | 199 | 0 | 0 | 0 | 0 | 0.0% |
-| `las 3 de la mañana` → sueño profundo | 198 | 0 | 0 | 0 | 0 | 0.0% |
-| `last meal` → steak frites | 23 | 0 | 0 | 0 | 0 | 0.0% |
+| `las 3 de la mañana` → sueño profundo | 253 | 2 | 0 | 0 | 0 | 0.8% |
+| `last meal` → steak frites | 237 | 0 | 0 | 0 | 0 | 0.0% |
+| `first car` → toyota corolla hybrid | 230 | 1 | 0 | 0 | 0 | 0.4% |
+| `domingo por la mañana` → desayuno sin prisas | 80 | 2 | 0 | 0 | 0 | 2.5% |
+| `sunday morning` → breakfast in bed | 10 | 0 | 0 | 0 | 0 | 0.0% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `invento` → imprenta | 0.0% | 238 |
-| `sentence` → liberty, equality, fraternity | 0.0% | 232 |
-| `last meal` → steak frites | 0.0% | 23 |
-| `las 3 de la mañana` → sueño profundo | 0.0% | 198 |
-| `3am` → deep sleep | 0.0% | 199 |
+| `domingo por la mañana` → desayuno sin prisas | 2.5% | 80 |
+| `las 3 de la mañana` → sueño profundo | 0.8% | 253 |
+| `first car` → toyota corolla hybrid | 0.4% | 230 |
+| `last meal` → steak frites | 0.0% | 237 |
+| `sunday morning` → breakfast in bed | 0.0% | 10 |
 
-### last 7d (45 post(s))
+### last 7d (48 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
+| `invento` → imprenta | 275 | 1 | 0 | 0 | 0 | 0.4% |
 | `olor de la infancia` → pan recién horneado | 263 | 7 | 0 | 0 | 2 | 3.4% |
 | `olor de la infancia` → pan recién horneado | 263 | 7 | 0 | 0 | – | 2.7% |
+| `3am` → deep sleep | 262 | 1 | 0 | 0 | 1 | 0.8% |
 | `century` → 21st century | 259 | 2 | 0 | 0 | 0 | 0.8% |
-| `palabra` → amor | 251 | 1 | 0 | 0 | 0 | 0.4% |
-| `smell of rain` → petrichor | 249 | 3 | 0 | 0 | 0 | 1.2% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
 | `olor de la infancia` → pan recién horneado | 3.4% | 263 |
 | `olor de la infancia` → pan recién horneado | 2.7% | 263 |
+| `domingo por la mañana` → desayuno sin prisas | 2.5% | 80 |
 | `regalo para una amiga` → un día de spa | 1.3% | 157 |
 | `regalo para una amiga` → un día de spa | 1.3% | 157 |
-| `smell of rain` → petrichor | 1.2% | 249 |
 
 ## instagram
 
