@@ -1,31 +1,31 @@
-# Social metrics — 2026-12-07 13:53 UTC
+# Social metrics — 2026-12-08 04:29 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
 ## tiktok
 
-- followers: **10** (24h +1, 7d +1)
-- account likes: 292, posts: 325
+- followers: **10** (24h +0, 7d +1)
+- account likes: 293, posts: 328
 
 ### last 24h (5 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `language` → english | 239 | 2 | 0 | 0 | 0 | 0.8% |
-| `restaurante para una cita` → le jules verne, parís | 232 | 0 | 0 | 0 | 0 | 0.0% |
-| `word` → serendipity | 217 | – | – | – | – | 0.0% |
-| `sentence` → liberty, equality, fraternity | 202 | 0 | 0 | 0 | 0 | 0.0% |
-| `invento` → imprenta | 15 | 0 | 0 | 0 | 0 | 0.0% |
+| `invento` → imprenta | 238 | 0 | 0 | 0 | 0 | 0.0% |
+| `sentence` → liberty, equality, fraternity | 232 | 0 | 0 | 0 | 0 | 0.0% |
+| `3am` → deep sleep | 199 | 0 | 0 | 0 | 0 | 0.0% |
+| `las 3 de la mañana` → sueño profundo | 198 | 0 | 0 | 0 | 0 | 0.0% |
+| `last meal` → steak frites | 23 | 0 | 0 | 0 | 0 | 0.0% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `language` → english | 0.8% | 239 |
-| `word` → serendipity | 0.0% | 217 |
-| `restaurante para una cita` → le jules verne, parís | 0.0% | 232 |
-| `invento` → imprenta | 0.0% | 15 |
-| `sentence` → liberty, equality, fraternity | 0.0% | 202 |
+| `invento` → imprenta | 0.0% | 238 |
+| `sentence` → liberty, equality, fraternity | 0.0% | 232 |
+| `last meal` → steak frites | 0.0% | 23 |
+| `las 3 de la mañana` → sueño profundo | 0.0% | 198 |
+| `3am` → deep sleep | 0.0% | 199 |
 
-### last 7d (48 post(s))
+### last 7d (45 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
