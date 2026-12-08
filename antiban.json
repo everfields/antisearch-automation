@@ -260,7 +260,8 @@
       "invento \u2192 imprenta",
       "3am \u2192 deep sleep",
       "las 3 de la ma\u00f1ana \u2192 sue\u00f1o profundo",
-      "last meal \u2192 steak frites"
+      "last meal \u2192 steak frites",
+      "first car \u2192 toyota corolla hybrid"
     ],
     "x": [
       "ai model\nclaude opus 5.5",
@@ -672,7 +673,8 @@
       "es-invento-71b9e692",
       "p-3am-dff6f486",
       "es-las-3-de-la-ma-ana-48588efd",
-      "p-last-meal-702e625a"
+      "p-last-meal-702e625a",
+      "p-first-car-2ef184e2"
     ],
     "x": [
       "p-a-feeling-725bad0d",
