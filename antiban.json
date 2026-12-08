@@ -263,7 +263,8 @@
       "last meal \u2192 steak frites",
       "first car \u2192 toyota corolla hybrid",
       "domingo por la ma\u00f1ana \u2192 desayuno sin prisas",
-      "sunday morning \u2192 breakfast in bed"
+      "sunday morning \u2192 breakfast in bed",
+      "\u00faltima cena \u2192 leonardo da vinci"
     ],
     "x": [
       "ai model\nclaude opus 5.5",
@@ -678,7 +679,8 @@
       "p-last-meal-702e625a",
       "p-first-car-2ef184e2",
       "es-domingo-por-la-ma-ana-606658e3",
-      "p-sunday-morning-f2804660"
+      "p-sunday-morning-f2804660",
+      "es-ltima-cena-0a9bd0a9"
     ],
     "x": [
       "p-a-feeling-725bad0d",
