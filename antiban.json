@@ -261,7 +261,8 @@
       "3am \u2192 deep sleep",
       "las 3 de la ma\u00f1ana \u2192 sue\u00f1o profundo",
       "last meal \u2192 steak frites",
-      "first car \u2192 toyota corolla hybrid"
+      "first car \u2192 toyota corolla hybrid",
+      "domingo por la ma\u00f1ana \u2192 desayuno sin prisas"
     ],
     "x": [
       "ai model\nclaude opus 5.5",
@@ -674,7 +675,8 @@
       "p-3am-dff6f486",
       "es-las-3-de-la-ma-ana-48588efd",
       "p-last-meal-702e625a",
-      "p-first-car-2ef184e2"
+      "p-first-car-2ef184e2",
+      "es-domingo-por-la-ma-ana-606658e3"
     ],
     "x": [
       "p-a-feeling-725bad0d",
