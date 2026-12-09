@@ -1,31 +1,30 @@
-# Social metrics — 2026-12-08 18:50 UTC
+# Social metrics — 2026-12-09 05:56 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
 ## tiktok
 
 - followers: **10** (24h +0, 7d +1)
-- account likes: 300, posts: 331
+- account likes: 301, posts: 334
 
 ### last 24h (5 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `las 3 de la mañana` → sueño profundo | 253 | 2 | 0 | 0 | 0 | 0.8% |
-| `last meal` → steak frites | 237 | 0 | 0 | 0 | 0 | 0.0% |
-| `first car` → toyota corolla hybrid | 230 | 1 | 0 | 0 | 0 | 0.4% |
-| `domingo por la mañana` → desayuno sin prisas | 80 | 2 | 0 | 0 | 0 | 2.5% |
-| `sunday morning` → breakfast in bed | 10 | 0 | 0 | 0 | 0 | 0.0% |
+| `domingo por la mañana` → desayuno sin prisas | 181 | 3 | 0 | 0 | 0 | 1.7% |
+| `sunday morning` → breakfast in bed | 63 | 0 | 0 | 0 | 0 | 0.0% |
+| `última cena` → leonardo da vinci | 60 | 0 | 0 | 0 | 0 | 0.0% |
+| `the future` → human flourishing | 28 | 0 | 0 | 0 | 0 | 0.0% |
+| `a lost art` → handwritten letters | 0 | 0 | 0 | 0 | 0 | – |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `domingo por la mañana` → desayuno sin prisas | 2.5% | 80 |
-| `las 3 de la mañana` → sueño profundo | 0.8% | 253 |
-| `first car` → toyota corolla hybrid | 0.4% | 230 |
-| `last meal` → steak frites | 0.0% | 237 |
-| `sunday morning` → breakfast in bed | 0.0% | 10 |
+| `domingo por la mañana` → desayuno sin prisas | 1.7% | 181 |
+| `sunday morning` → breakfast in bed | 0.0% | 63 |
+| `the future` → human flourishing | 0.0% | 28 |
+| `última cena` → leonardo da vinci | 0.0% | 60 |
 
-### last 7d (48 post(s))
+### last 7d (45 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -39,7 +38,7 @@ Latest snapshot per post. `–` = not available from any source (never a silent 
 | --- | --- | --- |
 | `olor de la infancia` → pan recién horneado | 3.4% | 263 |
 | `olor de la infancia` → pan recién horneado | 2.7% | 263 |
-| `domingo por la mañana` → desayuno sin prisas | 2.5% | 80 |
+| `domingo por la mañana` → desayuno sin prisas | 1.7% | 181 |
 | `regalo para una amiga` → un día de spa | 1.3% | 157 |
 | `regalo para una amiga` → un día de spa | 1.3% | 157 |
 
