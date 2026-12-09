@@ -20,7 +20,8 @@ Rules:
   pool is dry, leftover unowned words fill before more product rows (founder, 2026-12-02).
 - TikTok Spanish (queue/pools/tiktok_es.txt) is chosen by slot, not by count: Spanish
   candidates are listed after the English ones and only go out on a Spanish slot
-  (guard.slot_language). PUBLISHER_TIKTOK_ES_EVERY=0 turns Spanish off.
+  (guard.slot_language). Spanish is off by default since 2026-12-09 (Carlos: TikTok in
+  English only); PUBLISHER_TIKTOK_ES_EVERY set to a non-zero value turns it back on.
 - humans (CoS, Soul) curate the pools; nobody curates verdicts.
 """
 
@@ -49,16 +50,19 @@ TIKTOK_ES_CELEB_POOL = "tiktok_es_celeb"
 TIKTOK_DEBATE_POOL = "tiktok_debate"  # debate lane (publisher/debate.py)
 CONCEPT_EVERY = 3  # kept for docs/tests; TikTok now prefers the concept pool (founder, 2026-12-02)
 ES_JOB_PREFIX = "es-"
+# Carlos, 2026-12-09: TikTok publishes in English only. Spanish is off unless
+# PUBLISHER_TIKTOK_ES_EVERY is set to a non-zero value.
+TIKTOK_ES_DEFAULT = "0"
 
 
 def tiktok_es_every(env: Mapping[str, str]) -> int:
     """`PUBLISHER_TIKTOK_ES_EVERY`: 0 turns Spanish TikTok off (the kill switch). Any other
     value leaves it on; which posts are Spanish is decided by slot (guard.slot_language)."""
-    raw = (env.get("PUBLISHER_TIKTOK_ES_EVERY") or "3").strip()
+    raw = (env.get("PUBLISHER_TIKTOK_ES_EVERY") or TIKTOK_ES_DEFAULT).strip()
     try:
         n = int(raw)
     except ValueError:
-        n = 3
+        n = int(TIKTOK_ES_DEFAULT)
     return max(0, n)
 
 

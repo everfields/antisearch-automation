@@ -96,7 +96,9 @@ def test_pool_jobs_carry_celebrity_jobs_for_tiktok_only(tmp_path):
     log, store = PostLog(tmp_path / "posts.csv"), VerdictStore(tmp_path / "verdicts.csv")
     jobs = pool_jobs("tiktok", POOLS, log, store, set(), 2, env={})
     cj = [j for j in jobs if celeb.is_celeb(j.notes)]
-    assert [j.notes for j in cj] == ["pool:celeb"] * 2 + ["pool:celeb;lang:es"] * 2
+    assert [j.notes for j in cj] == ["pool:celeb"] * 2  # no Spanish celebrity jobs by default (Carlos, 2026-12-09)
+    es_on = pool_jobs("tiktok", POOLS, log, store, set(), 2, env={"PUBLISHER_TIKTOK_ES_EVERY": "3"})
+    assert [j.notes for j in es_on if celeb.is_celeb(j.notes)] == ["pool:celeb"] * 2 + ["pool:celeb;lang:es"] * 2
     assert not any(celeb.is_celeb(j.notes) for j in pool_jobs("instagram", POOLS, log, store, set(), 3, env={}))
 
 

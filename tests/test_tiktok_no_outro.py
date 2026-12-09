@@ -82,6 +82,11 @@ def test_tiktok_schedule_is_five_a_day_two_hours_apart():
     day = date(2026, 10, 9)
     got = [(t.astimezone(MADRID).strftime("%H:%M"), slot_language("tiktok", t, REACH))
            for t in slot_times(day, slots_for("tiktok", REACH, day))]
+    # Carlos, 2026-12-09: TikTok in English only, so the 13:07 and 20:07 slots are English too.
+    assert got == [("13:07", "en"), ("16:07", "en"), ("20:07", "en"), ("00:07", "en"), ("05:07", "en")]
+    es_on = {**REACH, "PUBLISHER_TIKTOK_ES_EVERY": "3"}
+    got = [(t.astimezone(MADRID).strftime("%H:%M"), slot_language("tiktok", t, es_on))
+           for t in slot_times(day, slots_for("tiktok", es_on, day))]
     assert got == [("13:07", "es"), ("16:07", "en"), ("20:07", "es"), ("00:07", "en"), ("05:07", "en")]  # 2026-10-19
 
 
