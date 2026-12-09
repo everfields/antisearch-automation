@@ -181,7 +181,7 @@ def test_fetch_failure_and_empty_fall_back_to_pool(ledger, log, tmp_path):  # no
 
 
 def test_slot_routing_only_20_07_es_and_05_07_en():
-    env = REACH
+    env = {**REACH, "PUBLISHER_TIKTOK_ES_EVERY": "3"}  # the ES trend slot only exists with Spanish on
     es_slot = datetime(2026, 10, 12, 14, 10, tzinfo=ET)  # 20:10 Madrid
     us_slot = datetime(2026, 10, 12, 23, 10, tzinfo=ET)  # 05:10 Madrid
     other_es = datetime(2026, 10, 12, 10, 40, tzinfo=ET)  # 16:40 Madrid
@@ -190,6 +190,9 @@ def test_slot_routing_only_20_07_es_and_05_07_en():
     assert trend_geo_for_slot(us_slot, env) == "US"
     assert trend_geo_for_slot(other_es, env) is None
     assert trend_geo_for_slot(other_en, env) is None
+    # Carlos, 2026-12-09: TikTok in English only, so by default 20:07 draws no Spanish trend.
+    assert trend_geo_for_slot(es_slot, REACH) is None
+    assert trend_geo_for_slot(us_slot, REACH) == "US"
 
 
 def test_spanish_trend_input_allowed_in_guard():
@@ -210,7 +213,7 @@ def test_integration_trend_slot_uses_mapped_input(ledger, log, tmp_path):  # noq
         ledger,
         log,
         {"tiktok": fake_adapter("tiktok")},
-        env=ENV,
+        env={**ENV, "PUBLISHER_TIKTOK_ES_EVERY": "3"},
         now=now,
         transport=trends_transport(),
         produce=produce,

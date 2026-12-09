@@ -122,17 +122,19 @@ def test_caption_arrow_handle_is_a_brand_tag():
     assert not is_tiktok_brand_caption("friendship → trust")
 
 
-def test_brand_tag_blocked_is_open_after_72h():
-    now = datetime(2026, 12, 5, 20, 30, tzinfo=ET)
+def test_brand_tag_blocked_is_open_after_168h():
+    """Carlos, 2026-12-09: brands residual, about one a week (168h; was 72h from 2026-12-03)."""
+    now = datetime(2026, 12, 9, 20, 30, tzinfo=ET)
     rows = [{"network": "tiktok", "status": "published", "at": "2026-12-02T19:18:00+01:00",
              "caption": "protein powder → @optimumnutrition_us"}]
     assert brand_tag_blocked(rows, now) is None
     assert brand_tag_blocked(rows, datetime(2026, 12, 2, 20, 30, tzinfo=ET))
-    assert brand_tag_blocked(rows, datetime(2026, 12, 4, 20, 30, tzinfo=ET))
+    assert brand_tag_blocked(rows, datetime(2026, 12, 5, 20, 30, tzinfo=ET))
+    assert brand_tag_blocked(rows, datetime(2026, 12, 9, 12, 0, tzinfo=ET))
 
 
-def test_live_run_skips_tagged_brand_within_72h_and_posts_the_next_input(tmp_path):
-    """Founder, 2026-12-02: at most one tagged brand every 72 hours (was 48h on 2026-12-02); the input is not consumed."""
+def test_live_run_skips_tagged_brand_within_168h_and_posts_the_next_input(tmp_path):
+    """Carlos, 2026-12-09: at most one tagged brand every 168 hours (72h from 2026-12-03); the input is not consumed."""
     now = datetime(2026, 9, 28, 13, 10, tzinfo=ET)
     (tmp_path / "state").mkdir()
     from antisearch_mill.publisher.guard import PostLog
@@ -148,12 +150,12 @@ def test_live_run_skips_tagged_brand_within_72h_and_posts_the_next_input(tmp_pat
     assert [c["text"] for c in creates] == ["invention → the wheel"]
 
 
-def test_live_run_tags_a_brand_once_the_72h_gap_is_open(tmp_path):
+def test_live_run_tags_a_brand_once_the_168h_gap_is_open(tmp_path):
     now = datetime(2026, 9, 30, 13, 10, tzinfo=ET)
     (tmp_path / "state").mkdir()
     from antisearch_mill.publisher.guard import PostLog
     PostLog(tmp_path / "state" / "posts.csv").append(PostRow(
-        "p-prior", "tiktok", "published", at=(now - timedelta(hours=73)).isoformat(timespec="seconds"),
+        "p-prior", "tiktok", "published", at=(now - timedelta(hours=169)).isoformat(timespec="seconds"),
         category="dry shampoo", caption="dry shampoo → @k18hair",
     ))
     jobs = [Job("p-mask", "hair mask", ("tiktok",), notes="pool:vertical")]

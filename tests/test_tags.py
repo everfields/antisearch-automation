@@ -146,7 +146,8 @@ def test_a_tag_can_repeat_after_seven_days_despite_the_caption_dedupe(tmp_path):
     assert creates[0]["text"] == "dry shampoo → @k18hair"  # always A (2026-10-29)
     soon, creates, _ = _live(tmp_path, [Job("p-b", "hair serum", ("tiktok",), notes="pool:vertical")],
                              env, first + timedelta(days=3), {"p-b": "k18"})
-    assert soon[0].status == "published" and creates[0]["text"] == "hair serum → @k18hair"  # TikTok: no cooldown on the @; always A since 2026-10-29
+    # Carlos, 2026-12-09: tagged brands at most one a week (168h), so 3 days later the tag waits.
+    assert soon[0].status == "skipped_brand_gap" and creates == []
     later, creates, _ = _live(tmp_path, [Job("p-c", "hair gel", ("tiktok",), notes="pool:vertical")],
                               env, first + timedelta(days=8), {"p-c": "k18"})
     assert later[0].status == "published" and creates[0]["text"] == "hair gel → @k18hair"  # always A

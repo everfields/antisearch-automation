@@ -14,11 +14,13 @@ from test_publisher_run import LIVE_ENV, clip, fake_adapter, go, ledger, log  # 
 ET = ZoneInfo("America/New_York")
 MADRID = ZoneInfo("Europe/Madrid")
 REACH = {"PUBLISHER_CADENCE": "reach"}
-ENV = {**LIVE_ENV, **REACH, "PUBLISHER_LIVE_NETWORKS": "tiktok"}
+ES_ON = "3"  # Spanish TikTok switched back on (off by default since Carlos, 2026-12-09)
+ENV = {**LIVE_ENV, **REACH, "PUBLISHER_LIVE_NETWORKS": "tiktok", "PUBLISHER_TIKTOK_ES_EVERY": ES_ON}
 SCHEDULE = [("13:07", "es"), ("16:07", "en"), ("20:07", "es"), ("00:07", "en"), ("05:07", "en")]
 
 
-def _plan(day: date, env=REACH):
+def _plan(day: date, env=None):
+    env = {**REACH, "PUBLISHER_TIKTOK_ES_EVERY": ES_ON} if env is None else env
     return [(t.astimezone(MADRID).strftime("%H:%M"), slot_language("tiktok", t, env))
             for t in slot_times(day, slots_for("tiktok", env, day))]
 
@@ -44,6 +46,12 @@ def test_every_day_of_two_years_keeps_the_madrid_schedule():
                 assert 13 <= t.astimezone(MADRID).hour <= 23, (d, t)
             assert not 6 <= t.astimezone(MADRID).hour < 13, (d, t)  # nothing in the Madrid morning
         d += timedelta(days=1)
+
+
+def test_default_is_english_on_every_tiktok_slot():
+    """Carlos, 2026-12-09: TikTok publishes in English only; no slot is Spanish by default."""
+    assert {lang for _, lang in _plan(date(2026, 10, 9), REACH)} == {"en"}
+    assert {lang for _, lang in _plan(date(2027, 1, 12), REACH)} == {"en"}
 
 
 def test_kill_switch_and_other_networks_are_english():

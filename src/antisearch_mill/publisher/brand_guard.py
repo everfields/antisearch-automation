@@ -83,7 +83,7 @@ def guard_enabled(env: Mapping[str, str]) -> bool:
     return (env.get("PUBLISHER_TIKTOK_BRAND_GUARD") or "on").strip().lower() not in ("off", "0", "false", "none")
 
 
-BRAND_TAG_GAP_HOURS = 72  # Carlos 2026-12-03: one brand every three days, phasing them out
+BRAND_TAG_GAP_HOURS = 168  # Carlos 2026-12-09: brands residual, about one a week (72h from 2026-12-03)
 _COUNTED_BRAND = frozenset({"published", "scheduled", "drafted", "pending"})
 
 
