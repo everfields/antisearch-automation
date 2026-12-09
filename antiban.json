@@ -266,7 +266,8 @@
       "sunday morning \u2192 breakfast in bed",
       "\u00faltima cena \u2192 leonardo da vinci",
       "the future \u2192 human flourishing",
-      "a lost art \u2192 handwritten letters"
+      "a lost art \u2192 handwritten letters",
+      "streetlights \u2192 philips luma gen2"
     ],
     "x": [
       "ai model\nclaude opus 5.5",
@@ -684,7 +685,8 @@
       "p-sunday-morning-f2804660",
       "es-ltima-cena-0a9bd0a9",
       "p-the-future-8e021f31",
-      "p-a-lost-art-aeff9add"
+      "p-a-lost-art-aeff9add",
+      "p-streetlights-b96d6763"
     ],
     "x": [
       "p-a-feeling-725bad0d",
