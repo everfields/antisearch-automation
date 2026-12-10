@@ -270,7 +270,8 @@
       "streetlights \u2192 philips luma gen2",
       "song for a long drive \u2192 radar love \u2014 golden earring",
       "a perfect day \u2192 unhurried time with loved ones",
-      "the ocean \u2192 pacific ocean"
+      "the ocean \u2192 pacific ocean",
+      "a handwritten letter \u2192 beethoven\u2019s letter to the immortal beloved"
     ],
     "x": [
       "ai model\nclaude opus 5.5",
@@ -692,7 +693,8 @@
       "p-streetlights-b96d6763",
       "p-song-for-a-long-drive-7bd3e3ba",
       "p-a-perfect-day-184cbf09",
-      "p-the-ocean-8e4cfced"
+      "p-the-ocean-8e4cfced",
+      "p-a-handwritten-letter-267af35c"
     ],
     "x": [
       "p-a-feeling-725bad0d",
