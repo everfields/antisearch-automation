@@ -273,7 +273,8 @@
       "the ocean \u2192 pacific ocean",
       "a handwritten letter \u2192 beethoven\u2019s letter to the immortal beloved",
       "diner at 2am \u2192 waffle house",
-      "first apartment \u2192 rent-controlled one-bedroom near work"
+      "first apartment \u2192 rent-controlled one-bedroom near work",
+      "county fair \u2192 san diego county fair"
     ],
     "x": [
       "ai model\nclaude opus 5.5",
@@ -698,7 +699,8 @@
       "p-the-ocean-8e4cfced",
       "p-a-handwritten-letter-267af35c",
       "p-diner-at-2am-518531cf",
-      "p-first-apartment-ff429843"
+      "p-first-apartment-ff429843",
+      "p-county-fair-c4e92457"
     ],
     "x": [
       "p-a-feeling-725bad0d",
