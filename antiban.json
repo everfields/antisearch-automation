@@ -277,7 +277,8 @@
       "county fair \u2192 san diego county fair",
       "summer in maine \u2192 acadia national park",
       "first snow \u2192 quiet wonder",
-      "a song for the rain \u2192 riders on the storm \u2014 the doors"
+      "a song for the rain \u2192 riders on the storm \u2014 the doors",
+      "the smell of home \u2192 freshly baked bread"
     ],
     "x": [
       "ai model\nclaude opus 5.5",
@@ -706,7 +707,8 @@
       "p-county-fair-c4e92457",
       "p-summer-in-maine-3beddd16",
       "p-first-snow-5c2aaac2",
-      "p-a-song-for-the-rain-e6af8cda"
+      "p-a-song-for-the-rain-e6af8cda",
+      "p-the-smell-of-home-0cf82e7f"
     ],
     "x": [
       "p-a-feeling-725bad0d",
