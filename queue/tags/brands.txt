@@ -33,3 +33,11 @@ anker
 polar
 moccamaster
 technivorm
+
+# Seen 2026-12-02..10 as live TikTok verdicts that went out untagged (brand_reason missed them;
+# Carlos 2026-12-09: brands residual, about one a week). Skip, never post untagged.
+pic's
+motor city pizza
+toyota
+philips
+waffle house
