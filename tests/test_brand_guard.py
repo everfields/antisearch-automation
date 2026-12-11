@@ -162,3 +162,14 @@ def test_live_run_tags_a_brand_once_the_168h_gap_is_open(tmp_path):
     out, creates, _log = _live(tmp_path, jobs, {**BUFFER_ENV, **ON}, now, {"p-mask": "k18"})
     assert out[0].status == "published"
     assert creates[0]["text"] == "hair mask → @k18hair"
+
+
+def test_2026_12_untagged_brand_leaks_are_now_flagged():
+    """Dec 2-10: brand verdicts the guard did not recognize went out untagged on TikTok."""
+    for v in ["pic’s smooth peanut butter", "motor city pizza co. double pepperoni", "toyota corolla hybrid",
+              "philips luma gen2", "waffle house", "toyota land cruiser", "philips norelco bodygroom 7000"]:
+        assert brand_reason(v, BRANDS, ALLOW), v
+    # Nearby conceptual verdicts stay postable.
+    for v in ["san diego county fair", "acadia national park", "comfort food", "breakfast in bed",
+              "rent-controlled one-bedroom near work", "detroit, motor city"]:
+        assert brand_reason(v, BRANDS, ALLOW) is None, v
