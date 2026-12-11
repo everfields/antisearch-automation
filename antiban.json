@@ -275,7 +275,8 @@
       "diner at 2am \u2192 waffle house",
       "first apartment \u2192 rent-controlled one-bedroom near work",
       "county fair \u2192 san diego county fair",
-      "summer in maine \u2192 acadia national park"
+      "summer in maine \u2192 acadia national park",
+      "first snow \u2192 quiet wonder"
     ],
     "x": [
       "ai model\nclaude opus 5.5",
@@ -702,7 +703,8 @@
       "p-diner-at-2am-518531cf",
       "p-first-apartment-ff429843",
       "p-county-fair-c4e92457",
-      "p-summer-in-maine-3beddd16"
+      "p-summer-in-maine-3beddd16",
+      "p-first-snow-5c2aaac2"
     ],
     "x": [
       "p-a-feeling-725bad0d",
