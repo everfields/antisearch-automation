@@ -276,7 +276,8 @@
       "first apartment \u2192 rent-controlled one-bedroom near work",
       "county fair \u2192 san diego county fair",
       "summer in maine \u2192 acadia national park",
-      "first snow \u2192 quiet wonder"
+      "first snow \u2192 quiet wonder",
+      "a song for the rain \u2192 riders on the storm \u2014 the doors"
     ],
     "x": [
       "ai model\nclaude opus 5.5",
@@ -704,7 +705,8 @@
       "p-first-apartment-ff429843",
       "p-county-fair-c4e92457",
       "p-summer-in-maine-3beddd16",
-      "p-first-snow-5c2aaac2"
+      "p-first-snow-5c2aaac2",
+      "p-a-song-for-the-rain-e6af8cda"
     ],
     "x": [
       "p-a-feeling-725bad0d",
