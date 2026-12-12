@@ -2,4 +2,5 @@ id,category,network,due_et
 # Founder order 2026-12-12 (Carlos): publish the intro input 'thing' on TikTok once, as the main post he will pin himself.
 # The verdict is the frozen live-oracle run of 2026-09-25 (love, antisearch.ai/verdict); nothing is typed or re-asked.
 # Pinned: 08:25 ET = 14:25 Madrid (retry: the 14:00 attempt was cancelled mid-run and never reached TikTok).
-p-thing-intro,thing,tiktok,2026-12-12 08:25 exact
+p-thing-intro-2,thing,tiktok,2026-12-12 08:25 exact
+# Retry uses a new id: manual-post skips an id whose latest log row is failed.
