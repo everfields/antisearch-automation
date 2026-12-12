@@ -1,27 +1,29 @@
-# Social metrics — 2026-12-12 13:06 UTC
+# Social metrics — 2026-12-12 18:36 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
 ## tiktok
 
 - followers: **11** (24h +1, 7d +2)
-- account likes: 334, posts: 348
+- account likes: 337, posts: 350
 
-### last 24h (4 post(s))
+### last 24h (5 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `morning after a storm` → the smell of rain | 257 | 0 | 0 | 0 | 0 | 0.0% |
-| `the smell of home` → freshly baked bread | 252 | 0 | 0 | 0 | 0 | 0.0% |
-| `sound of a train at night` → a distant whistle | 245 | 5 | 0 | 0 | 0 | 2.0% |
-| `a song for the rain` → riders on the storm — the doors | 230 | 1 | 0 | 0 | 0 | 0.4% |
+| `morning after a storm` → the smell of rain | 262 | 0 | 0 | 0 | 0 | 0.0% |
+| `the smell of home` → freshly baked bread | 258 | 0 | 0 | 0 | 0 | 0.0% |
+| `sound of a train at night` → a distant whistle | 254 | 6 | 0 | 0 | 0 | 2.4% |
+| `thing` → love | 162 | 0 | 0 | 0 | 0 | 0.0% |
+| `last day of summer` → sunset at the beach | 112 | 2 | 0 | 0 | 0 | 1.8% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `sound of a train at night` → a distant whistle | 2.0% | 245 |
-| `a song for the rain` → riders on the storm — the doors | 0.4% | 230 |
-| `the smell of home` → freshly baked bread | 0.0% | 252 |
-| `morning after a storm` → the smell of rain | 0.0% | 257 |
+| `sound of a train at night` → a distant whistle | 2.4% | 254 |
+| `last day of summer` → sunset at the beach | 1.8% | 112 |
+| `the smell of home` → freshly baked bread | 0.0% | 258 |
+| `morning after a storm` → the smell of rain | 0.0% | 262 |
+| `thing` → love | 0.0% | 162 |
 
 ### last 7d (55 post(s))
 
@@ -35,11 +37,11 @@ Latest snapshot per post. `–` = not available from any source (never a silent 
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
+| `sound of a train at night` → a distant whistle | 2.4% | 254 |
 | `song for a long drive` → radar love — golden earring | 2.1% | 192 |
 | `song for a long drive` → radar love — golden earring | 2.1% | 192 |
-| `sound of a train at night` → a distant whistle | 2.0% | 245 |
+| `last day of summer` → sunset at the beach | 1.8% | 112 |
 | `a handwritten letter` → beethoven’s letter to the immortal beloved | 1.7% | 231 |
-| `first snow` → quiet wonder | 1.7% | 303 |
 
 ## instagram
 
