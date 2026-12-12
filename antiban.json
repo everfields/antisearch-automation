@@ -281,7 +281,8 @@
       "the smell of home \u2192 freshly baked bread",
       "sound of a train at night \u2192 a distant whistle",
       "morning after a storm \u2192 the smell of rain",
-      "thing \u2192 love"
+      "thing \u2192 love",
+      "last day of summer \u2192 sunset at the beach"
     ],
     "x": [
       "ai model\nclaude opus 5.5",
@@ -714,7 +715,8 @@
       "p-the-smell-of-home-0cf82e7f",
       "p-sound-of-a-train-at-night-969bf364",
       "p-morning-after-a-storm-c8379405",
-      "p-thing-intro-2-58a0ea67"
+      "p-thing-intro-2-58a0ea67",
+      "p-last-day-of-summer-cf776407"
     ],
     "x": [
       "p-a-feeling-725bad0d",
