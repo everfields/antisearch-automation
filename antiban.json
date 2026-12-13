@@ -284,7 +284,8 @@
       "thing \u2192 love",
       "last day of summer \u2192 sunset at the beach",
       "empty beach in winter \u2192 luskentyre beach, isle of harris",
-      "quiet street at dawn \u2192 first birdsong"
+      "quiet street at dawn \u2192 first birdsong",
+      "old photograph \u2192 migrant mother, dorothea lange (1936)"
     ],
     "x": [
       "ai model\nclaude opus 5.5",
@@ -720,7 +721,8 @@
       "p-thing-intro-2-58a0ea67",
       "p-last-day-of-summer-cf776407",
       "p-empty-beach-in-winter-4d29134d",
-      "p-quiet-street-at-dawn-8e5bb15d"
+      "p-quiet-street-at-dawn-8e5bb15d",
+      "p-old-photograph-e93a21f4"
     ],
     "x": [
       "p-a-feeling-725bad0d",
