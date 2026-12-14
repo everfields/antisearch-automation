@@ -1,31 +1,31 @@
-# Social metrics — 2026-12-13 09:10 UTC
+# Social metrics — 2026-12-14 01:10 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
 ## tiktok
 
-- followers: **11** (24h +1, 7d +2)
-- account likes: 340, posts: 353
+- followers: **11** (24h +0, 7d +1)
+- account likes: 350, posts: 357
 
 ### last 24h (5 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `last day of summer` → sunset at the beach | 245 | 2 | 0 | 0 | 0 | 0.8% |
-| `empty beach in winter` → luskentyre beach, isle of harris | 244 | 2 | 0 | 0 | 0 | 0.8% |
-| `quiet street at dawn` → first birdsong | 235 | 1 | 0 | 0 | 0 | 0.4% |
-| `thing` → love | 230 | 0 | 0 | 0 | 0 | 0.0% |
-| `old photograph` → migrant mother, dorothea lange (1936) | 68 | 0 | 0 | 0 | 0 | 0.0% |
+| `old photograph` → migrant mother, dorothea lange (1936) | 294 | 0 | 0 | 0 | 0 | 0.0% |
+| `rainy sunday` → a good book and a cup of tea | 239 | 3 | 1 | 0 | 0 | 1.7% |
+| `night market` → raohe street night market, taipei | 220 | 0 | 0 | 0 | 0 | 0.0% |
+| `lighthouse at night` → portland head light | 141 | 1 | 0 | 0 | 0 | 0.7% |
+| `city at 3am` → tokyo | 7 | 1 | 0 | 0 | 0 | 14.3% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `empty beach in winter` → luskentyre beach, isle of harris | 0.8% | 244 |
-| `last day of summer` → sunset at the beach | 0.8% | 245 |
-| `quiet street at dawn` → first birdsong | 0.4% | 235 |
-| `thing` → love | 0.0% | 230 |
-| `old photograph` → migrant mother, dorothea lange (1936) | 0.0% | 68 |
+| `city at 3am` → tokyo | 14.3% | 7 |
+| `rainy sunday` → a good book and a cup of tea | 1.7% | 239 |
+| `lighthouse at night` → portland head light | 0.7% | 141 |
+| `old photograph` → migrant mother, dorothea lange (1936) | 0.0% | 294 |
+| `night market` → raohe street night market, taipei | 0.0% | 220 |
 
-### last 7d (57 post(s))
+### last 7d (53 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -37,11 +37,11 @@ Latest snapshot per post. `–` = not available from any source (never a silent 
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
+| `city at 3am` → tokyo | 14.3% | 7 |
 | `sound of a train at night` → a distant whistle | 2.3% | 262 |
 | `song for a long drive` → radar love — golden earring | 2.1% | 192 |
 | `song for a long drive` → radar love — golden earring | 2.1% | 193 |
-| `a handwritten letter` → beethoven’s letter to the immortal beloved | 1.7% | 231 |
-| `a handwritten letter` → beethoven’s letter to the immortal beloved | 1.7% | 231 |
+| `quiet street at dawn` → first birdsong | 1.8% | 274 |
 
 ## instagram
 
