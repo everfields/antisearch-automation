@@ -296,7 +296,8 @@
       "sound of waves \u2192 gentle surf on a pebble beach",
       "small village by the sea \u2192 vernazza, italy",
       "message you never sent \u2192 still yours",
-      "grandmother's kitchen \u2192 freshly baked bread"
+      "grandmother's kitchen \u2192 freshly baked bread",
+      "sunday newspaper \u2192 the sunday times"
     ],
     "x": [
       "ai model\nclaude opus 5.5",
@@ -744,7 +745,8 @@
       "p-sound-of-waves-6264f438",
       "p-small-village-by-the-sea-b2ee5525",
       "p-message-you-never-sent-091279e4",
-      "p-grandmother-s-kitchen-7607a520"
+      "p-grandmother-s-kitchen-7607a520",
+      "p-sunday-newspaper-3b5951da"
     ],
     "x": [
       "p-a-feeling-725bad0d",
