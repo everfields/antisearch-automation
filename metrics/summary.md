@@ -1,30 +1,31 @@
-# Social metrics — 2026-12-14 19:43 UTC
+# Social metrics — 2026-12-15 15:30 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
 ## tiktok
 
 - followers: **11** (24h +0, 7d +1)
-- account likes: 355, posts: 361
+- account likes: 357, posts: 364
 
 ### last 24h (5 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `backyard barbecue` → smoked baby back ribs | 263 | 0 | 0 | 0 | 0 | 0.0% |
-| `fishing trip` → bristol bay, alaska | 254 | 1 | 0 | 0 | 0 | 0.4% |
-| `city at 3am` → tokyo | 242 | 3 | 0 | 0 | 0 | 1.2% |
-| `late night drive` → nightcall — kavinsky | 237 | 0 | 0 | 0 | 0 | 0.0% |
-| `sound of waves` → gentle surf on a pebble beach | 0 | 0 | 0 | 0 | 0 | – |
+| `sound of waves` → gentle surf on a pebble beach | 267 | 1 | 0 | 0 | 0 | 0.4% |
+| `small village by the sea` → vernazza, italy | 267 | 1 | 0 | 0 | 0 | 0.4% |
+| `late night drive` → nightcall — kavinsky | 264 | 0 | 0 | 0 | 0 | 0.0% |
+| `message you never sent` → still yours | 246 | 0 | 0 | 0 | 0 | 0.0% |
+| `grandmother's kitchen` → freshly baked bread | 67 | 0 | 0 | 0 | 0 | 0.0% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `city at 3am` → tokyo | 1.2% | 242 |
-| `fishing trip` → bristol bay, alaska | 0.4% | 254 |
-| `late night drive` → nightcall — kavinsky | 0.0% | 237 |
-| `backyard barbecue` → smoked baby back ribs | 0.0% | 263 |
+| `sound of waves` → gentle surf on a pebble beach | 0.4% | 267 |
+| `small village by the sea` → vernazza, italy | 0.4% | 267 |
+| `late night drive` → nightcall — kavinsky | 0.0% | 264 |
+| `grandmother's kitchen` → freshly baked bread | 0.0% | 67 |
+| `message you never sent` → still yours | 0.0% | 246 |
 
-### last 7d (58 post(s))
+### last 7d (54 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
