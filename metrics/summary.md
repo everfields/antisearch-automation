@@ -1,39 +1,39 @@
-# Social metrics — 2026-12-15 15:30 UTC
+# Social metrics — 2026-12-16 08:43 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
 ## tiktok
 
 - followers: **11** (24h +0, 7d +1)
-- account likes: 357, posts: 364
+- account likes: 359, posts: 368
 
 ### last 24h (5 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `sound of waves` → gentle surf on a pebble beach | 267 | 1 | 0 | 0 | 0 | 0.4% |
-| `small village by the sea` → vernazza, italy | 267 | 1 | 0 | 0 | 0 | 0.4% |
-| `late night drive` → nightcall — kavinsky | 264 | 0 | 0 | 0 | 0 | 0.0% |
-| `message you never sent` → still yours | 246 | 0 | 0 | 0 | 0 | 0.0% |
-| `grandmother's kitchen` → freshly baked bread | 67 | 0 | 0 | 0 | 0 | 0.0% |
+| `grandmother's kitchen` → freshly baked bread | 272 | 0 | 0 | 0 | 0 | 0.0% |
+| `sunday newspaper` → the sunday times | 244 | 1 | 0 | 0 | 0 | 0.4% |
+| `last train home` → pat metheny group | 233 | 0 | 0 | 0 | 0 | 0.0% |
+| `first day of spring` → march 20 | 137 | 1 | 0 | 0 | 0 | 0.7% |
+| `long walk alone` → camino de santiago | 66 | 0 | 0 | 0 | 0 | 0.0% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `sound of waves` → gentle surf on a pebble beach | 0.4% | 267 |
-| `small village by the sea` → vernazza, italy | 0.4% | 267 |
-| `late night drive` → nightcall — kavinsky | 0.0% | 264 |
-| `grandmother's kitchen` → freshly baked bread | 0.0% | 67 |
-| `message you never sent` → still yours | 0.0% | 246 |
+| `first day of spring` → march 20 | 0.7% | 137 |
+| `sunday newspaper` → the sunday times | 0.4% | 244 |
+| `grandmother's kitchen` → freshly baked bread | 0.0% | 272 |
+| `long walk alone` → camino de santiago | 0.0% | 66 |
+| `last train home` → pat metheny group | 0.0% | 233 |
 
-### last 7d (54 post(s))
+### last 7d (57 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `the future` → human flourishing | 590 | 1 | 0 | 0 | – | 0.2% |
-| `the future` → human flourishing | 588 | 1 | 0 | 0 | 0 | 0.2% |
-| `a lost art` → handwritten letters | 345 | 5 | 0 | 0 | – | 1.4% |
-| `a lost art` → handwritten letters | 344 | 5 | 0 | 0 | 0 | 1.5% |
 | `first apartment` → rent-controlled one-bedroom near work | 327 | 0 | 0 | 0 | – | 0.0% |
+| `first apartment` → rent-controlled one-bedroom near work | 325 | 0 | 0 | 0 | 1 | 0.3% |
+| `county fair` → san diego county fair | 309 | 1 | 0 | 0 | 0 | 0.3% |
+| `county fair` → san diego county fair | 309 | 1 | 0 | 0 | – | 0.3% |
+| `first snow` → quiet wonder | 305 | 5 | 0 | 0 | 0 | 1.6% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
