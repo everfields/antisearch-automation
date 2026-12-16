@@ -300,7 +300,8 @@
       "sunday newspaper \u2192 the sunday times",
       "first day of spring \u2192 march 20",
       "last train home \u2192 pat metheny group",
-      "long walk alone \u2192 camino de santiago"
+      "long walk alone \u2192 camino de santiago",
+      "window seat on a plane \u2192 2a"
     ],
     "x": [
       "ai model\nclaude opus 5.5",
@@ -752,7 +753,8 @@
       "p-sunday-newspaper-3b5951da",
       "p-first-day-of-spring-2a915287",
       "p-last-train-home-77872f55",
-      "p-long-walk-alone-b759257f"
+      "p-long-walk-alone-b759257f",
+      "p-window-seat-on-a-plane-5c774330"
     ],
     "x": [
       "p-a-feeling-725bad0d",
