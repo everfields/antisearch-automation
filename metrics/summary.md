@@ -1,29 +1,29 @@
-# Social metrics — 2026-12-17 10:10 UTC
+# Social metrics — 2026-12-17 17:58 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
 ## tiktok
 
 - followers: **11** (24h +0, 7d +1)
-- account likes: 366, posts: 374
+- account likes: 374, posts: 376
 
 ### last 24h (6 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `campfire song` → take me home, country roads | 293 | 0 | 0 | 0 | 0 | 0.0% |
-| `window seat on a plane` → 2a | 261 | 0 | 0 | 0 | 0 | 0.0% |
-| `lullaby` → brahms’ lullaby | 244 | 1 | 0 | 0 | 0 | 0.4% |
-| `rooftop at sunrise` → sultan cave suites, göreme | 225 | 0 | 0 | 0 | 0 | 0.0% |
-| `handwritten recipe` → grandma’s chocolate chip cookies | 167 | 3 | 0 | 0 | 0 | 1.8% |
+| `(unmatched)` | 303 | 2 | 0 | 0 | 0 | 0.7% |
+| `handwritten recipe` → grandma’s chocolate chip cookies | 286 | 6 | 0 | 0 | 0 | 2.1% |
+| `lullaby` → brahms’ lullaby | 253 | 1 | 0 | 0 | 0 | 0.4% |
+| `rooftop at sunrise` → sultan cave suites, göreme | 253 | 0 | 0 | 0 | 0 | 0.0% |
+| `ski lodge` → stein eriksen lodge deer valley | 123 | 2 | 0 | 0 | 0 | 1.6% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `handwritten recipe` → grandma’s chocolate chip cookies | 1.8% | 167 |
-| `lullaby` → brahms’ lullaby | 0.4% | 244 |
-| `campfire song` → take me home, country roads | 0.0% | 293 |
-| `window seat on a plane` → 2a | 0.0% | 261 |
-| `rooftop at sunrise` → sultan cave suites, göreme | 0.0% | 225 |
+| `handwritten recipe` → grandma’s chocolate chip cookies | 2.1% | 286 |
+| `ski lodge` → stein eriksen lodge deer valley | 1.6% | 123 |
+| `(unmatched)` | 0.7% | 303 |
+| `lullaby` → brahms’ lullaby | 0.4% | 253 |
+| `rooftop at sunrise` → sultan cave suites, göreme | 0.0% | 253 |
 
 ### last 7d (59 post(s))
 
@@ -39,9 +39,9 @@ Latest snapshot per post. `–` = not available from any source (never a silent 
 | --- | --- | --- |
 | `sound of a train at night` → a distant whistle | 2.3% | 262 |
 | `sound of a train at night` → a distant whistle | 2.3% | 266 |
+| `handwritten recipe` → grandma’s chocolate chip cookies | 2.1% | 286 |
 | `quiet street at dawn` → first birdsong | 1.8% | 274 |
 | `quiet street at dawn` → first birdsong | 1.8% | 274 |
-| `handwritten recipe` → grandma’s chocolate chip cookies | 1.8% | 167 |
 
 ## instagram
 
