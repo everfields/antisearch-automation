@@ -1,31 +1,31 @@
-# Social metrics — 2026-12-16 19:31 UTC
+# Social metrics — 2026-12-17 01:49 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
 ## tiktok
 
 - followers: **11** (24h +0, 7d +1)
-- account likes: 362, posts: 370
+- account likes: 363, posts: 372
 
 ### last 24h (5 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `long walk alone` → camino de santiago | 280 | 1 | 0 | 0 | 0 | 0.4% |
-| `last train home` → pat metheny group | 261 | 0 | 0 | 0 | 0 | 0.0% |
-| `first day of spring` → march 20 | 261 | 3 | 0 | 0 | 0 | 1.1% |
-| `window seat on a plane` → 2a | 245 | 0 | 0 | 0 | 0 | 0.0% |
-| `campfire song` → take me home, country roads | 101 | 0 | 0 | 0 | 0 | 0.0% |
+| `long walk alone` → camino de santiago | 286 | 1 | 0 | 0 | 0 | 0.3% |
+| `campfire song` → take me home, country roads | 285 | 0 | 0 | 0 | 0 | 0.0% |
+| `window seat on a plane` → 2a | 254 | 0 | 0 | 0 | 0 | 0.0% |
+| `rooftop at sunrise` → sultan cave suites, göreme | 85 | 0 | 0 | 0 | 0 | 0.0% |
+| `lullaby` → brahms’ lullaby | 14 | 1 | 0 | 0 | 0 | 7.1% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `first day of spring` → march 20 | 1.1% | 261 |
-| `long walk alone` → camino de santiago | 0.4% | 280 |
-| `last train home` → pat metheny group | 0.0% | 261 |
-| `campfire song` → take me home, country roads | 0.0% | 101 |
-| `window seat on a plane` → 2a | 0.0% | 245 |
+| `lullaby` → brahms’ lullaby | 7.1% | 14 |
+| `long walk alone` → camino de santiago | 0.3% | 286 |
+| `campfire song` → take me home, country roads | 0.0% | 285 |
+| `window seat on a plane` → 2a | 0.0% | 254 |
+| `rooftop at sunrise` → sultan cave suites, göreme | 0.0% | 85 |
 
-### last 7d (55 post(s))
+### last 7d (53 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -37,11 +37,11 @@ Latest snapshot per post. `–` = not available from any source (never a silent 
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
+| `lullaby` → brahms’ lullaby | 7.1% | 14 |
 | `sound of a train at night` → a distant whistle | 2.3% | 262 |
 | `sound of a train at night` → a distant whistle | 2.3% | 263 |
 | `quiet street at dawn` → first birdsong | 1.8% | 274 |
 | `quiet street at dawn` → first birdsong | 1.8% | 274 |
-| `rainy sunday` → a good book and a cup of tea | 1.8% | 284 |
 
 ## instagram
 
