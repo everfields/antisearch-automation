@@ -309,7 +309,8 @@
       "ski lodge \u2192 stein eriksen lodge deer valley",
       "beach bonfire \u2192 dockweiler state beach",
       "apple orchard \u2192 beak & skiff apple orchards",
-      "road through the mountains \u2192 going-to-the-sun road"
+      "road through the mountains \u2192 going-to-the-sun road",
+      "street food at midnight \u2192 tacos al pastor"
     ],
     "x": [
       "ai model\nclaude opus 5.5",
@@ -770,7 +771,8 @@
       "p-ski-lodge-8b50a537",
       "p-beach-bonfire-c85305c5",
       "p-apple-orchard-ac6d2129",
-      "p-road-through-the-mountains-77944738"
+      "p-road-through-the-mountains-77944738",
+      "p-street-food-at-midnight-09c14a71"
     ],
     "x": [
       "p-a-feeling-725bad0d",
