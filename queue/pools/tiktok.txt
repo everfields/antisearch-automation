@@ -1,3 +1,5 @@
+# RETIRED 2026-12-18 (Carlos): no new brand posts. This product/brand vertical is never drawn
+# on TikTok any more (publisher/pools.py). Kept for the record only; published posts stay up.
 # TikTok EN = bare US consumer product categories (no brand names in inputs).
 # Deferred 2026-12-02: the concept pool and unowned words fill first; a tagged brand
 # is at most one every 48 hours. These product rows wait for that open slot, or for

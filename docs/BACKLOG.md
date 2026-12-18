@@ -120,3 +120,13 @@ accounts, before anything is published.
 ### TikTok interaction lane (founder, 2026-09-26) — LATER, after video cadence is stable
 
 Insight: on TikTok direct posts underperform; interaction wins. Instead of (or besides) plain posts, go to the winner's own account: e.g. verdict 'dry shampoo' -> find the winning brand's post about that product and comment with our verdict video (video reply), or publish our video and link it from a comment on their post. Fully programmed flow: 1) take the winning verdict, 2) find and VERIFY the winner's official TikTok account, 3) decide per case: video-comment on their post, tag them from our post, or hashtag only, 4) execute via official APIs only (anti-ban rules apply). Also: recover the old screenshots of how we did it manually and store them as reference. Constitution check: verdict-only, no chat, no engagement bait text; overlaps with the existing winner-tag lane (@k18hair) — fold together. Status: backlog, not started.
+
+## TikTok: no new brand posts (Carlos, 2026-12-18)
+
+- No new brand posts on TikTok, zero. This replaces "brands residual, about one a week" (168h gap, 2026-12-09).
+- Brand posts already published stay up: never delete, never re-run.
+- TikTok draws only conceptual inputs (`queue/pools/tiktok_concept.txt`) and unowned words. The product/brand
+  verticals (`queue/pools/tiktok.txt`, `tiktok_es.txt`) are retired and never drawn.
+- Any TikTok post that would carry a brand @handle is skipped (`skipped_brand_gap`); a recognized brand verdict
+  without a handle is still skipped (`skipped_brand_untagged`). The celebrity lane is unchanged.
+- Focus: generic, conceptual, everyday/costumbrista and idea-driven universal English inputs with surprising verdicts.

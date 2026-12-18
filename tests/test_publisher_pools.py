@@ -74,8 +74,7 @@ def test_posted_inputs_drop_out_and_dry_pools_fall_back(pools, state):
     for c in ("love", "silence", "rain"):
         freeze(store, c)
     jobs = pool_jobs("tiktok", pools, log, store, set(), 5)
-    assert [j.category for j in jobs] == ["sunscreen", "mascara"]
-    assert runway("tiktok", pools, store) == (2, 0)
+    assert jobs == []  # Carlos, 2026-12-18: the product vertical is retired on TikTok; no fallback to it
 
 
 # --- rotating slot and verdicts frozen ahead of time (X, CoS 2026-09-27) ---------------
@@ -170,11 +169,11 @@ def test_clustered_instagram_puts_peers_side_by_side_and_unowned_words_in_whole_
                    "hotel in tokyo", "hotel in paris", "hotel in bali", "museum in paris", "museum in rome"]
     (d / "tiktok.txt").write_text("sunscreen\nmascara\n", encoding="utf-8")
     tiktok = [j.category for j in pool_jobs("tiktok", d, log, store, set(), 3, env=on)]
-    assert tiktok == ["a smell", "sunscreen", "a color"]  # one unowned in four, then at most one product row
+    assert tiktok == ["a smell", "a color", "a number"]  # Carlos, 2026-12-18: TikTok never draws product rows
 
 
-def test_tiktok_prefers_concept_and_one_vertical_when_brand_gap_is_open(tmp_path):
-    """Founder, 2026-12-02: conceptual rows fill TikTok; at most one product row while the brand cap (72h) is open."""
+def test_tiktok_draws_concepts_and_unowned_never_the_product_vertical(tmp_path):
+    """Carlos, 2026-12-18: no new brand posts; TikTok draws conceptual rows and unowned words only."""
     d = tmp_path / "pools"
     d.mkdir()
     (d / "unowned.txt").write_text("silence\n", encoding="utf-8")
@@ -183,12 +182,11 @@ def test_tiktok_prefers_concept_and_one_vertical_when_brand_gap_is_open(tmp_path
     log, store = PostLog(tmp_path / "posts.csv"), VerdictStore(tmp_path / "verdicts.csv")
     jobs = [j for j in pool_jobs("tiktok", d, log, store, set(), 5, env={})
             if "celeb" not in j.notes and "debate" not in j.notes]
-    # unowned opens the wall, then concepts, then at most one product vertical
+    # unowned opens the wall, then concepts, then leftover unowned words; never a product row
     kinds = [j.notes.split(":")[1] for j in jobs]
     cats = [j.category for j in jobs]
-    assert cats[:4] == ["silence", "invention", "idea", "century"]
-    assert kinds[:4] == ["unowned", "concept", "concept", "concept"]
-    assert kinds.count("vertical") == 1 and cats[4] == "sunscreen"
+    assert cats == ["silence", "invention", "idea", "century"]
+    assert kinds == ["unowned", "concept", "concept", "concept"]
 
     log.append(PostRow("p-prior", "tiktok", "published", at="2026-12-02T19:18:00+00:00",
                        category="protein powder", caption="protein powder → @optimumnutrition_us"))
@@ -196,3 +194,15 @@ def test_tiktok_prefers_concept_and_one_vertical_when_brand_gap_is_open(tmp_path
              if "celeb" not in j.notes and "debate" not in j.notes]
     assert "vertical" not in [j.notes.split(":")[1] for j in later]
     assert [j.category for j in later] == ["invention", "idea", "century", "silence"]
+
+
+def test_tiktok_spanish_never_draws_the_product_vertical(tmp_path):
+    d = tmp_path / "pools"
+    d.mkdir()
+    (d / "tiktok.txt").write_text("", encoding="utf-8")
+    (d / "tiktok_es.txt").write_text("crema de manos\nchampu seco\n", encoding="utf-8")
+    (d / "tiktok_es_concept.txt").write_text("olor a lluvia\n", encoding="utf-8")
+    log, store = PostLog(tmp_path / "posts.csv"), VerdictStore(tmp_path / "verdicts.csv")
+    jobs = pool_jobs("tiktok", d, log, store, set(), 5, env={"PUBLISHER_TIKTOK_ES_EVERY": "3"})
+    es = [j.category for j in jobs if j.notes.endswith("lang:es")]
+    assert es == ["olor a lluvia"]
