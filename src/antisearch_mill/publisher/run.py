@@ -457,8 +457,8 @@ def run_posts(
                                        detail=f"verdict {clip.verdict!r} looks like a brand ({why}) with no "
                                               "allowlisted TikTok handle; add it to queue/tags/allowlist.json"))
                     continue
-            if handle:
-                # Founder, 2026-12-02: at most one tagged brand every 48 hours. Skip and retry later;
+            if handle and not is_celeb(job.notes):
+                # Carlos, 2026-12-18: no new brand posts at all (published ones stay up). Skip and retry later;
                 # the input is not consumed, and the next non-brand job can fill this slot.
                 why = brand_tag_blocked(log.rows(), when, env)
                 if why:

@@ -111,23 +111,24 @@ def _live(tmp_path, jobs, env, now, verdicts, allow=ALLOW):
 
 def test_live_tiktok_and_instagram_captions_are_only_the_handle_and_x_is_never_tagged(tmp_path):
     now = datetime(2026, 9, 28, 13, 10, tzinfo=ET)  # tiktok 13:07; instagram 12:07 still open; x pinned below
+    # Carlos, 2026-12-18: no new brand posts on TikTok, so the TikTok brand verdict is skipped there.
     jobs = [Job("p-dry-shampoo", "dry shampoo", ("tiktok",), notes="pool:vertical"),
             Job("p-hair-mask", "hair mask", ("instagram",), notes="pool:vertical"),
             Job("p-hair-oil", "hair oil", ("x",), notes="pool:vertical")]
     verdicts = {"p-dry-shampoo": "k18 airwash dry shampoo", "p-hair-mask": "k18", "p-hair-oil": "k18"}
     env = {**BUFFER_ENV, **ON, "PUBLISHER_SLOTS_X": "13:07", "PUBLISHER_X_FORMAT": "text"}
     out, creates, log = _live(tmp_path, jobs, env, now, verdicts)
-    assert [o.status for o in out] == ["published", "published", "published"]
+    assert [o.status for o in out] == ["skipped_brand_gap", "published", "published"]
     by_channel = {c["channelId"]: c for c in creates}
-    assert by_channel["ch-tt"]["text"] == "dry shampoo → @k18hair"
+    assert "ch-tt" not in by_channel
     # Buffer has no reel user tags: the mention rides the hashtag caption, last
     assert by_channel["ch-ig"]["text"] == "#hairmask #k18 @k18hair"
-    for c in (by_channel["ch-tt"], by_channel["ch-ig"]):
+    for c in (by_channel["ch-ig"],):
         assert "userTags" not in json.dumps(c) and "collaborator" not in json.dumps(c).lower()
-    assert "#" not in by_channel["ch-tt"]["text"]  # hashtags are Instagram only
+    assert all("#" not in c["text"] for c in creates if c.get("channelId") == "ch-tt")  # hashtags are Instagram only
     assert by_channel["ch-x"]["text"] == "hair oil\nk18" and by_channel["ch-x"]["assets"] == []
     tags = TagLog(log.path.parent / "tags.csv").rows()
-    assert [(r["network"], r["handle"]) for r in tags] == [("tiktok", "@k18hair"), ("instagram", "@k18hair")]
+    assert [(r["network"], r["handle"]) for r in tags] == [("instagram", "@k18hair")]
 
 
 def test_tags_off_means_empty_captions(tmp_path):
@@ -143,14 +144,14 @@ def test_a_tag_can_repeat_after_seven_days_despite_the_caption_dedupe(tmp_path):
     first = datetime(2026, 9, 28, 13, 10, tzinfo=ET)
     out, creates, _log = _live(tmp_path, [Job("p-a", "dry shampoo", ("tiktok",), notes="pool:vertical")],
                                env, first, {"p-a": "k18"})
-    assert creates[0]["text"] == "dry shampoo → @k18hair"  # always A (2026-10-29)
+    assert out[0].status == "skipped_brand_gap" and creates == []  # Carlos, 2026-12-18: no new brand posts
     soon, creates, _ = _live(tmp_path, [Job("p-b", "hair serum", ("tiktok",), notes="pool:vertical")],
                              env, first + timedelta(days=3), {"p-b": "k18"})
-    # Carlos, 2026-12-09: tagged brands at most one a week (168h), so 3 days later the tag waits.
+    # Carlos, 2026-12-18: no new tagged brand posts on TikTok, ever.
     assert soon[0].status == "skipped_brand_gap" and creates == []
     later, creates, _ = _live(tmp_path, [Job("p-c", "hair gel", ("tiktok",), notes="pool:vertical")],
                               env, first + timedelta(days=8), {"p-c": "k18"})
-    assert later[0].status == "published" and creates[0]["text"] == "hair gel → @k18hair"  # always A
+    assert later[0].status == "skipped_brand_gap" and creates == []
 
 
 def test_x_text_keeps_accents_and_refuses_emoji_links_and_mentions():

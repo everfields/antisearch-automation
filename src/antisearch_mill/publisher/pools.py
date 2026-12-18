@@ -14,10 +14,10 @@ Rules:
   `no`) is posted as frozen: that is its one honest run, not a second ask.
 - rhythm per network: the first post ever is an unowned word, then one in every
   UNOWNED_EVERY posts; if one pool is dry the other fills the slot.
-- TikTok prefers the conceptual pools (`tiktok_concept.txt`, `tiktok_es_concept.txt`)
-  over the practical vertical. A product/brand vertical row is drawn only when the
-  48-hour tagged-brand cap is open (and at most one per fill); after the concept
-  pool is dry, leftover unowned words fill before more product rows (founder, 2026-12-02).
+- TikTok draws conceptual inputs (`tiktok_concept.txt`, `tiktok_es_concept.txt`) and
+  unowned words only. The product/brand vertical (`tiktok.txt`, `tiktok_es.txt`) is never
+  drawn on TikTok: no new brand posts (Carlos, 2026-12-18; brands were residual, about one
+  a week, from 2026-12-09). Other networks keep their own vertical pools.
 - TikTok Spanish (queue/pools/tiktok_es.txt) is chosen by slot, not by count: Spanish
   candidates are listed after the English ones and only go out on a Spanish slot
   (guard.slot_language). Spanish is off by default since 2026-12-09 (Carlos: TikTok in
@@ -28,13 +28,11 @@ Rules:
 from __future__ import annotations
 
 import re
-from datetime import datetime, timezone
 from pathlib import Path
 from typing import Mapping
 
 from ..ledger import Job
 from ..oracle import normalize_category
-from .brand_guard import brand_tag_blocked
 from .guard import DONE, HOLD_FOR_TAG, PostLog
 from .verdicts import VerdictStore
 
@@ -202,31 +200,23 @@ def pool_jobs(network: str, pools_dir: Path, log: PostLog, store: VerdictStore, 
     unowned = [c for c in shared if usable(c[0])]
     second_kind = ROTATE if rotation_lines else UNOWNED
     posted = log.lifetime(network)
-    brand_open = (network == "tiktok" and brand_tag_blocked(log.rows(), datetime.now(timezone.utc), env or {}) is None)
-    queued_vertical = 0
     jobs: list[Job] = []
     for k in range(count):
         n = posted + k
         vertical = vertical_en
         unowned_turn = (n // GRID_ROW) % UNOWNED_EVERY == 0 if cluster else n % UNOWNED_EVERY == 0
         if network == "tiktok":
-            # Prefer conceptual inputs. One product/brand vertical only when the 48h cap is open.
+            # Conceptual inputs and unowned words only; never the product/brand vertical
+            # (Carlos, 2026-12-18: no new brand posts). When both are dry the slot stays empty.
             if unowned_turn and unowned:
                 category, caption = unowned.pop(0)
                 kind = second_kind
             elif concept_en:
                 category, caption = concept_en.pop(0)
                 kind = "concept"
-            elif brand_open and vertical and queued_vertical == 0:
-                category, caption = vertical.pop(0)
-                kind = "vertical"
-                queued_vertical += 1
             elif unowned:
                 category, caption = unowned.pop(0)
                 kind = second_kind
-            elif vertical:
-                category, caption = vertical.pop(0)
-                kind = "vertical"
             else:
                 break
         else:
@@ -241,18 +231,14 @@ def pool_jobs(network: str, pools_dir: Path, log: PostLog, store: VerdictStore, 
                         notes=f"{POOL_NOTE}:{kind}"))
     # Spanish candidates follow the English ones; the runner puts them first on a Spanish
     # slot (Spain-awake hours) and drops them on every other slot (run.order_by_slot_language).
-    # TikTok prefers the ES concept pool, then the practical ES vertical.
+    # TikTok takes the ES concept pool only; the practical ES vertical is a product pool
+    # and is never drawn (Carlos, 2026-12-18: no new brand posts).
     es_jobs: list[Job] = []
     if network == "tiktok":
         for category, caption in concept_es[:count]:
             claimed.add(category)
             es_jobs.append(Job(id=pool_id(category, lang="es"), category=category, platforms=(network,),
                                caption=caption, notes=f"{POOL_NOTE}:concept;lang:es"))
-        room = max(0, count - len(es_jobs))
-        for category, caption in vertical_es[:room]:
-            claimed.add(category)
-            es_jobs.append(Job(id=pool_id(category, lang="es"), category=category, platforms=(network,),
-                               caption=caption, notes=f"{POOL_NOTE}:vertical;lang:es"))
         jobs.extend(es_jobs)
     else:
         for category, caption in vertical_es[:count]:

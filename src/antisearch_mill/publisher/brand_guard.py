@@ -12,11 +12,11 @@ waits until a verified official handle is added. Unknown verdicts that name no
 recognized brand post untagged; they are not skipped on product-noun or model-token
 shape alone.
 
-A tagged brand post is at most one every 72 hours (founder, 2026-12-02 48h; 2026-12-03 72h): if the
-verdict would be tagged and a TikTok post with `→ @handle` went out (or is
-scheduled) within that window, the input is skipped (`skipped_brand_gap`) and
-retried after the window, so a conceptual or generic input can fill the slot.
-`PUBLISHER_TIKTOK_BRAND_GAP_HOURS` overrides the window; 0 turns the cap off.
+No new brand posts (Carlos, 2026-12-18; replaces "brands residual, about one a week" of
+2026-12-09 and the 48h/72h caps before it): a TikTok post that would carry a brand @handle is
+always skipped (`skipped_brand_gap`), never posted, so a conceptual or generic input fills the
+slot. Already published brand posts stay up. `PUBLISHER_TIKTOK_BRAND_GAP_HOURS` no longer
+reopens brand posts.
 
 Applies only while TikTok tagging is on (`PUBLISHER_TAG_NETWORKS` includes tiktok);
 `PUBLISHER_TIKTOK_BRAND_GUARD=off` is the breaker.
@@ -126,20 +126,5 @@ def last_tiktok_brand_tag_at(rows: list[Mapping[str, str]]) -> datetime | None:
 
 def brand_tag_blocked(rows: list[Mapping[str, str]], now: datetime,
                       env: Mapping[str, str] | None = None) -> str | None:
-    """Why a new tagged-brand TikTok post must wait, or None if the cap is open."""
-    hours = brand_gap_hours(env)
-    if hours <= 0:
-        return None
-    last = last_tiktok_brand_tag_at(rows)
-    if last is None:
-        return None
-    if last.tzinfo is None:
-        last = last.replace(tzinfo=now.tzinfo or timezone.utc)
-    if now.tzinfo is None:
-        now = now.replace(tzinfo=last.tzinfo or timezone.utc)
-    if now - last < timedelta(hours=hours):
-        until = last + timedelta(hours=hours)
-        return (f"a tagged brand went out at {last.isoformat(timespec='minutes')}; "
-                f"next after {until.isoformat(timespec='minutes')}")
-    return None
-
+    """Why a new tagged-brand TikTok post must not go out (Carlos, 2026-12-18: always)."""
+    return "no new brand posts on TikTok (Carlos, 2026-12-18); published brand posts stay up"

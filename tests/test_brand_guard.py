@@ -122,15 +122,15 @@ def test_caption_arrow_handle_is_a_brand_tag():
     assert not is_tiktok_brand_caption("friendship → trust")
 
 
-def test_brand_tag_blocked_is_open_after_168h():
-    """Carlos, 2026-12-09: brands residual, about one a week (168h; was 72h from 2026-12-03)."""
-    now = datetime(2026, 12, 9, 20, 30, tzinfo=ET)
+def test_brand_tag_blocked_is_always_closed():
+    """Carlos, 2026-12-18: no new brand posts at all (was one a week, 168h, from 2026-12-09)."""
+    now = datetime(2026, 12, 18, 20, 30, tzinfo=ET)
     rows = [{"network": "tiktok", "status": "published", "at": "2026-12-02T19:18:00+01:00",
              "caption": "protein powder → @optimumnutrition_us"}]
-    assert brand_tag_blocked(rows, now) is None
-    assert brand_tag_blocked(rows, datetime(2026, 12, 2, 20, 30, tzinfo=ET))
-    assert brand_tag_blocked(rows, datetime(2026, 12, 5, 20, 30, tzinfo=ET))
-    assert brand_tag_blocked(rows, datetime(2026, 12, 9, 12, 0, tzinfo=ET))
+    assert brand_tag_blocked(rows, now)
+    assert brand_tag_blocked([], now)  # even with no brand post ever
+    assert brand_tag_blocked(rows, now, {"PUBLISHER_TIKTOK_BRAND_GAP_HOURS": "0"})  # the old override cannot reopen
+    assert brand_tag_blocked(rows, datetime(2027, 6, 1, 12, 0, tzinfo=ET))
 
 
 def test_live_run_skips_tagged_brand_within_168h_and_posts_the_next_input(tmp_path):
@@ -150,7 +150,7 @@ def test_live_run_skips_tagged_brand_within_168h_and_posts_the_next_input(tmp_pa
     assert [c["text"] for c in creates] == ["invention → the wheel"]
 
 
-def test_live_run_tags_a_brand_once_the_168h_gap_is_open(tmp_path):
+def test_live_run_never_tags_a_brand_even_long_after_the_last_one(tmp_path):
     now = datetime(2026, 9, 30, 13, 10, tzinfo=ET)
     (tmp_path / "state").mkdir()
     from antisearch_mill.publisher.guard import PostLog
@@ -158,10 +158,11 @@ def test_live_run_tags_a_brand_once_the_168h_gap_is_open(tmp_path):
         "p-prior", "tiktok", "published", at=(now - timedelta(hours=169)).isoformat(timespec="seconds"),
         category="dry shampoo", caption="dry shampoo → @k18hair",
     ))
-    jobs = [Job("p-mask", "hair mask", ("tiktok",), notes="pool:vertical")]
-    out, creates, _log = _live(tmp_path, jobs, {**BUFFER_ENV, **ON}, now, {"p-mask": "k18"})
-    assert out[0].status == "published"
-    assert creates[0]["text"] == "hair mask → @k18hair"
+    jobs = [Job("p-mask", "hair mask", ("tiktok",), notes="pool:vertical"),
+            Job("p-century", "century", ("tiktok",), notes="pool:concept")]
+    out, creates, _log = _live(tmp_path, jobs, {**BUFFER_ENV, **ON}, now, {"p-mask": "k18", "p-century": "the 1990s"})
+    assert [(o.job_id, o.status) for o in out] == [("p-mask", "skipped_brand_gap"), ("p-century", "published")]
+    assert [c["text"] for c in creates] == ["century → the 1990s"]
 
 
 def test_2026_12_untagged_brand_leaks_are_now_flagged():
