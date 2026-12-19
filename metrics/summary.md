@@ -1,4 +1,4 @@
-# Social metrics — 2026-12-19 00:43 UTC
+# Social metrics — 2026-12-19 09:27 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
@@ -7,31 +7,29 @@ Latest snapshot per post. `–` = not available from any source (never a silent 
 - followers: **11** (24h +0, 7d +1)
 - account likes: 391, posts: 380
 
-### last 24h (2 post(s))
+### last 24h (1 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `cup of tea on a cold day` → masala chai | 345 | 8 | 0 | 0 | 1 | 2.6% |
-| `street food at midnight` → tacos al pastor | 310 | 1 | 0 | 0 | 0 | 0.3% |
+| `cup of tea on a cold day` → masala chai | 362 | 8 | 0 | 0 | 1 | 2.5% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `cup of tea on a cold day` → masala chai | 2.6% | 345 |
-| `street food at midnight` → tacos al pastor | 0.3% | 310 |
+| `cup of tea on a cold day` → masala chai | 2.5% | 362 |
 
-### last 7d (54 post(s))
+### last 7d (53 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `road through the mountains` → going-to-the-sun road | 369 | 4 | 0 | 0 | 0 | 1.1% |
-| `cup of tea on a cold day` → masala chai | 345 | 8 | 0 | 0 | 1 | 2.6% |
+| `road through the mountains` → going-to-the-sun road | 370 | 4 | 0 | 0 | 0 | 1.1% |
+| `cup of tea on a cold day` → masala chai | 362 | 8 | 0 | 0 | 1 | 2.5% |
 | `(unmatched)` | 312 | 2 | 0 | 0 | 0 | 0.6% |
-| `street food at midnight` → tacos al pastor | 310 | 1 | 0 | 0 | 0 | 0.3% |
-| `handwritten recipe` → grandma’s chocolate chip cookies | 301 | 6 | 0 | 0 | 0 | 2.0% |
+| `street food at midnight` → tacos al pastor | 311 | 1 | 0 | 0 | – | 0.3% |
+| `old photograph` → migrant mother, dorothea lange (1936) | 303 | 0 | 0 | 0 | – | 0.0% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `cup of tea on a cold day` → masala chai | 2.6% | 345 |
+| `cup of tea on a cold day` → masala chai | 2.5% | 362 |
 | `handwritten recipe` → grandma’s chocolate chip cookies | 2.0% | 301 |
 | `quiet street at dawn` → first birdsong | 1.8% | 274 |
 | `quiet street at dawn` → first birdsong | 1.8% | 275 |
