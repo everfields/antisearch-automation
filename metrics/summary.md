@@ -1,23 +1,25 @@
-# Social metrics — 2026-12-19 17:12 UTC
+# Social metrics — 2026-12-19 21:30 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
 ## tiktok
 
 - followers: **11** (24h +0, 7d +0)
-- account likes: 391, posts: 381
+- account likes: 393, posts: 382
 
-### last 24h (1 post(s))
+### last 24h (2 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `first sip of coffee` → sunrise on a quiet porch | 93 | – | – | – | – | 0.0% |
+| `first sip of coffee` → sunrise on a quiet porch | 299 | 1 | 0 | 0 | 0 | 0.3% |
+| `folding warm laundry` → fresh towels | 157 | 1 | 0 | 0 | 0 | 0.6% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `first sip of coffee` → sunrise on a quiet porch | 0.0% | 93 |
+| `folding warm laundry` → fresh towels | 0.6% | 157 |
+| `first sip of coffee` → sunrise on a quiet porch | 0.3% | 299 |
 
-### last 7d (51 post(s))
+### last 7d (50 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
