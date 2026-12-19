@@ -15,7 +15,8 @@ like a brand: `<input> → @handle` (the handle replaces the verdict, 2026-10-29
 - The publisher asks the oracle again at post time (one honest run, then frozen). If that verdict
   has no allowlisted TikTok handle, the celebrity input is skipped (`skipped_celeb_untagged`),
   never posted untagged; the brand guard still covers brand-looking verdicts.
-- `PUBLISHER_TT_CELEB=off` stops the lane.
+- PAUSED 2026-12-19 (Carlos, until further notice): the lane is off by default.
+  `PUBLISHER_TT_CELEB=on` would bring it back; published posts stay up.
 """
 
 from __future__ import annotations
@@ -38,7 +39,8 @@ FORCED_TURNS: dict[date, tuple[int, ...]] = {date(2026, 10, 28): (3, 4)}
 
 
 def enabled(env: Mapping[str, str]) -> bool:
-    return (env.get("PUBLISHER_TT_CELEB") or "on").strip().lower() not in ("off", "0", "false", "no")
+    # Carlos, 2026-12-19: celebrity lane paused until further notice (off unless explicitly on).
+    return (env.get("PUBLISHER_TT_CELEB") or "off").strip().lower() in ("on", "1", "true", "yes")
 
 
 def start(env: Mapping[str, str]) -> date:

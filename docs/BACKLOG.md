@@ -130,3 +130,10 @@ Insight: on TikTok direct posts underperform; interaction wins. Instead of (or b
 - Any TikTok post that would carry a brand @handle is skipped (`skipped_brand_gap`); a recognized brand verdict
   without a handle is still skipped (`skipped_brand_untagged`). The celebrity lane is unchanged.
 - Focus: generic, conceptual, everyday/costumbrista and idea-driven universal English inputs with surprising verdicts.
+
+## TikTok: celebrity lane paused (Carlos, 2026-12-19)
+
+- The celebrity lane (`publisher/celeb.py`, `queue/pools/tiktok_celeb.txt`, `tiktok_es_celeb.txt`) is cut until
+  further notice: `PUBLISHER_TT_CELEB` defaults to off and the pools no longer offer celebrity candidates.
+- Published celebrity posts stay up; pool rows are kept.
+- Bridge batch of 34 universal everyday/costumbrista inputs added to `tiktok_concept.txt` until Claude's next list (#82).

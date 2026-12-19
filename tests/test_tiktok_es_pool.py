@@ -45,7 +45,7 @@ def test_spanish_kill_switch(tmp_path):
     log = PostLog(tmp_path / "posts.csv")
     store = VerdictStore(tmp_path / "verdicts.csv")
     jobs = pool_jobs("tiktok", POOLS, log, store, set(), 2, env={"PUBLISHER_TIKTOK_ES_EVERY": "0"})
-    assert [job_language(j) for j in jobs] == ["en"] * 6  # 2 regular + 2 celebrity + 2 debate, no Spanish
+    assert [job_language(j) for j in jobs] == ["en"] * 4  # 2 regular + 2 debate (celebrity paused 2026-12-19), no Spanish
     assert not tiktok_es_enabled({"PUBLISHER_TIKTOK_ES_EVERY": "0"})
     assert not tiktok_es_enabled({})  # Carlos, 2026-12-09: TikTok in English only
     assert tiktok_es_enabled({"PUBLISHER_TIKTOK_ES_EVERY": "3"})

@@ -33,6 +33,7 @@ from typing import Mapping
 
 from ..ledger import Job
 from ..oracle import normalize_category
+from .celeb import enabled as celeb_enabled
 from .guard import DONE, HOLD_FOR_TAG, PostLog
 from .verdicts import VerdictStore
 
@@ -246,18 +247,19 @@ def pool_jobs(network: str, pools_dir: Path, log: PostLog, store: VerdictStore, 
             jobs.append(Job(id=pool_id(category, lang="es"), category=category, platforms=(network,),
                             caption=caption, notes=f"{POOL_NOTE}:vertical;lang:es"))
     if network == "tiktok":
-        # Celebrity lane: candidates ride at the end; run.order_celeb puts them first on the
-        # day's celebrity slot and drops them on every other slot (publisher/celeb.py).
-        for category, caption in [c for c in read_pool(celeb_en_file) if c[0] not in claimed and usable(c[0])][:count]:
-            claimed.add(category)
-            jobs.append(Job(id=pool_id(category), category=category, platforms=(network,), caption=caption,
-                            notes=f"{POOL_NOTE}:celeb"))
-        if spanish_on:
-            for category, caption in [c for c in read_pool(celeb_es_file)
-                                      if c[0] not in claimed and usable(c[0], lang="es")][:count]:
+        if celeb_enabled(env or {}):  # paused 2026-12-19 (Carlos)
+            # Celebrity lane: candidates ride at the end; run.order_celeb puts them first on the
+            # day's celebrity slot and drops them on every other slot (publisher/celeb.py).
+            for category, caption in [c for c in read_pool(celeb_en_file) if c[0] not in claimed and usable(c[0])][:count]:
                 claimed.add(category)
-                jobs.append(Job(id=pool_id(category, lang="es"), category=category, platforms=(network,),
-                                caption=caption, notes=f"{POOL_NOTE}:celeb;lang:es"))
+                jobs.append(Job(id=pool_id(category), category=category, platforms=(network,), caption=caption,
+                                notes=f"{POOL_NOTE}:celeb"))
+            if spanish_on:
+                for category, caption in [c for c in read_pool(celeb_es_file)
+                                          if c[0] not in claimed and usable(c[0], lang="es")][:count]:
+                    claimed.add(category)
+                    jobs.append(Job(id=pool_id(category, lang="es"), category=category, platforms=(network,),
+                                    caption=caption, notes=f"{POOL_NOTE}:celeb;lang:es"))
         # Debate lane: candidates ride at the end; run.order_debate puts them first on the
         # 16:07 English slot and drops them on every other slot (publisher/debate.py).
         for category, caption in [c for c in read_pool(pools_dir / f"{TIKTOK_DEBATE_POOL}.txt")
