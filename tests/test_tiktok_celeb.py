@@ -19,7 +19,8 @@ from test_tags import BUFFER_ENV, ON, _live
 POOLS = ROOT / "queue" / "pools"
 ALLOW = load_allowlist(ROOT / "queue" / "tags" / "allowlist.json")
 DAY = date(2026, 10, 26)
-DONE = {"PUBLISHER_TT_MIDTYPE": "off"}
+DONE = {"PUBLISHER_TT_MIDTYPE": "off", "PUBLISHER_TT_CELEB": "on"}
+CELEB = {"PUBLISHER_TT_CELEB": "on"}  # paused by default since 2026-12-19 (Carlos)
 CELEBS = ["beyoncé", "taylor swift", "bad bunny", "billie eilish", "olivia rodrigo", "britney spears", "madonna",
           "rihanna", "mrbeast", "kai cenat", "ishowspeed", "playboi carti", "rosalía", "bts", "coldplay", "tomorrowland"]
 SUPERLATIVE = re.compile(r"\b(best|top|greatest|most|mejor(es)?|más|mas|peor|worst|#1|number one)\b")
@@ -76,12 +77,12 @@ def test_brand_guard_treats_an_untaggable_celebrity_like_a_brand():
 
 def test_slot_rotation_waits_for_start_and_midtype():
     s = celeb.DEFAULT_START
-    assert celeb.celeb_slot(s - timedelta(days=1), {}) is None
-    assert [celeb.celeb_slot(s + timedelta(days=i), {}) for i in range(4)] == [1, 0, 3, 1]
+    assert celeb.celeb_slot(s - timedelta(days=1), CELEB) is None
+    assert [celeb.celeb_slot(s + timedelta(days=i), CELEB) for i in range(4)] == [1, 0, 3, 1]
     assert 2 not in celeb.CELEB_SLOT_CYCLE and 4 not in celeb.CELEB_SLOT_CYCLE  # trend slots untouched
-    assert not celeb.is_celeb_turn(s, 1, {}, [])  # midtype window not complete yet
+    assert not celeb.is_celeb_turn(s, 1, CELEB, [])  # midtype window not complete yet
     rows = [{"job_id": f"j{i}", "network": "tiktok", "creative_variant": "midtype", "status": "published"} for i in range(4)]
-    assert celeb.is_celeb_turn(s, 1, {}, rows) and not celeb.is_celeb_turn(s, 0, {}, rows)
+    assert celeb.is_celeb_turn(s, 1, CELEB, rows) and not celeb.is_celeb_turn(s, 0, CELEB, rows)
     assert celeb.is_celeb_turn(s, 1, DONE, []) and not celeb.is_celeb_turn(s, 1, {**DONE, "PUBLISHER_TT_CELEB": "off"}, [])
 
 
@@ -94,12 +95,12 @@ def test_order_celeb_first_on_its_slot_dropped_elsewhere():
 
 def test_pool_jobs_carry_celebrity_jobs_for_tiktok_only(tmp_path):
     log, store = PostLog(tmp_path / "posts.csv"), VerdictStore(tmp_path / "verdicts.csv")
-    jobs = pool_jobs("tiktok", POOLS, log, store, set(), 2, env={})
+    jobs = pool_jobs("tiktok", POOLS, log, store, set(), 2, env=CELEB)
     cj = [j for j in jobs if celeb.is_celeb(j.notes)]
     assert [j.notes for j in cj] == ["pool:celeb"] * 2  # no Spanish celebrity jobs by default (Carlos, 2026-12-09)
-    es_on = pool_jobs("tiktok", POOLS, log, store, set(), 2, env={"PUBLISHER_TIKTOK_ES_EVERY": "3"})
+    es_on = pool_jobs("tiktok", POOLS, log, store, set(), 2, env={**CELEB, "PUBLISHER_TIKTOK_ES_EVERY": "3"})
     assert [j.notes for j in es_on if celeb.is_celeb(j.notes)] == ["pool:celeb"] * 2 + ["pool:celeb;lang:es"] * 2
-    assert not any(celeb.is_celeb(j.notes) for j in pool_jobs("instagram", POOLS, log, store, set(), 3, env={}))
+    assert not any(celeb.is_celeb(j.notes) for j in pool_jobs("instagram", POOLS, log, store, set(), 3, env=CELEB))
 
 
 def test_live_celebrity_verdict_without_a_handle_is_skipped(tmp_path):
@@ -115,9 +116,20 @@ def test_live_celebrity_verdict_without_a_handle_is_skipped(tmp_path):
 def test_forced_turns_tonight_only():
     from datetime import date
     from antisearch_mill.publisher.celeb import is_celeb_turn
-    assert is_celeb_turn(date(2026, 10, 28), 3, {}, [])
-    assert is_celeb_turn(date(2026, 10, 28), 4, {}, [])
-    assert not is_celeb_turn(date(2026, 10, 28), 2, {}, [])
+    assert is_celeb_turn(date(2026, 10, 28), 3, CELEB, [])
+    assert is_celeb_turn(date(2026, 10, 28), 4, CELEB, [])
+    assert not is_celeb_turn(date(2026, 10, 28), 2, CELEB, [])
     assert not is_celeb_turn(date(2026, 10, 28), 3, {"PUBLISHER_TT_CELEB": "off"}, [])
-    assert not is_celeb_turn(date(2026, 10, 27), 3, {}, [])
-    assert not is_celeb_turn(date(2026, 10, 29), 3, {}, [])
+    assert not is_celeb_turn(date(2026, 10, 27), 3, CELEB, [])
+    assert not is_celeb_turn(date(2026, 10, 29), 3, CELEB, [])
+
+
+def test_lane_is_paused_by_default_since_2026_12_19(tmp_path):
+    """Carlos, 2026-12-19: celebrity lane cut until further notice."""
+    assert not celeb.enabled({}) and not celeb.enabled({"PUBLISHER_TT_CELEB": "off"})
+    assert celeb.enabled({"PUBLISHER_TT_CELEB": "on"})
+    assert not celeb.is_celeb_turn(date(2026, 10, 28), 3, {}, [])
+    log, store = PostLog(tmp_path / "posts.csv"), VerdictStore(tmp_path / "verdicts.csv")
+    assert not any(celeb.is_celeb(j.notes) for j in pool_jobs("tiktok", POOLS, log, store, set(), 5, env={}))
+    for pool in (TIKTOK_CELEB_POOL, TIKTOK_ES_CELEB_POOL):
+        assert (POOLS / f"{pool}.txt").read_text(encoding="utf-8").startswith("# PAUSED 2026-12-19")

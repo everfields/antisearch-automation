@@ -99,3 +99,39 @@ road through the mountains
 thrift store find
 street food at midnight
 cup of tea on a cold day
+# Bridge batch (COO, 2026-12-19; Carlos: zero brands, celebrity lane cut). Universal everyday/costumbrista
+# moments until Claude's next list (issue #82). Verdicts come from the live model at post time.
+first sip of coffee
+folding warm laundry
+waiting for the kettle
+hug at the airport
+borrowed sweater
+afternoon nap
+rain on the window
+kitchen at midnight
+the last slice
+letter from an old friend
+dinner with the whole family
+walking home after a long day
+smell of a new book
+a stranger's smile
+empty house after the guests leave
+bread straight from the oven
+fresh sheets
+first warm day of the year
+a key you no longer need
+the drawer everyone has
+voice message from mom
+leftovers the next day
+packing for a trip
+waking up before the alarm
+a song stuck in your head
+power outage at night
+doodles in a notebook
+walk to the bus stop
+sunday dinner
+a forgotten birthday card
+slow morning
+sharing an umbrella
+broken umbrella
+the sound of a typewriter

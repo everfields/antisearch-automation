@@ -1,3 +1,5 @@
+# PAUSED 2026-12-19 (Carlos): celebrity lane cut until further notice. Not drawn (publisher/celeb.py);
+# rows kept, published posts stay up.
 # TikTok celebrity lane, English (founder, 2026-10-26; publisher/celeb.py). Bare inputs whose real
 # oracle verdict (one call each, 2026-10-26, dry-run verdict after '#') was a mega account with a
 # verified official TikTok. The publisher asks again at post time; an untagged verdict is skipped.
