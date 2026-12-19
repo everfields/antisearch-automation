@@ -311,7 +311,8 @@
       "apple orchard \u2192 beak & skiff apple orchards",
       "road through the mountains \u2192 going-to-the-sun road",
       "street food at midnight \u2192 tacos al pastor",
-      "cup of tea on a cold day \u2192 masala chai"
+      "cup of tea on a cold day \u2192 masala chai",
+      "first sip of coffee \u2192 sunrise on a quiet porch"
     ],
     "x": [
       "ai model\nclaude opus 5.5",
@@ -774,7 +775,8 @@
       "p-apple-orchard-ac6d2129",
       "p-road-through-the-mountains-77944738",
       "p-street-food-at-midnight-09c14a71",
-      "p-cup-of-tea-on-a-cold-day-5c925670"
+      "p-cup-of-tea-on-a-cold-day-5c925670",
+      "p-first-sip-of-coffee-98938bd6"
     ],
     "x": [
       "p-a-feeling-725bad0d",
