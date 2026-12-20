@@ -1,37 +1,38 @@
-# Social metrics — 2026-12-20 12:40 UTC
+# Social metrics — 2026-12-20 19:25 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
 ## tiktok
 
 - followers: **11** (24h +0, 7d +0)
-- account likes: 402, posts: 385
+- account likes: 405, posts: 386
 
 ### last 24h (5 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `folding warm laundry` → fresh towels | 333 | 2 | 0 | 0 | 1 | 0.9% |
-| `first sip of coffee` → sunrise on a quiet porch | 319 | 1 | 0 | 0 | 0 | 0.3% |
-| `waiting for the kettle` → a little kitchen dance | 291 | 5 | 0 | 0 | 0 | 1.7% |
-| `hug at the airport` → reunion after years apart | 277 | 3 | 0 | 0 | 0 | 1.1% |
-| `borrowed sweater` → your crush’s oversized cashmere sweater | 0 | 0 | 0 | 0 | 0 | – |
+| `folding warm laundry` → fresh towels | 345 | 3 | 0 | 0 | 1 | 1.2% |
+| `waiting for the kettle` → a little kitchen dance | 301 | 5 | 0 | 0 | 0 | 1.7% |
+| `borrowed sweater` → your crush’s oversized cashmere sweater | 292 | 1 | 0 | 0 | 0 | 0.3% |
+| `hug at the airport` → reunion after years apart | 291 | 4 | 0 | 0 | 0 | 1.4% |
+| `🌧️☕` → a good book by the window | 273 | 0 | 0 | 0 | 0 | 0.0% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `waiting for the kettle` → a little kitchen dance | 1.7% | 291 |
-| `hug at the airport` → reunion after years apart | 1.1% | 277 |
-| `folding warm laundry` → fresh towels | 0.9% | 333 |
-| `first sip of coffee` → sunrise on a quiet porch | 0.3% | 319 |
+| `waiting for the kettle` → a little kitchen dance | 1.7% | 301 |
+| `hug at the airport` → reunion after years apart | 1.4% | 291 |
+| `folding warm laundry` → fresh towels | 1.2% | 345 |
+| `borrowed sweater` → your crush’s oversized cashmere sweater | 0.3% | 292 |
+| `🌧️☕` → a good book by the window | 0.0% | 273 |
 
-### last 7d (53 post(s))
+### last 7d (50 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
 | `cup of tea on a cold day` → masala chai | 375 | 8 | 0 | 0 | 1 | 2.4% |
 | `road through the mountains` → going-to-the-sun road | 371 | 4 | 0 | 0 | 0 | 1.1% |
-| `folding warm laundry` → fresh towels | 333 | 2 | 0 | 0 | 1 | 0.9% |
-| `first sip of coffee` → sunrise on a quiet porch | 319 | 1 | 0 | 0 | 0 | 0.3% |
+| `folding warm laundry` → fresh towels | 345 | 3 | 0 | 0 | 1 | 1.2% |
+| `first sip of coffee` → sunrise on a quiet porch | 323 | 1 | 0 | 0 | 0 | 0.3% |
 | `(unmatched)` | 312 | 2 | 0 | 0 | 0 | 0.6% |
 
 | top by engagement rate | eng. rate | views |
@@ -39,8 +40,8 @@ Latest snapshot per post. `–` = not available from any source (never a silent 
 | `cup of tea on a cold day` → masala chai | 2.4% | 375 |
 | `handwritten recipe` → grandma’s chocolate chip cookies | 2.0% | 301 |
 | `handwritten recipe` → grandma’s chocolate chip cookies | 2.0% | 301 |
-| `rainy sunday` → a good book and a cup of tea | 1.8% | 284 |
-| `rainy sunday` → a good book and a cup of tea | 1.8% | 285 |
+| `waiting for the kettle` → a little kitchen dance | 1.7% | 301 |
+| `hug at the airport` → reunion after years apart | 1.4% | 291 |
 
 ## instagram
 
