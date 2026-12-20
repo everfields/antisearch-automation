@@ -17,6 +17,8 @@ from pathlib import Path
 
 from PIL import ImageFont, features
 
+from .emoji import measure_text
+
 CANDIDATE_FILES = (
     "/usr/share/fonts/truetype/inter/Inter-Regular.ttf",
     "/usr/share/fonts/opentype/inter/Inter-Regular.otf",
@@ -72,7 +74,7 @@ class FontMetrics:
     ch: float  # advance of "0", the CSS `ch` unit
 
     def width(self, text: str) -> float:
-        return _font(self.path, self.size).getlength(text) if text else 0.0
+        return measure_text(text, _font(self.path, self.size), self.size) if text else 0.0
 
 
 @lru_cache(maxsize=32)

@@ -190,10 +190,15 @@ def input_problem(category: str, env: dict[str, str]) -> str | None:
         return "AI-category inputs are blocked until the oracle's self-bias fix ships (PUBLISHER_AI_INPUTS)"
     language = (env.get("PUBLISHER_LANGUAGE") or "en").strip().lower()
     if language == "en" and not ENGLISH_CHARS.match(category):
+        from ..emoji import graphemes, is_emoji_cluster
         from .pools import spanish_pool_inputs
-
         from .tiktok_trends import spanish_trend_input
 
+        # Language-universal conceptual emoji inputs (Carlos, 2026-12-20): emojis carry no language,
+        # so pure emoji or English ASCII + emoji pass PUBLISHER_LANGUAGE=en while non-English words still fail.
+        non_emoji = "".join(g for g in graphemes(category) if not is_emoji_cluster(g))
+        if non_emoji != category and (not non_emoji.strip() or ENGLISH_CHARS.match(non_emoji)):
+            return None
         if category in spanish_pool_inputs() or spanish_trend_input(category):
             return None
         return "inputs are English by default (PUBLISHER_LANGUAGE=en): plain ascii words only"

@@ -31,6 +31,7 @@ import re
 from pathlib import Path
 from typing import Mapping
 
+from ..emoji import slug_for_category
 from ..ledger import Job
 from ..oracle import normalize_category
 from .celeb import enabled as celeb_enabled
@@ -105,7 +106,7 @@ def read_rotation(path: Path) -> list[tuple[str, str]]:
 
 
 def pool_id(category: str, *, lang: str = "") -> str:
-    slug = re.sub(r"[^a-z0-9]+", "-", category).strip("-")[:60]
+    slug = slug_for_category(category, max_len=60)
     return f"{ES_JOB_PREFIX}{slug}" if lang == "es" else f"p-{slug}"
 
 

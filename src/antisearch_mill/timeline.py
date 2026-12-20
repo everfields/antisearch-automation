@@ -41,6 +41,8 @@ import random
 from collections.abc import Mapping
 from dataclasses import dataclass, replace
 
+from .emoji import graphemes
+
 logger = logging.getLogger(__name__)
 
 MIN_SECONDS = 5.0  # about 5s; the visible wait is the point of the clip
@@ -211,9 +213,10 @@ def _seed(category: str) -> int:
 
 def char_intervals(category: str, fps: int, budget_s: float) -> list[int]:
     """Per-character delay in frames (>=1), jittered, squeezed to fit budget_s."""
+    clusters = graphemes(category)
     rng = random.Random(_seed(category))
-    raw = [CHAR_BASE_S * (1 + rng.uniform(-CHAR_JITTER, CHAR_JITTER)) for _ in category]
-    if category:
+    raw = [CHAR_BASE_S * (1 + rng.uniform(-CHAR_JITTER, CHAR_JITTER)) for _ in clusters]
+    if clusters:
         # a beat before the first word lands, like a thumb finding the keyboard
         raw[0] *= 1.4
     total = sum(raw)
@@ -221,7 +224,7 @@ def char_intervals(category: str, fps: int, budget_s: float) -> list[int]:
     if total > cap:
         raw = [r * cap / total for r in raw]
     frames = [max(1, round(r * fps)) for r in raw]
-    budget_frames = max(len(category), int(budget_s * fps))
+    budget_frames = max(len(clusters), int(budget_s * fps))
     while sum(frames) > budget_frames and max(frames, default=1) > 1:
         i = frames.index(max(frames))
         frames[i] -= 1
@@ -257,18 +260,19 @@ def rhythm_intervals(category: str, fps: int, rhythm: str) -> list[int]:
         return char_intervals(category, fps, TYPING_CAP_S)
     if rhythm not in TYPING_RHYTHMS:
         raise ValueError(f"unknown typing rhythm {rhythm!r}; use human, steady, or legacy")
-    n = len(category)
+    clusters = graphemes(category)
+    n = len(clusters)
     rng = random.Random(_seed(category))
     if rhythm == "human":
         base = (70.0 + 550.0 / n) / 1000.0
-        raw = [base * (1 + rng.uniform(-0.25, 0.25)) for _ in category]
+        raw = [base * (1 + rng.uniform(-0.25, 0.25)) for _ in clusters]
         for i in range(1, n):
-            if category[i - 1] == " ":
+            if clusters[i - 1] == " ":
                 raw[i] *= 1.35  # the next word starts a beat later
         cap = HUMAN_TYPING_CAP_S
     else:
         base = (0.60 + 0.05 * n) / n
-        raw = [base * (1 + rng.uniform(-0.12, 0.12)) for _ in category]
+        raw = [base * (1 + rng.uniform(-0.12, 0.12)) for _ in clusters]
         cap = STEADY_TYPING_CAP_S
     raw[0] *= 1.3  # a thumb finding the first key
     total = sum(raw)
@@ -287,9 +291,10 @@ def rhythm_intervals(category: str, fps: int, rhythm: str) -> list[int]:
 
 def _human_char_frames(category: str, fps: int) -> list[int]:
     """Uncapped human keystrokes. The `app` hard cap trims these later if it must."""
+    clusters = graphemes(category)
     rng = random.Random(_seed(category))
-    raw = [CHAR_BASE_S * (1 + rng.uniform(-CHAR_JITTER, CHAR_JITTER)) for _ in category]
-    if category:
+    raw = [CHAR_BASE_S * (1 + rng.uniform(-CHAR_JITTER, CHAR_JITTER)) for _ in clusters]
+    if clusters:
         raw[0] *= 1.4
     return [max(1, round(r * fps)) for r in raw]
 
@@ -322,10 +327,11 @@ def _word_timeline(category: str, verdict: str, *, fps: int, pause_s: float) -> 
         appear.append(t)
     submit = appear[-1] + hold  # the completed word holds, then the pause begins
 
+    clusters = graphemes(category)
     states: list[State] = [State(0, appear[0], "typing", "", True)]
-    for k in range(1, len(category) + 1):
+    for k in range(1, len(clusters) + 1):
         until = appear[k] if k < len(appear) else submit
-        states.append(State(appear[k - 1], until, "typing", category[:k], True))
+        states.append(State(appear[k - 1], until, "typing", "".join(clusters[:k]), True))
     verdict_at = submit + pause
     # Pause lock: the completed input and the caret. No spinner, dots, or status word.
     states.append(State(submit, verdict_at, "loading", category, True))
@@ -422,10 +428,11 @@ def _app_states(
     pause_at = submit + slide_out
     verdict_at = pause_at + pause
 
+    clusters = graphemes(category)
     states: list[State] = [State(0, appear[0], "typing", "", True)]
-    for k in range(1, len(category) + 1):
+    for k in range(1, len(clusters) + 1):
         until = appear[k] if k < len(appear) else submit
-        states.append(State(appear[k - 1], until, "typing", category[:k], True))
+        states.append(State(appear[k - 1], until, "typing", "".join(clusters[:k]), True))
     # Enter: the word is gone. The keyboard and the line move during `dismiss`.
     # With the fixed wait the caret is also off here, so its first blink and the
     # first heartbeat land together on the first wait frame.
@@ -599,7 +606,7 @@ MIDTYPE_FRACTION = 0.30
 
 def midtype_chars(category: str, fraction: float = MIDTYPE_FRACTION) -> int:
     """Characters already in the field on frame 0: about `fraction`, at least 1, never all."""
-    n = len(category)
+    n = len(graphemes(category))
     if n <= 1:
         return n
     return min(n - 1, max(1, round(n * fraction)))
@@ -612,7 +619,7 @@ def start_mid_typing(tl: Timeline, fraction: float = MIDTYPE_FRACTION) -> Timeli
         raise ValueError("the mid-typing variant needs a single-input app clip")
     typed = tl.typed
     k = midtype_chars(typed, fraction)
-    cut = next(s.start for s in tl.states if s.kind == "typing" and len(s.text) == k)
+    cut = next(s.start for s in tl.states if s.kind == "typing" and len(graphemes(s.text)) == k)
     if cut <= 0:
         return tl
 

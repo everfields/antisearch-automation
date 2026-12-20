@@ -1,0 +1,4 @@
+Twemoji 15.1.0 72x72 PNG graphics (src/antisearch_mill/assets/twemoji-72x72.zip)
+Copyright 2020 Twitter, Inc and other contributors / jdecked/twemoji contributors
+Graphics licensed under CC-BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Source: https://github.com/jdecked/twemoji (tag v15.1.0)

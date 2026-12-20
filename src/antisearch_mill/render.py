@@ -39,7 +39,8 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
-from .fonts import FontMetrics, metrics
+from .emoji import graphemes, has_emoji, parse_ffmpeg_color, render_text_line
+from .fonts import FontMetrics, _font as load_font, metrics
 from .phone import PhoneSpec, draw_phone, geometry
 from .timeline import APP_KEYBOARD_CSS_H, BLINK_ON_FRACTION, BLINK_PERIOD_S, Timeline
 
@@ -117,7 +118,7 @@ class Frame:
 def wrap_chars(text: str, fm: FontMetrics, max_w: float) -> list[str]:
     """`white-space: pre-wrap; word-break: break-all` for the typed mirror."""
     lines, cur = [], ""
-    for ch in text:
+    for ch in graphemes(text):
         if cur and fm.width(cur + ch) > max_w:
             lines.append(cur)
             cur = ch
@@ -367,6 +368,85 @@ def _k_expr(timeline: Timeline) -> str:
     return expr
 
 
+
+def _compose_chain(
+    head: str,
+    ops: list[tuple[str, str | tuple[Path, int, int, str | None]]],
+) -> str:
+    """Chain linear ffmpeg filters and optional PNG overlays onto `head`, ending in `format=yuv420p[v]`.
+
+    When there are no overlay ops (every non-emoji clip), emits the exact legacy comma-chained
+    filtergraph string.
+    """
+    has_overlay = any(kind == "overlay" for kind, _ in ops)
+    if not has_overlay:
+        tail = ",".join(str(val) for _, val in ops)
+        body = f",{tail}" if tail else ""
+        return f"{head}{body},format=yuv420p[v]"
+
+    parts: list[str] = []
+    pending: list[str] = []
+    stage = 0
+    em_idx = 0
+    cur_pad: str | None = None  # None until `head` is flushed
+
+    def flush() -> str:
+        nonlocal stage, cur_pad
+        if cur_pad is not None and not pending:
+            return cur_pad
+        out = f"st{stage}"
+        stage += 1
+        if cur_pad is None:
+            if pending:
+                parts.append(f"{head}," + ",".join(pending) + f"[{out}]")
+                pending.clear()
+            else:
+                parts.append(f"{head}[{out}]")
+        else:
+            parts.append(f"[{cur_pad}]" + ",".join(pending) + f"[{out}]")
+            pending.clear()
+        cur_pad = out
+        return out
+
+    for kind, val in ops:
+        if kind == "linear":
+            pending.append(str(val))
+        else:
+            png_path, ox, oy, enable = val  # type: ignore[misc]
+            in_pad = flush()
+            em_pad = f"em{em_idx}"
+            em_idx += 1
+            nxt = f"st{stage}"
+            stage += 1
+            en_opt = f":enable={_q(enable)}" if enable else ""
+            parts.append(f"movie={_q(str(png_path))},format=rgba[{em_pad}]")
+            parts.append(
+                f"[{in_pad}][{em_pad}]overlay=x={ox}:y={oy}{en_opt}:eof_action=repeat:format=auto[{nxt}]"
+            )
+            cur_pad = nxt
+
+    assert cur_pad is not None
+    if pending:
+        parts.append(f"[{cur_pad}]" + ",".join(pending) + ",format=yuv420p[v]")
+    else:
+        parts.append(f"[{cur_pad}]format=yuv420p[v]")
+    return ";".join(parts)
+
+def _emoji_overlay_op(
+    p: Placed,
+    font_path: str,
+    size: int,
+    color: str,
+    enable: str | None,
+    idx: int,
+    workdir: Path,
+) -> tuple[str, tuple[Path, int, int, str | None]]:
+    img, baseline_y = render_text_line(p.text, load_font(font_path, size), size, parse_ffmpeg_color(color))
+    png = workdir / f"e{idx:04d}.png"
+    img.save(png)
+    return ("overlay", (png, p.x, p.baseline - baseline_y, enable))
+
+
 def _app_filtergraph(
     timeline: Timeline, font_path: str, lay: Layout, workdir: Path,
     *, skip_loading: bool = False, skip_calc: bool = False,
@@ -429,9 +509,13 @@ def _app_filtergraph(
         f"format=yuv420p,{filters[0]}[bg];"
         f"[bg][kb]overlay=x=0:y={_q(y_kb)}:format=auto:eof_action=repeat:eval=frame"
     )
-    filters = []
+    ops: list[tuple[str, str | tuple[Path, int, int, str | None]]] = []
     for idx, (p, ranges) in enumerate(text_ranges.items(), start=1):
-        filters.append(drawtext(p, lay.font_px, FG, _ranges_expr(_merge(ranges)), idx))
+        en = _ranges_expr(_merge(ranges))
+        if has_emoji(p.text):
+            ops.append(_emoji_overlay_op(p, font_path, lay.font_px, FG, en, idx, workdir))
+        else:
+            ops.append(("linear", drawtext(p, lay.font_px, FG, en, idx)))
 
     # Blink restarts on each keystroke and when the pause begins, same caret as `word`.
     # `app` withdraws the word-stays lock (2026-09-26): once Enter lands, this caret
@@ -445,9 +529,10 @@ def _app_filtergraph(
         )
 
     for box, ranges in cursor_ranges.items():
-        filters.append(
-            f"drawbox=x={box.x}:y={box.y}:w={box.w}:h={box.h}:color={FG}:t=fill:enable={_q(blink(ranges))}"
-        )
+        ops.append((
+            "linear",
+            f"drawbox=x={box.x}:y={box.y}:w={box.w}:h={box.h}:color={FG}:t=fill:enable={_q(blink(ranges))}",
+        ))
     # drawbox's y expression has no frame number, so each frame of a slide is its own box.
     # The caret stays on through a 0.30s slide: the on-phase of the 1.05s blink is longer.
     # A calc clip's input rides the slide too (one drawtext per frame and row), so it
@@ -458,19 +543,22 @@ def _app_filtergraph(
             cy = terminal_center_y(lay.height, kb_h, timeline.keyboard_at(n))
             frame = layout_frame(text, "loading", cursor, fm, lay, center_y=cy)
             for p in frame.lines:
-                filters.append(drawtext(p, lay.font_px, FG, f"eq(n,{n})", text_idx))
+                en = f"eq(n,{n})"
+                if has_emoji(p.text):
+                    ops.append(_emoji_overlay_op(p, font_path, lay.font_px, FG, en, text_idx, workdir))
+                else:
+                    ops.append(("linear", drawtext(p, lay.font_px, FG, en, text_idx)))
                 text_idx += 1
             if not cursor or (n - a) % period_f >= on_f:
                 continue
             box = frame.cursor
             assert box is not None
-            filters.append(
-                f"drawbox=x={box.x}:y={box.y}:w={box.w}:h={box.h}:color={FG}:t=fill:enable={_q(f'eq(n,{n})')}"
-            )
+            ops.append((
+                "linear",
+                f"drawbox=x={box.x}:y={box.y}:w={box.w}:h={box.h}:color={FG}:t=fill:enable={_q(f'eq(n,{n})')}",
+            ))
 
-    tail = ",".join(filters)
-    body = f",{tail}" if tail else ""
-    return f"{head}{body},format=yuv420p[v]"
+    return _compose_chain(head, ops)
 
 
 def screen_layout(phone: PhoneSpec, canvas: Layout) -> Layout:
@@ -547,8 +635,13 @@ def build_filtergraph(
             opts.append(f"enable={_q(enable)}")
         return "drawtext=" + ":".join(opts)
 
+    ops: list[tuple[str, str | tuple[Path, int, int, str | None]]] = []
     for idx, (p, ranges) in enumerate(text_ranges.items()):
-        filters.append(drawtext(p, lay.font_px, FG, _ranges_expr(_merge(ranges)), idx))
+        en = _ranges_expr(_merge(ranges))
+        if has_emoji(p.text):
+            ops.append(_emoji_overlay_op(p, font_path, lay.font_px, FG, en, idx, workdir))
+        else:
+            ops.append(("linear", drawtext(p, lay.font_px, FG, en, idx)))
 
     # Blink phase restarts at every keystroke and when the pause begins (native caret
     # behaviour). The product's free-running CSS blink is 1.05s, 51% on. During the
@@ -564,15 +657,16 @@ def build_filtergraph(
         enable = "+".join(
             f"between(n,{a},{b - 1})*lt(mod(n-{a},{period_f:g}),{on_f:g})" for a, b in sorted(ranges)
         )
-        filters.append(
-            f"drawbox=x={box.x}:y={box.y}:w={box.w}:h={box.h}:color={FG}:t=fill:enable={_q(enable)}"
-        )
+        ops.append((
+            "linear",
+            f"drawbox=x={box.x}:y={box.y}:w={box.w}:h={box.h}:color={FG}:t=fill:enable={_q(enable)}",
+        ))
 
-    filters.append(drawtext(footer_placement(lay, fm_footer), lay.footer_px, DIM, None, len(text_ranges)))
+    ops.append(("linear", drawtext(footer_placement(lay, fm_footer), lay.footer_px, DIM, None, len(text_ranges))))
 
     dur = timeline.total_frames / timeline.fps
-    src = f"color=c={BG}:s={lay.width}x{lay.height}:r={timeline.fps}:d={dur:.4f}"
-    return f"{src},format=yuv420p," + ",".join(filters) + ",format=yuv420p[v]"
+    src = f"color=c={BG}:s={lay.width}x{lay.height}:r={timeline.fps}:d={dur:.4f},format=yuv420p"
+    return _compose_chain(src, ops)
 
 
 @dataclass(frozen=True)
