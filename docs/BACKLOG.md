@@ -137,3 +137,15 @@ Insight: on TikTok direct posts underperform; interaction wins. Instead of (or b
   further notice: `PUBLISHER_TT_CELEB` defaults to off and the pools no longer offer celebrity candidates.
 - Published celebrity posts stay up; pool rows are kept.
 - Bridge batch of 34 universal everyday/costumbrista inputs added to `tiktok_concept.txt` until Claude's next list (#82).
+
+## TikTok: conceptual emoji inputs trial (Carlos, 2026-12-20)
+
+- Approved testing universal conceptual emoji inputs (single emojis and 2-emoji poetic sequences) on TikTok
+  in `emoji -> lowercase text` mode, without changing the oracle prompt.
+- Added deterministic color-emoji rendering to the clip mill via bundled Twemoji 15.1.0 72x72 RGBA PNGs
+  (`src/antisearch_mill/assets/twemoji-72x72.zip`, CC-BY 4.0) composited through Pillow + ffmpeg `movie=`/`overlay`
+  only for emoji-containing lines (non-emoji clips remain byte-for-byte unchanged).
+- Added grapheme-cluster typing (`timeline.py`), accurate emoji width/caret layout (`fonts.py`, `render.py`),
+  and deterministic collision-free ASCII codepoint slugs (`pools.py`).
+- Interleaved 10 conceptual emoji inputs (`🌧️☕`, `🌙`, `⏳`, `🔥`, `❤️`, `💀`, `🕯️📖`, `🌊🌌`, `🌱🕰️`, `🎧🌧️`)
+  into `queue/pools/tiktok_concept.txt`, with `🌧️☕` first in line for the next slot.
