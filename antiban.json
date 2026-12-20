@@ -318,7 +318,8 @@
       "hug at the airport \u2192 reunion after years apart",
       "borrowed sweater \u2192 your crush\u2019s oversized cashmere sweater",
       "\ud83c\udf27\ufe0f\u2615 \u2192 a good book by the window",
-      "afternoon nap \u2192 20 minutes"
+      "afternoon nap \u2192 20 minutes",
+      "rain on the window \u2192 the soft patter at night"
     ],
     "x": [
       "ai model\nclaude opus 5.5",
@@ -788,7 +789,8 @@
       "p-hug-at-the-airport-786d5fcf",
       "p-borrowed-sweater-fda80ca0",
       "p-u1f327-u2615-5f07bd8a",
-      "p-afternoon-nap-d94a46a3"
+      "p-afternoon-nap-d94a46a3",
+      "p-rain-on-the-window-e567ab7b"
     ],
     "x": [
       "p-a-feeling-725bad0d",
