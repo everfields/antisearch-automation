@@ -1,31 +1,31 @@
-# Social metrics — 2026-12-20 19:25 UTC
+# Social metrics — 2026-12-21 00:31 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
 ## tiktok
 
 - followers: **11** (24h +0, 7d +0)
-- account likes: 405, posts: 386
+- account likes: 411, posts: 388
 
 ### last 24h (5 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `folding warm laundry` → fresh towels | 345 | 3 | 0 | 0 | 1 | 1.2% |
-| `waiting for the kettle` → a little kitchen dance | 301 | 5 | 0 | 0 | 0 | 1.7% |
-| `borrowed sweater` → your crush’s oversized cashmere sweater | 292 | 1 | 0 | 0 | 0 | 0.3% |
-| `hug at the airport` → reunion after years apart | 291 | 4 | 0 | 0 | 0 | 1.4% |
-| `🌧️☕` → a good book by the window | 273 | 0 | 0 | 0 | 0 | 0.0% |
+| `hug at the airport` → reunion after years apart | 302 | 5 | 0 | 0 | 0 | 1.7% |
+| `borrowed sweater` → your crush’s oversized cashmere sweater | 295 | 1 | 0 | 0 | 0 | 0.3% |
+| `🌧️☕` → a good book by the window | 293 | 0 | 0 | 0 | 0 | 0.0% |
+| `afternoon nap` → 20 minutes | 291 | 3 | 0 | 0 | 0 | 1.0% |
+| `rain on the window` → the soft patter at night | 98 | 2 | 0 | 0 | 0 | 2.0% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `waiting for the kettle` → a little kitchen dance | 1.7% | 301 |
-| `hug at the airport` → reunion after years apart | 1.4% | 291 |
-| `folding warm laundry` → fresh towels | 1.2% | 345 |
-| `borrowed sweater` → your crush’s oversized cashmere sweater | 0.3% | 292 |
-| `🌧️☕` → a good book by the window | 0.0% | 273 |
+| `rain on the window` → the soft patter at night | 2.0% | 98 |
+| `hug at the airport` → reunion after years apart | 1.7% | 302 |
+| `afternoon nap` → 20 minutes | 1.0% | 291 |
+| `borrowed sweater` → your crush’s oversized cashmere sweater | 0.3% | 295 |
+| `🌧️☕` → a good book by the window | 0.0% | 293 |
 
-### last 7d (50 post(s))
+### last 7d (48 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -38,10 +38,10 @@ Latest snapshot per post. `–` = not available from any source (never a silent 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
 | `cup of tea on a cold day` → masala chai | 2.4% | 375 |
+| `rain on the window` → the soft patter at night | 2.0% | 98 |
 | `handwritten recipe` → grandma’s chocolate chip cookies | 2.0% | 301 |
 | `handwritten recipe` → grandma’s chocolate chip cookies | 2.0% | 301 |
-| `waiting for the kettle` → a little kitchen dance | 1.7% | 301 |
-| `hug at the airport` → reunion after years apart | 1.4% | 291 |
+| `hug at the airport` → reunion after years apart | 1.7% | 302 |
 
 ## instagram
 
