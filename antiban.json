@@ -322,7 +322,8 @@
       "rain on the window \u2192 the soft patter at night",
       "kitchen at midnight \u2192 cold pizza",
       "\ud83c\udf19 \u2192 harvest moon",
-      "the last slice \u2192 pizza"
+      "the last slice \u2192 pizza",
+      "letter from an old friend \u2192 a handwritten memory only you two share"
     ],
     "x": [
       "ai model\nclaude opus 5.5",
@@ -796,7 +797,8 @@
       "p-rain-on-the-window-e567ab7b",
       "p-kitchen-at-midnight-f8e6fc1d",
       "p-u1f319-a7268712",
-      "p-the-last-slice-4f82402d"
+      "p-the-last-slice-4f82402d",
+      "p-letter-from-an-old-friend-d33b8f34"
     ],
     "x": [
       "p-a-feeling-725bad0d",
