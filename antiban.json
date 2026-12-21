@@ -319,7 +319,8 @@
       "borrowed sweater \u2192 your crush\u2019s oversized cashmere sweater",
       "\ud83c\udf27\ufe0f\u2615 \u2192 a good book by the window",
       "afternoon nap \u2192 20 minutes",
-      "rain on the window \u2192 the soft patter at night"
+      "rain on the window \u2192 the soft patter at night",
+      "kitchen at midnight \u2192 cold pizza"
     ],
     "x": [
       "ai model\nclaude opus 5.5",
@@ -790,7 +791,8 @@
       "p-borrowed-sweater-fda80ca0",
       "p-u1f327-u2615-5f07bd8a",
       "p-afternoon-nap-d94a46a3",
-      "p-rain-on-the-window-e567ab7b"
+      "p-rain-on-the-window-e567ab7b",
+      "p-kitchen-at-midnight-f8e6fc1d"
     ],
     "x": [
       "p-a-feeling-725bad0d",
