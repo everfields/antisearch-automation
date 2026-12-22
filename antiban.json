@@ -323,7 +323,8 @@
       "kitchen at midnight \u2192 cold pizza",
       "\ud83c\udf19 \u2192 harvest moon",
       "the last slice \u2192 pizza",
-      "letter from an old friend \u2192 a handwritten memory only you two share"
+      "letter from an old friend \u2192 a handwritten memory only you two share",
+      "dinner with the whole family \u2192 sunday roast"
     ],
     "x": [
       "ai model\nclaude opus 5.5",
@@ -798,7 +799,8 @@
       "p-kitchen-at-midnight-f8e6fc1d",
       "p-u1f319-a7268712",
       "p-the-last-slice-4f82402d",
-      "p-letter-from-an-old-friend-d33b8f34"
+      "p-letter-from-an-old-friend-d33b8f34",
+      "p-dinner-with-the-whole-family-b8dced6a"
     ],
     "x": [
       "p-a-feeling-725bad0d",
