@@ -325,7 +325,8 @@
       "the last slice \u2192 pizza",
       "letter from an old friend \u2192 a handwritten memory only you two share",
       "dinner with the whole family \u2192 sunday roast",
-      "\u23f3 \u2192 the sands of time"
+      "\u23f3 \u2192 the sands of time",
+      "walking home after a long day \u2192 the glow of your porch light"
     ],
     "x": [
       "ai model\nclaude opus 5.5",
@@ -802,7 +803,8 @@
       "p-the-last-slice-4f82402d",
       "p-letter-from-an-old-friend-d33b8f34",
       "p-dinner-with-the-whole-family-b8dced6a",
-      "p-u23f3-5fc4031e"
+      "p-u23f3-5fc4031e",
+      "p-walking-home-after-a-long-day-4af3074a"
     ],
     "x": [
       "p-a-feeling-725bad0d",
