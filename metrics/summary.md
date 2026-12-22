@@ -1,31 +1,31 @@
-# Social metrics — 2026-12-21 21:11 UTC
+# Social metrics — 2026-12-22 02:45 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
 ## tiktok
 
 - followers: **11** (24h +0, 7d +0)
-- account likes: 433, posts: 392
+- account likes: 435, posts: 393
 
 ### last 24h (5 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `rain on the window` → the soft patter at night | 306 | 8 | 0 | 0 | 0 | 2.6% |
-| `kitchen at midnight` → cold pizza | 297 | 7 | 0 | 0 | 1 | 2.7% |
-| `🌙` → harvest moon | 293 | 7 | 0 | 0 | 0 | 2.4% |
-| `the last slice` → pizza | 255 | 2 | 0 | 0 | 0 | 0.8% |
-| `letter from an old friend` → a handwritten memory only you two share | 111 | 0 | 0 | 0 | 0 | 0.0% |
+| `kitchen at midnight` → cold pizza | 301 | 7 | 0 | 0 | 1 | 2.7% |
+| `🌙` → harvest moon | 298 | 7 | 0 | 0 | 0 | 2.3% |
+| `the last slice` → pizza | 257 | 2 | 0 | 0 | 0 | 0.8% |
+| `letter from an old friend` → a handwritten memory only you two share | 254 | 2 | 0 | 0 | 0 | 0.8% |
+| `dinner with the whole family` → sunday roast | 81 | 0 | 0 | 0 | 0 | 0.0% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `kitchen at midnight` → cold pizza | 2.7% | 297 |
-| `rain on the window` → the soft patter at night | 2.6% | 306 |
-| `🌙` → harvest moon | 2.4% | 293 |
-| `the last slice` → pizza | 0.8% | 255 |
-| `letter from an old friend` → a handwritten memory only you two share | 0.0% | 111 |
+| `kitchen at midnight` → cold pizza | 2.7% | 301 |
+| `🌙` → harvest moon | 2.3% | 298 |
+| `letter from an old friend` → a handwritten memory only you two share | 0.8% | 254 |
+| `the last slice` → pizza | 0.8% | 257 |
+| `dinner with the whole family` → sunday roast | 0.0% | 81 |
 
-### last 7d (48 post(s))
+### last 7d (47 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -37,10 +37,10 @@ Latest snapshot per post. `–` = not available from any source (never a silent 
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `kitchen at midnight` → cold pizza | 2.7% | 297 |
-| `rain on the window` → the soft patter at night | 2.6% | 306 |
+| `kitchen at midnight` → cold pizza | 2.7% | 301 |
+| `rain on the window` → the soft patter at night | 2.6% | 308 |
 | `cup of tea on a cold day` → masala chai | 2.4% | 375 |
-| `🌙` → harvest moon | 2.4% | 293 |
+| `🌙` → harvest moon | 2.3% | 298 |
 | `handwritten recipe` → grandma’s chocolate chip cookies | 2.0% | 301 |
 
 ## instagram
