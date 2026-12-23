@@ -1,31 +1,31 @@
-# Social metrics — 2026-12-22 19:29 UTC
+# Social metrics — 2026-12-23 01:29 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
 ## tiktok
 
 - followers: **12** (24h +1, 7d +1)
-- account likes: 454, posts: 396
+- account likes: 457, posts: 398
 
 ### last 24h (5 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `letter from an old friend` → a handwritten memory only you two share | 350 | 5 | 0 | 0 | 0 | 1.4% |
-| `⏳` → the sands of time | 280 | 4 | 0 | 0 | 1 | 1.8% |
-| `walking home after a long day` → the glow of your porch light | 275 | 2 | 0 | 0 | 0 | 0.7% |
-| `dinner with the whole family` → sunday roast | 261 | 2 | 0 | 0 | 0 | 0.8% |
-| `smell of a new book` → fresh ink on crisp paper | 76 | 1 | 0 | 0 | 0 | 1.3% |
+| `walking home after a long day` → the glow of your porch light | 294 | 2 | 0 | 0 | 0 | 0.7% |
+| `⏳` → the sands of time | 284 | 4 | 0 | 0 | 1 | 1.8% |
+| `smell of a new book` → fresh ink on crisp paper | 259 | 1 | 0 | 0 | 0 | 0.4% |
+| `a stranger's smile` → unexpected kindness | 252 | 3 | 0 | 0 | 0 | 1.2% |
+| `🔥` → campfire | 57 | 0 | 0 | 0 | 0 | 0.0% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `⏳` → the sands of time | 1.8% | 280 |
-| `letter from an old friend` → a handwritten memory only you two share | 1.4% | 350 |
-| `smell of a new book` → fresh ink on crisp paper | 1.3% | 76 |
-| `dinner with the whole family` → sunday roast | 0.8% | 261 |
-| `walking home after a long day` → the glow of your porch light | 0.7% | 275 |
+| `⏳` → the sands of time | 1.8% | 284 |
+| `a stranger's smile` → unexpected kindness | 1.2% | 252 |
+| `walking home after a long day` → the glow of your porch light | 0.7% | 294 |
+| `smell of a new book` → fresh ink on crisp paper | 0.4% | 259 |
+| `🔥` → campfire | 0.0% | 57 |
 
-### last 7d (49 post(s))
+### last 7d (47 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
