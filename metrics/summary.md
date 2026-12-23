@@ -1,31 +1,31 @@
-# Social metrics — 2026-12-23 10:31 UTC
+# Social metrics — 2026-12-23 19:10 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
 ## tiktok
 
-- followers: **12** (24h +1, 7d +1)
-- account likes: 459, posts: 399
+- followers: **13** (24h +2, 7d +2)
+- account likes: 461, posts: 401
 
 ### last 24h (5 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `walking home after a long day` → the glow of your porch light | 316 | 3 | 0 | 0 | 0 | 0.9% |
-| `smell of a new book` → fresh ink on crisp paper | 266 | 1 | 0 | 0 | 0 | 0.4% |
-| `a stranger's smile` → unexpected kindness | 262 | 3 | 0 | 0 | 0 | 1.1% |
-| `🔥` → campfire | 256 | 1 | 0 | 0 | 0 | 0.4% |
-| `empty house after the guests leave` → the first minute of silence | 80 | 0 | 0 | 0 | 0 | 0.0% |
+| `🔥` → campfire | 308 | 1 | 0 | 0 | 0 | 0.3% |
+| `empty house after the guests leave` → the first minute of silence | 272 | 1 | 0 | 0 | 1 | 0.7% |
+| `a stranger's smile` → unexpected kindness | 264 | 3 | 0 | 0 | 0 | 1.1% |
+| `bread straight from the oven` → rosemary and sea salt focaccia | 246 | 0 | 0 | 0 | 0 | 0.0% |
+| `fresh sheets` → sun-dried cotton percale | 122 | 1 | 0 | 0 | 0 | 0.8% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `a stranger's smile` → unexpected kindness | 1.1% | 262 |
-| `walking home after a long day` → the glow of your porch light | 0.9% | 316 |
-| `🔥` → campfire | 0.4% | 256 |
-| `smell of a new book` → fresh ink on crisp paper | 0.4% | 266 |
-| `empty house after the guests leave` → the first minute of silence | 0.0% | 80 |
+| `a stranger's smile` → unexpected kindness | 1.1% | 264 |
+| `fresh sheets` → sun-dried cotton percale | 0.8% | 122 |
+| `empty house after the guests leave` → the first minute of silence | 0.7% | 272 |
+| `🔥` → campfire | 0.3% | 308 |
+| `bread straight from the oven` → rosemary and sea salt focaccia | 0.0% | 246 |
 
-### last 7d (51 post(s))
+### last 7d (49 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
