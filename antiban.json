@@ -329,7 +329,8 @@
       "walking home after a long day \u2192 the glow of your porch light",
       "smell of a new book \u2192 fresh ink on crisp paper",
       "a stranger's smile \u2192 unexpected kindness",
-      "\ud83d\udd25 \u2192 campfire"
+      "\ud83d\udd25 \u2192 campfire",
+      "empty house after the guests leave \u2192 the first minute of silence"
     ],
     "x": [
       "ai model\nclaude opus 5.5",
@@ -810,7 +811,8 @@
       "p-walking-home-after-a-long-day-4af3074a",
       "p-smell-of-a-new-book-4cc23586",
       "p-a-stranger-s-smile-32958ef2",
-      "p-u1f525-ef923814"
+      "p-u1f525-ef923814",
+      "p-empty-house-after-the-guests-leave-1c7f2147"
     ],
     "x": [
       "p-a-feeling-725bad0d",
