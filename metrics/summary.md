@@ -1,31 +1,31 @@
-# Social metrics — 2026-12-23 01:29 UTC
+# Social metrics — 2026-12-23 10:31 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
 ## tiktok
 
 - followers: **12** (24h +1, 7d +1)
-- account likes: 457, posts: 398
+- account likes: 459, posts: 399
 
 ### last 24h (5 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `walking home after a long day` → the glow of your porch light | 294 | 2 | 0 | 0 | 0 | 0.7% |
-| `⏳` → the sands of time | 284 | 4 | 0 | 0 | 1 | 1.8% |
-| `smell of a new book` → fresh ink on crisp paper | 259 | 1 | 0 | 0 | 0 | 0.4% |
-| `a stranger's smile` → unexpected kindness | 252 | 3 | 0 | 0 | 0 | 1.2% |
-| `🔥` → campfire | 57 | 0 | 0 | 0 | 0 | 0.0% |
+| `walking home after a long day` → the glow of your porch light | 316 | 3 | 0 | 0 | 0 | 0.9% |
+| `smell of a new book` → fresh ink on crisp paper | 266 | 1 | 0 | 0 | 0 | 0.4% |
+| `a stranger's smile` → unexpected kindness | 262 | 3 | 0 | 0 | 0 | 1.1% |
+| `🔥` → campfire | 256 | 1 | 0 | 0 | 0 | 0.4% |
+| `empty house after the guests leave` → the first minute of silence | 80 | 0 | 0 | 0 | 0 | 0.0% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `⏳` → the sands of time | 1.8% | 284 |
-| `a stranger's smile` → unexpected kindness | 1.2% | 252 |
-| `walking home after a long day` → the glow of your porch light | 0.7% | 294 |
-| `smell of a new book` → fresh ink on crisp paper | 0.4% | 259 |
-| `🔥` → campfire | 0.0% | 57 |
+| `a stranger's smile` → unexpected kindness | 1.1% | 262 |
+| `walking home after a long day` → the glow of your porch light | 0.9% | 316 |
+| `🔥` → campfire | 0.4% | 256 |
+| `smell of a new book` → fresh ink on crisp paper | 0.4% | 266 |
+| `empty house after the guests leave` → the first minute of silence | 0.0% | 80 |
 
-### last 7d (47 post(s))
+### last 7d (51 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -40,8 +40,8 @@ Latest snapshot per post. `–` = not available from any source (never a silent 
 | `🌙` → harvest moon | 3.8% | 372 |
 | `kitchen at midnight` → cold pizza | 2.6% | 303 |
 | `rain on the window` → the soft patter at night | 2.6% | 309 |
+| `rain on the window` → the soft patter at night | 2.6% | 309 |
 | `cup of tea on a cold day` → masala chai | 2.4% | 375 |
-| `cup of tea on a cold day` → masala chai | 2.1% | 375 |
 
 ## instagram
 
