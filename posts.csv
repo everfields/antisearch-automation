@@ -1058,3 +1058,9 @@ p-leftovers-the-next-day,tiktok,failed,p-leftovers-the-next-day-f1e78671,lasagna
   ""documentation_url"": ""https://docs.github.com/rest"",
   ""status"": ""401""
 }",2026-12-24T19:47:58+00:00,leftovers the next day,leftovers the next day → lasagna,video,,,en,blink,,,,original
+p-packing-for-a-trip,tiktok,pending,p-packing-for-a-trip-2039f0f7,compression packing cubes,,,,2026-12-24T19:58:09+00:00,packing for a trip,packing for a trip → compression packing cubes,video,,,en,blink,,,,original
+p-packing-for-a-trip,tiktok,failed,p-packing-for-a-trip-2039f0f7,compression packing cubes,,,"HttpError: GET https://api.github.com/repos/everfields/antisearch-clips/contents/clips/p-packing-for-a-trip-2039f0f7.mp4 -> 401: {
+  ""message"": ""Bad credentials"",
+  ""documentation_url"": ""https://docs.github.com/rest"",
+  ""status"": ""401""
+}",2026-12-24T19:58:09+00:00,packing for a trip,packing for a trip → compression packing cubes,video,,,en,blink,,,,original
