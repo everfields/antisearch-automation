@@ -1064,3 +1064,9 @@ p-packing-for-a-trip,tiktok,failed,p-packing-for-a-trip-2039f0f7,compression pac
   ""documentation_url"": ""https://docs.github.com/rest"",
   ""status"": ""401""
 }",2026-12-24T19:58:09+00:00,packing for a trip,packing for a trip → compression packing cubes,video,,,en,blink,,,,original
+p-u1f56f-u1f4d6,tiktok,pending,p-u1f56f-u1f4d6-b4437ed1,dracula,,,,2026-12-24T20:08:21+00:00,🕯️📖,🕯️📖 → dracula,video,,,en,blink,,,,original
+p-u1f56f-u1f4d6,tiktok,failed,p-u1f56f-u1f4d6-b4437ed1,dracula,,,"HttpError: GET https://api.github.com/repos/everfields/antisearch-clips/contents/clips/p-u1f56f-u1f4d6-b4437ed1.mp4 -> 401: {
+  ""message"": ""Bad credentials"",
+  ""documentation_url"": ""https://docs.github.com/rest"",
+  ""status"": ""401""
+}",2026-12-24T20:08:21+00:00,🕯️📖,🕯️📖 → dracula,video,,,en,blink,,,,original
