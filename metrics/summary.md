@@ -1,35 +1,31 @@
-# Social metrics — 2026-12-24 10:43 UTC
+# Social metrics — 2026-12-24 18:59 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
 ## tiktok
 
 - followers: **12** (24h +0, 7d +1)
-- account likes: 465, posts: 404
+- account likes: 469, posts: 406
 
-### last 24h (9 post(s))
-
-**1 published post(s) have no numbers yet** (shown as –)
+### last 24h (7 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `bread straight from the oven` → rosemary and sea salt focaccia | 259 | 0 | 0 | 0 | 0 | 0.0% |
-| `bread straight from the oven` → rosemary and sea salt focaccia | 259 | 0 | 0 | 0 | – | 0.0% |
-| `fresh sheets` → sun-dried cotton percale | 247 | 1 | 0 | 0 | 0 | 0.4% |
-| `fresh sheets` → sun-dried cotton percale | 247 | 1 | 0 | 0 | – | 0.4% |
-| `❤️` → unconditional love | 246 | 1 | 0 | 0 | 0 | 0.4% |
+| `the drawer everyone has` → junk drawer | 275 | 0 | 1 | 0 | 0 | 0.4% |
+| `a key you no longer need` → the key to a door that’s always open | 271 | 3 | 0 | 0 | 0 | 1.1% |
+| `❤️` → unconditional love | 270 | 4 | 0 | 1 | 0 | 1.9% |
+| `first warm day of the year` → windows wide open | 264 | 0 | 0 | 0 | 0 | 0.0% |
+| `❤️` → unconditional love | 246 | 1 | 0 | 0 | – | 0.4% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
+| `❤️` → unconditional love | 1.9% | 270 |
+| `a key you no longer need` → the key to a door that’s always open | 1.1% | 271 |
 | `❤️` → unconditional love | 0.4% | 246 |
-| `❤️` → unconditional love | 0.4% | 246 |
-| `fresh sheets` → sun-dried cotton percale | 0.4% | 247 |
-| `fresh sheets` → sun-dried cotton percale | 0.4% | 247 |
-| `bread straight from the oven` → rosemary and sea salt focaccia | 0.0% | 259 |
+| `the drawer everyone has` → junk drawer | 0.4% | 275 |
+| `first warm day of the year` → windows wide open | 0.0% | 264 |
 
-### last 7d (59 post(s))
-
-**1 published post(s) have no numbers yet** (shown as –)
+### last 7d (57 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
