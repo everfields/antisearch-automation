@@ -1046,3 +1046,9 @@ p-the-drawer-everyone-has,tiktok,pending,p-the-drawer-everyone-has-6c4006db,junk
 p-the-drawer-everyone-has,tiktok,published,p-the-drawer-everyone-has-6c4006db,junk drawer,6b2d14d9a67e7d5caa924279,buffer:6b2d14d9a67e7d5caa924279,"handed to Buffer, status sending; the network link appears in Buffer once sent",2026-12-24T12:47:56+00:00,the drawer everyone has,the drawer everyone has → junk drawer,video,,,en,blink,,,,original
 p-u1f480,tiktok,pending,p-u1f480-cb1c2d5c,dying of laughter,,,,2026-12-24T16:58:03+00:00,💀,💀 → dying of laughter,video,,,en,blink,,,,original
 p-u1f480,tiktok,published,p-u1f480-cb1c2d5c,dying of laughter,6b2d4f79a2e9933895f4ae4c,buffer:6b2d4f79a2e9933895f4ae4c,"handed to Buffer, status sending; the network link appears in Buffer once sent",2026-12-24T16:58:03+00:00,💀,💀 → dying of laughter,video,,,en,blink,,,,original
+p-voice-message-from-mom,tiktok,pending,p-voice-message-from-mom-f7c08f57,her laugh,,,,2026-12-24T19:37:57+00:00,voice message from mom,voice message from mom → her laugh,video,,,en,blink,,,,original
+p-voice-message-from-mom,tiktok,failed,p-voice-message-from-mom-f7c08f57,her laugh,,,"HttpError: GET https://api.github.com/repos/everfields/antisearch-clips/contents/clips/p-voice-message-from-mom-f7c08f57.mp4 -> 401: {
+  ""message"": ""Bad credentials"",
+  ""documentation_url"": ""https://docs.github.com/rest"",
+  ""status"": ""401""
+}",2026-12-24T19:37:57+00:00,voice message from mom,voice message from mom → her laugh,video,,,en,blink,,,,original
