@@ -1070,3 +1070,9 @@ p-u1f56f-u1f4d6,tiktok,failed,p-u1f56f-u1f4d6-b4437ed1,dracula,,,"HttpError: GET
   ""documentation_url"": ""https://docs.github.com/rest"",
   ""status"": ""401""
 }",2026-12-24T20:08:21+00:00,🕯️📖,🕯️📖 → dracula,video,,,en,blink,,,,original
+p-waking-up-before-the-alarm,tiktok,pending,p-waking-up-before-the-alarm-afc35438,"five minutes early, fully rested",,,,2026-12-24T20:18:20+00:00,waking up before the alarm,"waking up before the alarm → five minutes early, fully rested",video,,,en,blink,,,,original
+p-waking-up-before-the-alarm,tiktok,failed,p-waking-up-before-the-alarm-afc35438,"five minutes early, fully rested",,,"HttpError: GET https://api.github.com/repos/everfields/antisearch-clips/contents/clips/p-waking-up-before-the-alarm-afc35438.mp4 -> 401: {
+  ""message"": ""Bad credentials"",
+  ""documentation_url"": ""https://docs.github.com/rest"",
+  ""status"": ""401""
+}",2026-12-24T20:18:20+00:00,waking up before the alarm,"waking up before the alarm → five minutes early, fully rested",video,,,en,blink,,,,original
