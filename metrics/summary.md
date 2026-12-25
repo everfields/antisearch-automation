@@ -1,31 +1,27 @@
-# Social metrics — 2026-12-24 18:59 UTC
+# Social metrics — 2026-12-25 01:28 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
 ## tiktok
 
-- followers: **12** (24h +0, 7d +1)
+- followers: **12** (24h -1, 7d +1)
 - account likes: 469, posts: 406
 
-### last 24h (7 post(s))
+### last 24h (3 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `the drawer everyone has` → junk drawer | 275 | 0 | 1 | 0 | 0 | 0.4% |
-| `a key you no longer need` → the key to a door that’s always open | 271 | 3 | 0 | 0 | 0 | 1.1% |
-| `❤️` → unconditional love | 270 | 4 | 0 | 1 | 0 | 1.9% |
-| `first warm day of the year` → windows wide open | 264 | 0 | 0 | 0 | 0 | 0.0% |
-| `❤️` → unconditional love | 246 | 1 | 0 | 0 | – | 0.4% |
+| `the drawer everyone has` → junk drawer | 281 | 0 | 1 | 0 | 0 | 0.4% |
+| `a key you no longer need` → the key to a door that’s always open | 278 | 3 | 0 | 0 | 0 | 1.1% |
+| `💀` → dying of laughter | 272 | 0 | 0 | 0 | 0 | 0.0% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `❤️` → unconditional love | 1.9% | 270 |
-| `a key you no longer need` → the key to a door that’s always open | 1.1% | 271 |
-| `❤️` → unconditional love | 0.4% | 246 |
-| `the drawer everyone has` → junk drawer | 0.4% | 275 |
-| `first warm day of the year` → windows wide open | 0.0% | 264 |
+| `a key you no longer need` → the key to a door that’s always open | 1.1% | 278 |
+| `the drawer everyone has` → junk drawer | 0.4% | 281 |
+| `💀` → dying of laughter | 0.0% | 272 |
 
-### last 7d (57 post(s))
+### last 7d (53 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -33,7 +29,7 @@ Latest snapshot per post. `–` = not available from any source (never a silent 
 | `cup of tea on a cold day` → masala chai | 375 | 8 | 0 | 0 | – | 2.1% |
 | `🌙` → harvest moon | 372 | 13 | 0 | 0 | 1 | 3.8% |
 | `🌙` → harvest moon | 372 | 13 | 0 | 0 | – | 3.5% |
-| `road through the mountains` → going-to-the-sun road | 371 | 4 | 0 | 0 | 0 | 1.1% |
+| `letter from an old friend` → a handwritten memory only you two share | 352 | 5 | 0 | 0 | 0 | 1.4% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
