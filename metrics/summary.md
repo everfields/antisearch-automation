@@ -1,27 +1,25 @@
-# Social metrics — 2026-12-25 01:28 UTC
+# Social metrics — 2026-12-25 10:51 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
 ## tiktok
 
-- followers: **12** (24h -1, 7d +1)
+- followers: **12** (24h +0, 7d +1)
 - account likes: 469, posts: 406
 
-### last 24h (3 post(s))
+### last 24h (2 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `the drawer everyone has` → junk drawer | 281 | 0 | 1 | 0 | 0 | 0.4% |
-| `a key you no longer need` → the key to a door that’s always open | 278 | 3 | 0 | 0 | 0 | 1.1% |
-| `💀` → dying of laughter | 272 | 0 | 0 | 0 | 0 | 0.0% |
+| `💀` → dying of laughter | 324 | 0 | 0 | 0 | 0 | 0.0% |
+| `the drawer everyone has` → junk drawer | 306 | 0 | 1 | 0 | 0 | 0.3% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `a key you no longer need` → the key to a door that’s always open | 1.1% | 278 |
-| `the drawer everyone has` → junk drawer | 0.4% | 281 |
-| `💀` → dying of laughter | 0.0% | 272 |
+| `the drawer everyone has` → junk drawer | 0.3% | 306 |
+| `💀` → dying of laughter | 0.0% | 324 |
 
-### last 7d (53 post(s))
+### last 7d (51 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
