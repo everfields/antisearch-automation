@@ -1,4 +1,4 @@
-# Social metrics — 2026-12-25 18:52 UTC
+# Social metrics — 2026-12-26 01:24 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
