@@ -197,6 +197,15 @@ def cmd_post(args, settings: Settings) -> int:
         print(f"post error: {exc}", file=sys.stderr)
         return 2
     ledger = Ledger(settings.out_dir)
+    if args.live:
+        from .publish.http import RequestsTransport
+        from .publisher.media_host import credentials_rejected
+
+        if credentials_rejected(RequestsTransport(), env):
+            print("post: media host credentials rejected (GitHub 401 Bad credentials for "
+                  "PUBLISHER_MEDIA_TOKEN); nothing attempted, no input consumed. "
+                  "Replace the PUBLISHER_MEDIA_TOKEN secret.", file=sys.stderr)
+            return 1
     try:
         queues, jobs, saga_jobs = _load_queues(args.queue, env)
         adapters = resolve_adapters(env)

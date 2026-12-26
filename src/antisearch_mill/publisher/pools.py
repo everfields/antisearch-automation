@@ -7,6 +7,9 @@ A line ending in ` | rotate` goes to the network's rotating slot: when a pool ha
 they fill the one-in-UNOWNED_EVERY slot instead of the shared unowned words.
 
 Rules:
+- a pool input whose last attempt failed and will not be retried (anything but a
+  Pages timeout within its retries) is dropped from the candidates, so it cannot
+  occupy the few seats drawn per run and starve the inputs behind it.
 - an input is used once, anywhere: one honest run per input, one clip per network.
   Anything already frozen in verdicts.csv or claimed earlier in this run is skipped
   (a frozen input whose post failed on this same network stays retryable). A verdict
@@ -35,7 +38,7 @@ from ..emoji import slug_for_category
 from ..ledger import Job
 from ..oracle import normalize_category
 from .celeb import enabled as celeb_enabled
-from .guard import DONE, HOLD_FOR_TAG, PostLog
+from .guard import DONE, FAILED, HOLD_FOR_TAG, PostLog
 from .verdicts import VerdictStore
 
 UNOWNED = "unowned"
@@ -171,6 +174,7 @@ def pool_jobs(network: str, pools_dir: Path, log: PostLog, store: VerdictStore, 
         own_es |= {c for c, f in _lines(celeb_es_file) if f != HOLD_FOR_TAG}
         own_en |= {c for c, f in _lines(pools_dir / f"{TIKTOK_DEBATE_POOL}.txt") if f != HOLD_FOR_TAG}
     posted_inputs = log.used_inputs()
+    from .run import retryable  # run imports POOL_NOTE from here: import lazily
     spanish_on = network == "tiktok" and tiktok_es_enabled(env or {})
 
     def usable(category: str, *, lang: str = "") -> bool:
@@ -178,6 +182,11 @@ def pool_jobs(network: str, pools_dir: Path, log: PostLog, store: VerdictStore, 
             return False
         prior = latest.get(pool_id(category, lang=lang))
         if prior is not None:
+            if prior["status"] == FAILED and not retryable(log, prior["job_id"], prior):
+                # A failure the runner will never retry (skipped_failed_before) must not keep a
+                # candidate seat: 5 such TikTok jobs (media token 401, 2026-12-24) filled all
+                # MAX_PER_NETWORK_PER_DAY seats and starved every later input until 2026-12-26.
+                return False
             return prior["network"] == network and prior["status"] not in DONE
         if category not in frozen:
             return True

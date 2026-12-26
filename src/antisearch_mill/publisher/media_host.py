@@ -114,3 +114,22 @@ class GitHubPagesHost:
         if req.method == "HEAD":
             return HttpResponse(200, {"Content-Type": "video/mp4"})
         return HttpResponse.of_json(404, {"message": f"dry-run responder: unexpected {req.method} {req.url}"})
+
+
+def credentials_rejected(transport: Transport, env: Mapping[str, str]) -> bool:
+    """True when GitHub rejects PUBLISHER_MEDIA_TOKEN itself (401 Bad credentials).
+
+    Seen 2026-12-24: the token stopped working and every clip upload failed with 401, yet each
+    attempt was logged as that job's own failure. One cheap read tells a dead token apart from
+    a bad job, so the run can stop without consuming inputs. Network errors are not a rejection."""
+    repo = (env.get("PUBLISHER_MEDIA_REPO") or "").strip()
+    token = (env.get("PUBLISHER_MEDIA_TOKEN") or "").strip()
+    if not repo or not token:
+        return False
+    try:
+        resp = transport.send(Request("GET", f"{API}/repos/{repo}", headers={
+            "Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json",
+            "X-GitHub-Api-Version": "2022-11-28"}))
+    except Exception:  # noqa: BLE001 - a probe failure must never stop a healthy run
+        return False
+    return resp.status == 401
