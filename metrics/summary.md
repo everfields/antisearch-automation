@@ -1,4 +1,4 @@
-# Social metrics — 2026-12-26 01:24 UTC
+# Social metrics — 2026-12-26 10:22 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
@@ -27,7 +27,7 @@ no posts in this window
 | `🌙` → harvest moon | 3.5% | 372 |
 | `kitchen at midnight` → cold pizza | 2.6% | 303 |
 | `rain on the window` → the soft patter at night | 2.6% | 309 |
-| `rain on the window` → the soft patter at night | 2.6% | 309 |
+| `rain on the window` → the soft patter at night | 2.6% | 310 |
 
 ## instagram
 
