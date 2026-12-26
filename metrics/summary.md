@@ -1,17 +1,23 @@
-# Social metrics — 2026-12-26 17:45 UTC
+# Social metrics — 2026-12-26 22:08 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
 ## tiktok
 
 - followers: **12** (24h +0, 7d +1)
-- account likes: 469, posts: 406
+- account likes: 470, posts: 407
 
-### last 24h (0 post(s))
+### last 24h (1 post(s))
 
-no posts in this window
+| top by views | views | likes | comments | shares | saves | eng. rate |
+| --- | --- | --- | --- | --- | --- | --- |
+| `a song stuck in your head` → can't get you out of my head – kylie minogue | 89 | 1 | 0 | 0 | 0 | 1.1% |
 
-### last 7d (47 post(s))
+| top by engagement rate | eng. rate | views |
+| --- | --- | --- |
+| `a song stuck in your head` → can't get you out of my head – kylie minogue | 1.1% | 89 |
+
+### last 7d (46 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
