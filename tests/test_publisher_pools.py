@@ -63,7 +63,8 @@ def test_frozen_inputs_are_never_asked_again_unless_retrying_here(pools, state):
     log, store = state
     freeze(store, "love")
     freeze(store, "email client")
-    log.append(PostRow(pool_id("email client"), "bluesky", "failed"))
+    log.append(PostRow(pool_id("email client"), "bluesky", "failed",
+                       detail="PagesNotServed: media host: https://x/clips/a.mp4 not served by Pages after 14 checks"))
     jobs = pool_jobs("bluesky", pools, log, store, set(), 2)
     assert [j.category for j in jobs] == ["silence", "email client"]
     assert pool_jobs("tiktok", pools, log, store, set(), 5)[0].category == "silence"
@@ -206,3 +207,30 @@ def test_tiktok_spanish_never_draws_the_product_vertical(tmp_path):
     jobs = pool_jobs("tiktok", d, log, store, set(), 5, env={"PUBLISHER_TIKTOK_ES_EVERY": "3"})
     es = [j.category for j in jobs if j.notes.endswith("lang:es")]
     assert es == ["olor a lluvia"]
+
+
+def test_failures_that_will_not_be_retried_do_not_starve_later_inputs(pools, state):
+    """2026-12-24..26: five TikTok pool jobs failed with a media-token 401 and kept their seats,
+    so every run drew only them (skipped_failed_before) and no later input was ever tried."""
+    log, store = state
+    (pools / "tiktok_concept.txt").write_text(
+        "voice message from mom\nleftovers the next day\nslow morning\nsunday dinner\n", encoding="utf-8")
+    for c in ("voice message from mom", "leftovers the next day"):
+        freeze(store, c)
+        log.append(PostRow(pool_id(c), "tiktok", "failed", category=c,
+                           detail='HttpError: GET https://api.github.com/repos/x/contents/clips/a.mp4 -> 401: Bad credentials'))
+    jobs = pool_jobs("tiktok", pools, log, store, set(), 2)
+    assert [j.category for j in jobs if j.notes == "pool:concept"] == ["slow morning"]
+    assert not {j.category for j in jobs} & {"voice message from mom", "leftovers the next day"}
+
+
+def test_media_token_401_is_detected_before_any_input_is_consumed():
+    from antisearch_mill.publish.http import HttpResponse, RecordingTransport
+    from antisearch_mill.publisher.media_host import credentials_rejected
+
+    env = {"PUBLISHER_MEDIA_REPO": "everfields/antisearch-clips", "PUBLISHER_MEDIA_TOKEN": "t"}
+    bad = RecordingTransport(lambda req: HttpResponse.of_json(401, {"message": "Bad credentials"}))
+    assert credentials_rejected(bad, env)
+    ok = RecordingTransport(lambda req: HttpResponse.of_json(200, {"full_name": "everfields/antisearch-clips"}))
+    assert not credentials_rejected(ok, env)
+    assert not credentials_rejected(ok, {})  # no media host configured: nothing to probe
