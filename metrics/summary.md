@@ -1,4 +1,4 @@
-# Social metrics — 2026-12-26 10:22 UTC
+# Social metrics — 2026-12-26 17:45 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
@@ -11,7 +11,7 @@ Latest snapshot per post. `–` = not available from any source (never a silent 
 
 no posts in this window
 
-### last 7d (49 post(s))
+### last 7d (47 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
