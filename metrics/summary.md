@@ -1,26 +1,29 @@
-# Social metrics — 2026-12-27 06:06 UTC
+# Social metrics — 2026-12-27 13:42 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
 ## tiktok
 
 - followers: **12** (24h +0, 7d +1)
-- account likes: 473, posts: 409
+- account likes: 474, posts: 410
 
-### last 24h (3 post(s))
+### last 24h (4 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `a song stuck in your head` → can't get you out of my head – kylie minogue | 228 | 3 | 0 | 0 | 0 | 1.3% |
-| `power outage at night` → stargazing | 113 | 0 | 0 | 0 | 0 | 0.0% |
-| `🌊🌌` → bioluminescent waves | 0 | 0 | 0 | 0 | 0 | – |
+| `power outage at night` → stargazing | 249 | 1 | 0 | 0 | 0 | 0.4% |
+| `a song stuck in your head` → can't get you out of my head – kylie minogue | 231 | 3 | 0 | 0 | 0 | 1.3% |
+| `🌊🌌` → bioluminescent waves | 106 | 1 | 0 | 0 | 0 | 0.9% |
+| `doodles in a notebook` → tiny dragons in the margins | 65 | 0 | 0 | 0 | 0 | 0.0% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `a song stuck in your head` → can't get you out of my head – kylie minogue | 1.3% | 228 |
-| `power outage at night` → stargazing | 0.0% | 113 |
+| `a song stuck in your head` → can't get you out of my head – kylie minogue | 1.3% | 231 |
+| `🌊🌌` → bioluminescent waves | 0.9% | 106 |
+| `power outage at night` → stargazing | 0.4% | 249 |
+| `doodles in a notebook` → tiny dragons in the margins | 0.0% | 65 |
 
-### last 7d (44 post(s))
+### last 7d (43 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
