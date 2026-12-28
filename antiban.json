@@ -345,7 +345,8 @@
       "walk to the bus stop \u2192 tree-lined shortcut",
       "sunday dinner \u2192 roast beef with yorkshire pudding",
       "\ud83c\udf31\ud83d\udd70\ufe0f \u2192 patience",
-      "a forgotten birthday card \u2192 a handwritten note with a heartfelt apology"
+      "a forgotten birthday card \u2192 a handwritten note with a heartfelt apology",
+      "slow morning \u2192 coffee in bed"
     ],
     "x": [
       "ai model\nclaude opus 5.5",
@@ -842,7 +843,8 @@
       "p-walk-to-the-bus-stop-881a0941",
       "p-sunday-dinner-0f623069",
       "p-u1f331-u1f570-5fd2f713",
-      "p-a-forgotten-birthday-card-9326fa7a"
+      "p-a-forgotten-birthday-card-9326fa7a",
+      "p-slow-morning-42411769"
     ],
     "x": [
       "p-a-feeling-725bad0d",
