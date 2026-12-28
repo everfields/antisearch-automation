@@ -1,51 +1,47 @@
-# Social metrics — 2026-12-28 11:57 UTC
+# Social metrics — 2026-12-28 22:46 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
 ## tiktok
 
 - followers: **12** (24h +0, 7d +1)
-- account likes: 478, posts: 414
+- account likes: 480, posts: 417
 
-### last 24h (8 post(s))
-
-**1 published post(s) have no numbers yet** (shown as –)
+### last 24h (5 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doodles in a notebook` → tiny dragons in the margins | 234 | 1 | 0 | 0 | 0 | 0.4% |
-| `walk to the bus stop` → tree-lined shortcut | 231 | 2 | 0 | 0 | 0 | 0.9% |
-| `doodles in a notebook` → tiny dragons in the margins | 230 | 1 | 0 | 0 | – | 0.4% |
-| `sunday dinner` → roast beef with yorkshire pudding | 149 | 0 | 0 | 0 | 0 | 0.0% |
-| `walk to the bus stop` → tree-lined shortcut | 140 | 2 | 0 | 0 | – | 1.4% |
+| `slow morning` → coffee in bed | 271 | 1 | 1 | 0 | 0 | 0.7% |
+| `sharing an umbrella` → shoulders touching | 256 | 0 | 0 | 0 | 0 | 0.0% |
+| `🌱🕰️` → patience | 172 | 1 | 0 | 0 | 0 | 0.6% |
+| `a forgotten birthday card` → a handwritten note with a heartfelt apology | 95 | 1 | 0 | 0 | 0 | 1.1% |
+| `broken umbrella` → garden trellis | 77 | 1 | 0 | 0 | 0 | 1.3% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `walk to the bus stop` → tree-lined shortcut | 1.4% | 140 |
-| `walk to the bus stop` → tree-lined shortcut | 0.9% | 231 |
-| `doodles in a notebook` → tiny dragons in the margins | 0.4% | 230 |
-| `doodles in a notebook` → tiny dragons in the margins | 0.4% | 234 |
-| `🌱🕰️` → patience | 0.0% | 90 |
+| `broken umbrella` → garden trellis | 1.3% | 77 |
+| `a forgotten birthday card` → a handwritten note with a heartfelt apology | 1.1% | 95 |
+| `slow morning` → coffee in bed | 0.7% | 271 |
+| `🌱🕰️` → patience | 0.6% | 172 |
+| `sharing an umbrella` → shoulders touching | 0.0% | 256 |
 
-### last 7d (48 post(s))
-
-**1 published post(s) have no numbers yet** (shown as –)
+### last 7d (45 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
 | `💀` → dying of laughter | 474 | 0 | 0 | 0 | 0 | 0.0% |
 | `💀` → dying of laughter | 474 | 0 | 0 | 0 | – | 0.0% |
-| `🌙` → harvest moon | 372 | 13 | 0 | 0 | 1 | 3.8% |
-| `🌙` → harvest moon | 372 | 13 | 0 | 0 | – | 3.5% |
-| `letter from an old friend` → a handwritten memory only you two share | 352 | 5 | 0 | 0 | 0 | 1.4% |
+| `walking home after a long day` → the glow of your porch light | 335 | 3 | 0 | 0 | 0 | 0.9% |
+| `walking home after a long day` → the glow of your porch light | 335 | 3 | 0 | 0 | – | 0.9% |
+| `the drawer everyone has` → junk drawer | 329 | 0 | 1 | 0 | 0 | 0.3% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `🌙` → harvest moon | 3.8% | 372 |
-| `🌙` → harvest moon | 3.5% | 372 |
 | `❤️` → unconditional love | 1.8% | 271 |
 | `❤️` → unconditional love | 1.8% | 271 |
 | `⏳` → the sands of time | 1.7% | 287 |
+| `walk to the bus stop` → tree-lined shortcut | 1.4% | 140 |
+| `⏳` → the sands of time | 1.4% | 288 |
 
 ## instagram
 
