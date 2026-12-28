@@ -21,6 +21,8 @@ like a brand: `<input> → @handle` (the handle replaces the verdict, 2026-10-29
 
 from __future__ import annotations
 
+import re
+import unicodedata
 from datetime import date
 from typing import Iterable, Mapping
 
@@ -83,3 +85,37 @@ def order_celeb(jobs: list, turn: bool) -> list:
         return rest
     first = next((i for i, j in enumerate(rest) if tuple(j.platforms) == ("tiktok",)), len(rest))
     return rest[:first] + celeb + rest[first:]
+
+
+# Verdict-level celebrity check (leak of 2026-12-26 20:18 Madrid: the conceptual input
+# "a song stuck in your head" got the live verdict "can't get you out of my head – kylie minogue"
+# and posted, because pausing the lane only stopped drawing celebrity-pool inputs and the brand
+# guard only knows allowlisted people). While the lane is paused, a TikTok verdict that names a
+# celebrity is skipped (`skipped_celeb_verdict`) before publish, whatever pool the input came from.
+# Two signals, neither tied to one verdict:
+# - an allowlisted public figure (`person`/`group`) named as whole words in the verdict;
+# - a work credit, "<work> – <artist>" (spaced en/em dash or hyphen), the oracle's usual shape for
+#   a song, album or book verdict. Brands and places credited this way are skipped too: TikTok
+#   posts no brand posts since 2026-12-18.
+_WORK_CREDIT = re.compile(r"\s[\u2013\u2014-]\s+\S")
+
+
+def _fold(text: str) -> str:
+    t = unicodedata.normalize("NFKD", " ".join((text or "").strip().lower().split()))
+    return "".join(c for c in t if not unicodedata.combining(c)).replace("\u2019", "'")
+
+
+def celebrity_verdict_reason(verdict: str, allowlist: Mapping[str, dict] | None = None) -> str | None:
+    """Why this verdict names a celebrity, or None."""
+    v = _fold(verdict)
+    if not v:
+        return None
+    for name, entry in (allowlist or {}).items():
+        if not isinstance(entry, dict) or entry.get("kind") not in ("person", "group"):
+            continue
+        for n in [_fold(name), *(_fold(a) for a in entry.get("aliases", []) or [])]:
+            if len(n) >= 3 and re.search(rf"(?<![a-z0-9]){re.escape(n)}(?![a-z0-9])", v):
+                return f"names the public figure {n!r}"
+    if _WORK_CREDIT.search(" ".join(verdict.strip().split())):
+        return "a work credit ('<work> – <artist>') that names its artist or author"
+    return None
