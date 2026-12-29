@@ -1,37 +1,33 @@
-# Social metrics — 2026-12-29 07:27 UTC
+# Social metrics — 2026-12-29 17:25 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
 ## tiktok
 
 - followers: **12** (24h +0, 7d +1)
-- account likes: 480, posts: 418
+- account likes: 484, posts: 418
 
-### last 24h (4 post(s))
+### last 24h (2 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `slow morning` → coffee in bed | 272 | 1 | 1 | 0 | 0 | 0.7% |
-| `sharing an umbrella` → shoulders touching | 261 | 0 | 0 | 0 | 0 | 0.0% |
-| `broken umbrella` → garden trellis | 193 | 1 | 0 | 0 | 0 | 0.5% |
-| `the sound of a typewriter` → the carriage return bell | 29 | 0 | 0 | 0 | 0 | 0.0% |
+| `the sound of a typewriter` → the carriage return bell | 273 | 2 | 0 | 0 | 0 | 0.7% |
+| `broken umbrella` → garden trellis | 271 | 2 | 0 | 0 | 0 | 0.7% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `slow morning` → coffee in bed | 0.7% | 272 |
-| `broken umbrella` → garden trellis | 0.5% | 193 |
-| `sharing an umbrella` → shoulders touching | 0.0% | 261 |
-| `the sound of a typewriter` → the carriage return bell | 0.0% | 29 |
+| `broken umbrella` → garden trellis | 0.7% | 271 |
+| `the sound of a typewriter` → the carriage return bell | 0.7% | 273 |
 
-### last 7d (42 post(s))
+### last 7d (38 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
 | `💀` → dying of laughter | 474 | 0 | 0 | 0 | 0 | 0.0% |
 | `💀` → dying of laughter | 474 | 0 | 0 | 0 | – | 0.0% |
-| `walking home after a long day` → the glow of your porch light | 335 | 3 | 0 | 0 | 0 | 0.9% |
-| `walking home after a long day` → the glow of your porch light | 335 | 3 | 0 | 0 | – | 0.9% |
 | `the drawer everyone has` → junk drawer | 329 | 0 | 1 | 0 | 0 | 0.3% |
+| `the drawer everyone has` → junk drawer | 329 | 0 | 1 | 0 | – | 0.3% |
+| `🔥` → campfire | 322 | 1 | 0 | 0 | 0 | 0.3% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
