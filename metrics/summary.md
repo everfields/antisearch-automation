@@ -1,25 +1,25 @@
-# Social metrics — 2026-12-29 17:25 UTC
+# Social metrics — 2026-12-29 23:47 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
 ## tiktok
 
-- followers: **12** (24h +0, 7d +1)
-- account likes: 484, posts: 418
+- followers: **12** (24h +0, 7d +0)
+- account likes: 484, posts: 419
 
 ### last 24h (2 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `the sound of a typewriter` → the carriage return bell | 273 | 2 | 0 | 0 | 0 | 0.7% |
-| `broken umbrella` → garden trellis | 271 | 2 | 0 | 0 | 0 | 0.7% |
+| `the sound of a typewriter` → the carriage return bell | 277 | 2 | 0 | 0 | 0 | 0.7% |
+| `left on read` → silence | 247 | 0 | 0 | 0 | 0 | 0.0% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `broken umbrella` → garden trellis | 0.7% | 271 |
-| `the sound of a typewriter` → the carriage return bell | 0.7% | 273 |
+| `the sound of a typewriter` → the carriage return bell | 0.7% | 277 |
+| `left on read` → silence | 0.0% | 247 |
 
-### last 7d (38 post(s))
+### last 7d (37 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
