@@ -1,28 +1,25 @@
-# Social metrics — 2026-12-30 06:54 UTC
+# Social metrics — 2026-12-30 17:10 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
 ## tiktok
 
-- followers: **12** (24h +0, 7d +0)
+- followers: **13** (24h +1, 7d +1)
 - account likes: 487, posts: 420
 
 ### last 24h (2 post(s))
 
-**1 published post(s) have no numbers yet** (shown as –)
-
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `left on read` → silence | 247 | 0 | 0 | 0 | 0 | 0.0% |
-| `🫠` → awkward embarrassment | – | – | – | – | – | – |
+| `🫠` → awkward embarrassment | 273 | 3 | 0 | 0 | 0 | 1.1% |
+| `left on read` → silence | 264 | 0 | 0 | 0 | 0 | 0.0% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `left on read` → silence | 0.0% | 247 |
+| `🫠` → awkward embarrassment | 1.1% | 273 |
+| `left on read` → silence | 0.0% | 264 |
 
-### last 7d (34 post(s))
-
-**1 published post(s) have no numbers yet** (shown as –)
+### last 7d (30 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -38,7 +35,7 @@ Latest snapshot per post. `–` = not available from any source (never a silent 
 | `❤️` → unconditional love | 1.8% | 271 |
 | `walk to the bus stop` → tree-lined shortcut | 1.4% | 140 |
 | `a song stuck in your head` → can't get you out of my head – kylie minogue | 1.3% | 231 |
-| `a song stuck in your head` → can't get you out of my head – kylie minogue | 1.3% | 231 |
+| `a song stuck in your head` → can't get you out of my head – kylie minogue | 1.3% | 232 |
 
 ## instagram
 
