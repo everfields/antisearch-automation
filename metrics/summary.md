@@ -1,25 +1,28 @@
-# Social metrics — 2026-12-29 23:47 UTC
+# Social metrics — 2026-12-30 06:54 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
 ## tiktok
 
 - followers: **12** (24h +0, 7d +0)
-- account likes: 484, posts: 419
+- account likes: 487, posts: 420
 
 ### last 24h (2 post(s))
 
+**1 published post(s) have no numbers yet** (shown as –)
+
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `the sound of a typewriter` → the carriage return bell | 277 | 2 | 0 | 0 | 0 | 0.7% |
 | `left on read` → silence | 247 | 0 | 0 | 0 | 0 | 0.0% |
+| `🫠` → awkward embarrassment | – | – | – | – | – | – |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `the sound of a typewriter` → the carriage return bell | 0.7% | 277 |
 | `left on read` → silence | 0.0% | 247 |
 
-### last 7d (37 post(s))
+### last 7d (34 post(s))
+
+**1 published post(s) have no numbers yet** (shown as –)
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -27,7 +30,7 @@ Latest snapshot per post. `–` = not available from any source (never a silent 
 | `💀` → dying of laughter | 474 | 0 | 0 | 0 | – | 0.0% |
 | `the drawer everyone has` → junk drawer | 329 | 0 | 1 | 0 | 0 | 0.3% |
 | `the drawer everyone has` → junk drawer | 329 | 0 | 1 | 0 | – | 0.3% |
-| `🔥` → campfire | 322 | 1 | 0 | 0 | 0 | 0.3% |
+| `a key you no longer need` → the key to a door that’s always open | 281 | 3 | 0 | 0 | 0 | 1.1% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
