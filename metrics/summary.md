@@ -1,23 +1,25 @@
-# Social metrics — 2026-12-30 17:10 UTC
+# Social metrics — 2026-12-30 23:49 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
 ## tiktok
 
-- followers: **13** (24h +1, 7d +1)
-- account likes: 487, posts: 420
+- followers: **13** (24h +1, 7d +0)
+- account likes: 488, posts: 422
 
-### last 24h (2 post(s))
+### last 24h (3 post(s))
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| `🫠` → awkward embarrassment | 273 | 3 | 0 | 0 | 0 | 1.1% |
-| `left on read` → silence | 264 | 0 | 0 | 0 | 0 | 0.0% |
+| `🫠` → awkward embarrassment | 277 | 3 | 0 | 0 | 0 | 1.1% |
+| `the third snooze` → nine more minutes | 232 | 1 | 0 | 0 | 0 | 0.4% |
+| `the typing bubble that stops` → a digital cliffhanger | 17 | 0 | 0 | 0 | 0 | 0.0% |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `🫠` → awkward embarrassment | 1.1% | 273 |
-| `left on read` → silence | 0.0% | 264 |
+| `🫠` → awkward embarrassment | 1.1% | 277 |
+| `the third snooze` → nine more minutes | 0.4% | 232 |
+| `the typing bubble that stops` → a digital cliffhanger | 0.0% | 17 |
 
 ### last 7d (30 post(s))
 
@@ -31,11 +33,11 @@ Latest snapshot per post. `–` = not available from any source (never a silent 
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
-| `❤️` → unconditional love | 1.8% | 271 |
-| `❤️` → unconditional love | 1.8% | 271 |
 | `walk to the bus stop` → tree-lined shortcut | 1.4% | 140 |
 | `a song stuck in your head` → can't get you out of my head – kylie minogue | 1.3% | 231 |
 | `a song stuck in your head` → can't get you out of my head – kylie minogue | 1.3% | 232 |
+| `🫠` → awkward embarrassment | 1.1% | 277 |
+| `a key you no longer need` → the key to a door that’s always open | 1.1% | 281 |
 
 ## instagram
 
