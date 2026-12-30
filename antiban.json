@@ -351,7 +351,8 @@
       "broken umbrella \u2192 garden trellis",
       "the sound of a typewriter \u2192 the carriage return bell",
       "left on read \u2192 silence",
-      "\ud83e\udee0 \u2192 awkward embarrassment"
+      "\ud83e\udee0 \u2192 awkward embarrassment",
+      "the third snooze \u2192 nine more minutes"
     ],
     "x": [
       "ai model\nclaude opus 5.5",
@@ -854,7 +855,8 @@
       "p-broken-umbrella-2c13d4c2",
       "p-the-sound-of-a-typewriter-e5487c91",
       "p-left-on-read-56bdb261",
-      "p-u1fae0-febf88bb"
+      "p-u1fae0-febf88bb",
+      "p-the-third-snooze-961e63a6"
     ],
     "x": [
       "p-a-feeling-725bad0d",
