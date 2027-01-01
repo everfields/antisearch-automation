@@ -1,23 +1,28 @@
-# Social metrics — 2026-12-31 23:45 UTC
+# Social metrics — 2027-01-01 07:19 UTC
 
 Latest snapshot per post. `–` = not available from any source (never a silent 0).
 
 ## tiktok
 
 - followers: **13** (24h +0, 7d +1)
-- account likes: 490, posts: 423
+- account likes: 490, posts: 424
 
-### last 24h (1 post(s))
+### last 24h (2 post(s))
+
+**1 published post(s) have no numbers yet** (shown as –)
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
 | `the group chat going quiet` → “so who’s still alive?” | 169 | 0 | 0 | 0 | 0 | 0.0% |
+| `low battery at one percent` → power bank | – | – | – | – | – | – |
 
 | top by engagement rate | eng. rate | views |
 | --- | --- | --- |
 | `the group chat going quiet` → “so who’s still alive?” | 0.0% | 169 |
 
-### last 7d (32 post(s))
+### last 7d (33 post(s))
+
+**1 published post(s) have no numbers yet** (shown as –)
 
 | top by views | views | likes | comments | shares | saves | eng. rate |
 | --- | --- | --- | --- | --- | --- | --- |
